@@ -920,6 +920,10 @@ def player_unit_clone_rules(
                 earned_clone_veterancy[field] = [
                     country_replacements[unit_id]
                     for unit_id in ordered_unit_ids
+                ] + [
+                    reference_clone_id_by_source[unit_id]
+                    for unit_id in ordered_unit_ids
+                    if unit_id in reference_clone_id_by_source
                 ]
         for category, field in veteran_field_by_category.items():
             current = _value_case_insensitive(country_values, field, '')

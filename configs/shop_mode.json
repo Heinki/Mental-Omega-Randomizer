@@ -951,7 +951,7 @@
       },
       "support_doctrine": {
         "display_name": "Support Doctrine",
-        "description": "Aid powers recharge 30% faster, but combat units build 20% slower.",
+        "description": "Unlocked aid powers have 30% shorter cooldowns. Combat units take 20% longer to build.",
         "effects": {
           "support_recharge_percent": 70,
           "combat_production_time_percent": 120

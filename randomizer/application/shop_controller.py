@@ -562,6 +562,7 @@ class ShopController(ShopPolishController):
                     reward = dict(canonical_reward_for_id(reward_id))
                     if reward.get('kind') == 'superweapon':
                         reward['superweapon_ignore_foreign_tech_gate'] = True
+                        reward['_runtime_canonical'] = True
                     rewards.append(reward)
             veteran_targets = set()
             if self.shop_profile.upgrade_level('veteran_academy'):
@@ -610,6 +611,8 @@ class ShopController(ShopPolishController):
                         and reward.get('power_category') == 'aid'
                     ):
                         updated = dict(reward)
+                        # Keep the launch-only factor through power buff normalization.
+                        updated['_runtime_canonical'] = True
                         updated['superweapon_recharge_multiplier'] = (
                             float(updated.get(
                                 'superweapon_recharge_multiplier', 1.0

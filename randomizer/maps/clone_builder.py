@@ -1104,6 +1104,7 @@ def build_player_clone_sections(
                 'build_limit', 'building_limit', 'storage', 'income',
             }.intersection(direct_types))
             or 'speed' in direct_types
+            or (unit_id == 'BRUTE' and 'range' in weapon_buff_types)
         )
         variant_has_effect = bool(direct_types) or any(
             direct_weapon_keys.get(weapon.upper())
@@ -1301,6 +1302,11 @@ def build_player_clone_sections(
                 clone_values[key] = weapon_clone
             handled_weapon_ids.add(weapon.upper())
             weapon_clone_ids[weapon.upper()] = weapon_clone
+
+        if unit_id == 'BRUTE' and 'range' in handled_weapon_types:
+            # The stock Brute uses melee movement when closing on a target.
+            _remove_case_insensitive(clone_values, 'CloseRange')
+            clone_values['CloseRange'] = 'no'
 
         if 'reload' in weapon_buff_types:
             reload_timings = unit_reload_timing_values(
@@ -1624,14 +1630,14 @@ def build_player_clone_sections(
             )
         )
         reference_clone_id = clone_id
-        needs_uncloaked_reference_clone = (
+        needs_cloak_safe_reference_clone = (
             'cloak' in direct_types
             and (
                 safe_direct_rewrite
                 or unit_id in scripted_player_clone_unit_ids
             )
         )
-        if needs_uncloaked_reference_clone:
+        if needs_cloak_safe_reference_clone:
             # A cloaked infantry unit cannot reveal itself through its own
             # Sight, and Agent infiltration interaction can be suppressed
             # while the mission-delivered clone is cloaked. Keep the fully
@@ -1643,15 +1649,21 @@ def build_player_clone_sections(
                 reserved_ids,
             )
             reference_values = dict(clone_values)
-            _remove_case_insensitive(
-                reference_values,
-                'Cloakable',
-                'Cloakable.Stages',
-                'CloakingSpeed',
-                'CloakSound',
-                'BuildLimit',
-            )
-            reference_values['Cloakable'] = 'no'
+            _remove_case_insensitive(reference_values, 'BuildLimit')
+            if unit_id == 'BRUTE':
+                # Mission Brutes can hide at rest and still reveal terrain
+                # while moving, including in missions with no other scouts.
+                _remove_case_insensitive(reference_values, 'CloakStop')
+                reference_values['CloakStop'] = 'yes'
+            else:
+                _remove_case_insensitive(
+                    reference_values,
+                    'Cloakable',
+                    'Cloakable.Stages',
+                    'CloakingSpeed',
+                    'CloakSound',
+                )
+                reference_values['Cloakable'] = 'no'
             reference_values['TechLevel'] = LOCKED_TECH_LEVEL
             _register_map_type(
                 section_rules,
@@ -1667,7 +1679,7 @@ def build_player_clone_sections(
         if not build_only_clone and not preserve_native_engineer_references:
             replacements[unit_id] = (
                 reference_clone_id
-                if needs_uncloaked_reference_clone and all_usage_friendly
+                if needs_cloak_safe_reference_clone and all_usage_friendly
                 else clone_id
             )
         # Scripted teams must follow every friendly clone, including locked

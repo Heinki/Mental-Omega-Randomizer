@@ -1,7 +1,11 @@
 """Apply Shop run modifiers to isolated player clone sections."""
 
 from randomizer.config.tuning import stacking_multiplier
-from randomizer.rewards.catalogue import BUFF_TARGETS, NAVAL_UNIT_IDS
+from randomizer.rewards.catalogue import (
+    BUFF_TARGETS,
+    ENGINEER_UNIT_IDS,
+    NAVAL_UNIT_IDS,
+)
 
 
 _COMBAT_CATEGORIES = frozenset({'infantry', 'units', 'aircraft'})
@@ -11,6 +15,18 @@ _WEAPON_REFERENCE_FIELDS = frozenset({
     'primary', 'secondary', 'elite', 'eliteprimary', 'elitesecondary',
     'deathweapon', 'explosion',
 })
+
+
+def is_shop_combat_unit(unit_id):
+    target = BUFF_TARGETS.get(unit_id, {})
+    return (
+        target.get('category') in _COMBAT_CATEGORIES
+        and unit_id not in ENGINEER_UNIT_IDS
+        and any(
+            (weapon.get('damage') or 0) > 0
+            for weapon in (target.get('weapons') or {}).values()
+        )
+    )
 
 
 def _key(values, requested):
@@ -156,7 +172,10 @@ def apply_shop_clone_modifiers(rule_sections, handled_by_unit, settings):
             counts['armor_clones'] += 1
 
         combined_production = production_factor
-        if category in _COMBAT_CATEGORIES:
+        if (
+            combat_production_factor != 1.0
+            and is_shop_combat_unit(str(source_id).upper())
+        ):
             combined_production *= combat_production_factor
         if combined_production != 1.0:
             current = _number(clone_values, 'BuildTimeMultiplier', 1.0)

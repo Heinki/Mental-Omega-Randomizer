@@ -102,6 +102,7 @@ from randomizer.maps.shop_modifiers import (
     apply_shop_clone_modifiers,
     apply_shop_clone_restrictions,
     apply_shop_global_modifiers,
+    is_shop_combat_unit,
 )
 from randomizer.maps.special_buildings import (
     DEFAULT_REFINERY_MINER_IDS,
@@ -1836,6 +1837,16 @@ def prepare_hooked_map(self, mission, extra_rules=None):
             else {'variants': [], 'support': {}}
         )
         player_build_owner_ids = safe_build_countries(lines, records, ())
+        forced_buildable_clone_ids = fallback_tech_ids.intersection(
+            ENGINEER_UNIT_IDS
+        )
+        if self.active_reward_settings().get(
+            'shop_combat_production_time_percent', 1.0
+        ) != 1.0:
+            forced_buildable_clone_ids.update(
+                unit_id for unit_id in buildable_clone_ids
+                if is_shop_combat_unit(unit_id)
+            )
         (
             clone_rule_sections,
             _cloned_source_unit_ids,
@@ -1854,9 +1865,7 @@ def prepare_hooked_map(self, mission, extra_rules=None):
             buildable_tech_ids=buildable_clone_ids,
             build_owner_ids=player_build_owner_ids,
             helper_autobuild_support=helper_autobuild.get('support'),
-            forced_buildable_clone_ids=(
-                fallback_tech_ids.intersection(ENGINEER_UNIT_IDS)
-            ),
+            forced_buildable_clone_ids=forced_buildable_clone_ids,
             forced_isolated_clone_ids=unique_in_order(
                 delivery_clone_ids
                 + power_reference_clone_ids
@@ -2442,9 +2451,13 @@ def prepare_hooked_map(self, mission, extra_rules=None):
             if unit_id
         }
         scripted_veteran_ids.update(
-            values.get('clone_id', '')
+            clone_id
             for unit_id, values in clone_handled.items()
-            if unit_id in scripted_veteran_ids and values.get('clone_id')
+            if unit_id in scripted_veteran_ids
+            for clone_id in (
+                values.get('clone_id'), values.get('reference_clone_id'),
+            )
+            if clone_id
         )
         for native_variant_buff_config in MISSION_NATIVE_VARIANT_BUFF_RULES.get(code, ()):
             source_unit_id = native_variant_buff_config['source_unit']
