@@ -473,7 +473,7 @@ class ArchipelagoController(ArchipelagoYamlController):
                 self.refresh_archipelago_yaml_status()
             else:
                 self.archipelago_yaml_status_var.set(
-                    'Save a Player YAML from the current Settings-page values.'
+                    'Save Player YAML with your Settings and Advanced choices for a new room.'
                 )
         log_event(
             'archipelago_standalone_context_restored',
@@ -505,7 +505,7 @@ class ArchipelagoController(ArchipelagoYamlController):
         self._set_archipelago_chat_enabled(False)
         self.archipelago_status_var.set('Disconnected')
         self.archipelago_yaml_status_var.set(
-            'Save a Player YAML from the current Settings-page values.'
+            'Save Player YAML with your Settings and Advanced choices for a new room.'
         )
         self.archipelago_status_label.configure(
             style='Archipelago.Disconnected.TLabel'

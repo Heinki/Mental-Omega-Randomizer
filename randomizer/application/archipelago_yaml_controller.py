@@ -176,7 +176,7 @@ class ArchipelagoYamlController:
             self._archipelago_yaml_text = yaml_text
             self.archipelago_yaml_status_var.set(
                 f'Player YAML saved: {slot_name}. '
-                'Archipelago generates a fresh run for every new seed.'
+                'Use this file to generate a new room with these settings.'
             )
             self.append_archipelago_history(f'Saved Player YAML: {path}')
         except Exception as exc:

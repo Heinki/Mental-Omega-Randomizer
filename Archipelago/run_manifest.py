@@ -75,6 +75,7 @@ PLAYER_GENERATION_KEYS = {
     "excluded_unit_buff_types",
     "excluded_power_buff_types",
     "randomize_unit_access",
+    "access_limits",
     "start_with_tier_one_units",
     "start_with_tier_one_defenses",
     "starting_reward_count",

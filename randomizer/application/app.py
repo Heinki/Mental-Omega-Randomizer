@@ -152,7 +152,7 @@ class LauncherApp(
         self.archipelago_chat_var = tk.StringVar(value='')
         self.archipelago_status_var = tk.StringVar(value='Disconnected')
         self.archipelago_yaml_status_var = tk.StringVar(
-            value='Save a Player YAML from the current Settings-page values.'
+            value='Save Player YAML with your Settings and Advanced choices for a new room.'
         )
         self._archipelago_yaml_text = ''
         self._archipelago_gameplay_locked = False

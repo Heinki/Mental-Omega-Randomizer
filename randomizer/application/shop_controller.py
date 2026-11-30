@@ -47,6 +47,7 @@ from randomizer.shop.catalogue import (
     shop_catalogue,
     shop_always_available_unit_ids,
     shop_entry_available,
+    shop_entry_excluded,
 )
 from randomizer.shop.config import SHOP_CONFIG
 from randomizer.shop.economy import (
@@ -860,7 +861,15 @@ class ShopController(ShopPolishController):
     def _shop_mission(self, code):
         return self._mission_by_code.get(str(code).upper(), {})
 
+    def _shop_archipelago_reward_settings(self):
+        if self.archipelago_progression_mode() == 'Shop Mode':
+            return self.state.get('reward_settings') or {}
+        return {}
+
     def _shop_entry_available(self, entry, run=None, *, stock=False):
+        settings = run.reward_settings if run is not None else self._shop_archipelago_reward_settings()
+        if shop_entry_excluded(entry, settings):
+            return False
         if run is None:
             reward_mode = SHOP_REWARD_MODE
             campaign_filter = self.shop_campaign_filter()
@@ -2070,8 +2079,9 @@ class ShopController(ShopPolishController):
         return True
 
     def shop_reward_settings_for_new_run(self):
-        """Remove hidden normal-mode tuning from Shop Mode run behavior."""
+        """Keep Shop defaults and apply room Advanced exclusions."""
         settings = dict(self.current_reward_settings())
+        room_settings = self._shop_archipelago_reward_settings()
         settings.update({
             'randomize_unit_access': True,
             'start_with_tier_one_units': True,
@@ -2101,10 +2111,10 @@ class ShopController(ShopPolishController):
             'enabled_power_buff_types': [
                 definition['id'] for definition in POWER_BUFF_TYPES
             ],
-            'excluded_unit_access_ids': [],
-            'excluded_superweapon_ids': [],
-            'excluded_unit_buff_types': {},
-            'excluded_power_buff_types': {},
+            'excluded_unit_access_ids': room_settings.get('excluded_unit_access_ids', []),
+            'excluded_superweapon_ids': room_settings.get('excluded_superweapon_ids', []),
+            'excluded_unit_buff_types': room_settings.get('excluded_unit_buff_types', {}),
+            'excluded_power_buff_types': room_settings.get('excluded_power_buff_types', {}),
         })
         enemy_scaling = dict(settings.get('enemy_scaling') or {})
         enemy_scaling['maximum_total_buffs'] = 0

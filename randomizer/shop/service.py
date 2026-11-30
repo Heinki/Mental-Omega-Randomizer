@@ -19,6 +19,7 @@ from .catalogue import (
     canonical_reward_for_id,
     catalogue_entry,
     shop_entry_available,
+    shop_entry_excluded,
 )
 from .config import SHOP_CONFIG
 from .economy import (
@@ -326,6 +327,7 @@ class ShopProgressionService:
             stock_faction = 'All Campaigns'
         shop_eligible = (
             modifier_allows_shop_offer(entry, reward, run.modifiers)
+            and not shop_entry_excluded(entry, run.reward_settings)
             and shop_entry_available(
                 entry,
                 campaign_filter=stock_faction,
