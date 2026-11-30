@@ -328,7 +328,7 @@ def apply_color_mode(self):
         if slider is not None:
             slider.refresh_theme(palette)
     for text_name in (
-        'rewards_text', 'unlocks_text', 'archipelago_history_text'
+        'rewards_text', 'unlocks_text', 'archipelago_history_text', 'shop_summary_text',
     ):
         text_widget = getattr(self, text_name, None)
         if text_widget is not None:

@@ -5,8 +5,37 @@ from .viewport import ScrollableViewport
 from .skirmish import SkirmishFactionPicker
 
 
+def _shop_label(parent, *, wraplength, **options):
+    label = ttk.Label(parent, wraplength=wraplength, **options)
+    current_wrap = wraplength
+
+    def wrap_to_parent(event):
+        nonlocal current_wrap
+        available = min(wraplength, max(160, event.width - 20))
+        if current_wrap != available:
+            current_wrap = available
+            label.configure(wraplength=available)
+
+    parent.bind('<Configure>', wrap_to_parent, add='+')
+    return label
+
+
+def _show_shop_message(parent, variable, row, **options):
+    label = _shop_label(parent, textvariable=variable, wraplength=620, **options)
+    label.grid(row=row, column=0, columnspan=2, sticky='w')
+
+    def show_if_set(*_args):
+        if variable.get():
+            label.grid()
+        else:
+            label.grid_remove()
+
+    variable.trace_add('write', show_if_set)
+    show_if_set()
+
+
 def _tree(
-    parent, columns, headings, *, selectmode='browse', height=12, cameos=False
+    parent, columns, headings, *, selectmode='browse', cameos=False
 ):
     tree = ttk.Treeview(
         parent,
@@ -14,37 +43,29 @@ def _tree(
         show='tree headings' if cameos else 'headings',
         style='ShopCameo.Treeview' if cameos else 'Treeview',
         selectmode=selectmode,
-        height=height,
+        height=4 if cameos else 8,
     )
     if cameos:
         tree.heading('#0', text='Cameo')
-        tree.column('#0', width=90, minwidth=90, stretch=False, anchor='center')
+        tree.column('#0', width=72, minwidth=72, stretch=False, anchor='center')
     for column, heading, width in headings:
         tree.heading(column, text=heading)
-        tree.column(column, width=width, minwidth=50, stretch=True)
+        tree.column(column, width=width, minwidth=min(width, 42), stretch=True)
     scrollbar = ttk.Scrollbar(parent, orient='vertical', command=tree.yview)
-    horizontal_scrollbar = ttk.Scrollbar(
-        parent, orient='horizontal', command=tree.xview
-    )
-    tree.configure(
-        xscrollcommand=horizontal_scrollbar.set,
-        yscrollcommand=scrollbar.set,
-    )
+    tree.configure(yscrollcommand=scrollbar.set)
     tree._shop_vertical_scrollbar = scrollbar
-    tree._shop_horizontal_scrollbar = horizontal_scrollbar
     tree.grid(row=0, column=0, sticky='nsew')
     scrollbar.grid(row=0, column=1, sticky='ns')
-    horizontal_scrollbar.grid(row=1, column=0, sticky='ew')
     parent.columnconfigure(0, weight=1)
     parent.rowconfigure(0, weight=1)
     # A stretched Treeview retains its column widths. Do not let those widths
     # become the minimum width of the entire Shop after shrinking the window.
-    parent.configure(width=1, height=tree.winfo_reqheight() + 40)
+    parent.configure(width=1, height=tree.winfo_reqheight())
     parent.grid_propagate(False)
 
     def resize_parent():
         # Theme setup can change cameo row heights after this tree is built.
-        parent.configure(height=tree.winfo_reqheight() + 40)
+        parent.configure(height=tree.winfo_reqheight())
 
     def schedule_resize(_event=None):
         tree.after_idle(resize_parent)
@@ -78,7 +99,7 @@ def _build_loadout_upgrade_view(self, parent):
     ).pack(side='left', padx=(5, 0))
 
     self.shop_loadout_upgrade_help_var = tk.StringVar(value='')
-    ttk.Label(
+    _shop_label(
         frame,
         textvariable=self.shop_loadout_upgrade_help_var,
         style='Shop.Help.TLabel',
@@ -134,9 +155,9 @@ def build_shop_tab(self, workspace_tabs):
     tab.columnconfigure(0, weight=1)
     tab.rowconfigure(1, weight=1)
 
-    # Let the body follow its requested height so new runs and upgrade pages
-    # update the outer scroll region without needing a launcher window resize.
-    viewport = ScrollableViewport(tab, padding=8, fill_height=False)
+    viewport = ScrollableViewport(
+        tab, background=self.ui_palette()['canvas'], padding=8, horizontal=False
+    )
     self.shop_viewport = viewport
     viewport.grid(row=1, column=0, columnspan=2, sticky='nsew')
     canvas = viewport.canvas
@@ -146,7 +167,6 @@ def build_shop_tab(self, workspace_tabs):
     content.columnconfigure(0, weight=1)
     content.rowconfigure(3, weight=1)
     self.shop_canvas_window = viewport.window
-    viewport.layout = self.layout_shop_content
 
     # Keep run status and balances visible while the Shop body scrolls.
     header = ttk.Frame(tab, padding=(8, 8, 8, 0))
@@ -187,8 +207,9 @@ def build_shop_tab(self, workspace_tabs):
     )
     self.shop_run_ended_title_label.grid(row=0, column=0, sticky='ew')
     self.shop_run_ended_detail_var = tk.StringVar(value='')
-    ttk.Label(
+    _shop_label(
         run_ended,
+        wraplength=620,
         textvariable=self.shop_run_ended_detail_var,
         font=('Segoe UI', 11, 'bold'),
         justify='center',
@@ -405,26 +426,20 @@ def build_shop_tab(self, workspace_tabs):
         style='Danger.TButton',
         command=self.give_up_shop_run,
     )
-    self.shop_give_up_button.pack(side='left')
+    actions.columnconfigure(0, weight=1)
+    self.shop_give_up_button.grid(row=0, column=0, sticky='w')
     self.shop_production_restriction_var = tk.StringVar(value='')
-    ttk.Label(
-        actions, textvariable=self.shop_production_restriction_var,
-        style='Shop.Help.TLabel',
-        wraplength=320, justify='left',
-    ).pack(side='left', padx=(12, 0))
+    _show_shop_message(
+        actions, self.shop_production_restriction_var, 2, style='Shop.Help.TLabel'
+    )
     self.shop_reset_profile_button = ttk.Button(
         actions,
         text='Reset Profile…',
         command=self.reset_shop_profile,
         style='Danger.TButton',
     )
-    self.shop_reset_profile_button.pack(side='right')
-    self.shop_message_label = ttk.Label(
-        actions,
-        textvariable=self.shop_message_var,
-        justify='left',
-    )
-    self.shop_message_label.pack(side='left', padx=(12, 0))
+    self.shop_reset_profile_button.grid(row=0, column=1, sticky='e')
+    _show_shop_message(actions, self.shop_message_var, 3)
 
     panels = ttk.Notebook(content, style='Unlocks.TNotebook')
     self.shop_panels = panels
@@ -438,6 +453,7 @@ def build_shop_tab(self, workspace_tabs):
     run_shop.rowconfigure(2, weight=1)
     filters = ttk.Frame(run_shop)
     filters.grid(row=0, column=0, sticky='ew', pady=(0, 6))
+    filters.columnconfigure(0, weight=1)
     self.shop_catalogue_back_button = ttk.Button(
         filters,
         text='Back to All Offers',
@@ -448,9 +464,10 @@ def build_shop_tab(self, workspace_tabs):
         self.shop_buff_target_frame, text='Upgrade unit:'
     )
     self.shop_buff_target_label.pack(side='left')
-    self.shop_buff_target_value = ttk.Label(
+    self.shop_buff_target_value = _shop_label(
         self.shop_buff_target_frame,
         textvariable=self.shop_buff_target_var,
+        wraplength=270,
         style='Shop.Help.TLabel',
     )
     self.shop_buff_target_value.pack(side='left', padx=(5, 10))
@@ -467,24 +484,26 @@ def build_shop_tab(self, workspace_tabs):
     self.shop_access_view_combo.bind(
         '<<ComboboxSelected>>', self.refresh_shop_catalogue
     )
-    self.shop_access_view_frame.pack(side='left')
-    self.shop_search_label = ttk.Label(filters, text='Search:')
-    self.shop_search_label.pack(side='left')
-    ttk.Entry(filters, textvariable=self.shop_search_var).pack(
-        side='left', fill='x', expand=True, padx=(5, 0)
+    self.shop_access_view_frame.grid(row=0, column=0, sticky='w', pady=(0, 4))
+    query = ttk.Frame(filters)
+    query.grid(row=2, column=0, columnspan=2, sticky='ew')
+    query.columnconfigure(1, weight=1)
+    ttk.Label(query, text='Search:').grid(row=0, column=0, sticky='w')
+    ttk.Entry(query, textvariable=self.shop_search_var, width=1).grid(
+        row=0, column=1, sticky='ew', padx=(5, 0)
     )
-    ttk.Label(filters, text='Sort:').pack(side='left', padx=(10, 0))
+    ttk.Label(query, text='Sort:').grid(row=0, column=2, padx=(10, 0))
     sort_box = ttk.Combobox(
-        filters,
+        query,
         textvariable=self.shop_sort_var,
         values=('Name', 'Tier', 'Price', 'Status'),
         state='readonly',
         width=9,
     )
-    sort_box.pack(side='left', padx=(5, 0))
+    sort_box.grid(row=0, column=3, padx=(5, 0))
     sort_box.bind('<<ComboboxSelected>>', self.refresh_shop_catalogue)
     self.shop_catalogue_help_var = tk.StringVar(value='')
-    ttk.Label(
+    _shop_label(
         run_shop,
         textvariable=self.shop_catalogue_help_var,
         style='Shop.Help.TLabel',
@@ -525,21 +544,21 @@ def build_shop_tab(self, workspace_tabs):
         command=self.lock_selected_shop_offer,
         state='disabled',
     )
-    self.shop_stock_lock_button.pack(side='left', padx=(0, 7))
+    self.shop_stock_lock_button.grid(row=1, column=0, padx=(0, 8))
     self.shop_purchase_button = ttk.Button(
         shop_action_row,
         text='Purchase Selected',
         command=self.buy_selected_shop_reward,
         state='disabled',
     )
-    self.shop_purchase_button.pack(side='left')
+    self.shop_purchase_button.grid(row=1, column=1, padx=(0, 8))
     self.shop_purchase_max_button = ttk.Button(
         shop_action_row,
         text='Buy Max',
         command=lambda: self.buy_selected_shop_reward(buy_max=True),
         state='disabled',
     )
-    self.shop_purchase_max_button.pack(side='left', padx=(8, 0))
+    self.shop_purchase_max_button.grid(row=1, column=2)
 
     loadout = ttk.Frame(panels, padding=8)
     self.shop_loadout_panel = loadout
@@ -554,13 +573,14 @@ def build_shop_tab(self, workspace_tabs):
     loadout_help = ttk.Frame(loadout_overview)
     loadout_help.grid(row=0, column=0, sticky='ew', pady=(0, 6))
     loadout_help.columnconfigure(0, weight=1)
-    ttk.Label(
+    _shop_label(
         loadout_help,
+        wraplength=820,
         text=(
             'Every owned unit can be upgraded. Use its Open Upgrades button.'
         ),
         style='Shop.Help.TLabel',
-    ).grid(row=0, column=0, sticky='w')
+    ).grid(row=0, column=0, columnspan=2, sticky='w')
     self.shop_loadout_upgrade_button = ttk.Button(
         loadout_help,
         text='Browse Owned Unit Upgrades',
@@ -568,14 +588,14 @@ def build_shop_tab(self, workspace_tabs):
         style='Launch.TButton',
         state='disabled',
     )
-    self.shop_loadout_upgrade_button.grid(row=0, column=1, sticky='e')
+    self.shop_loadout_upgrade_button.grid(row=1, column=1, sticky='e', pady=(6, 0))
     loadout_search = ttk.Frame(loadout_help)
     loadout_search.grid(
-        row=1, column=0, columnspan=2, sticky='ew', pady=(6, 0)
+        row=1, column=0, sticky='ew', padx=(0, 8), pady=(6, 0)
     )
     ttk.Label(loadout_search, text='Search:').pack(side='left')
     ttk.Entry(
-        loadout_search, textvariable=self.shop_loadout_search_var
+        loadout_search, textvariable=self.shop_loadout_search_var, width=1
     ).pack(side='left', fill='x', expand=True, padx=(6, 0))
     loadout_tree_frame = ttk.Frame(loadout_overview)
     loadout_tree_frame.grid(row=1, column=0, sticky='nsew')
@@ -611,12 +631,12 @@ def build_shop_tab(self, workspace_tabs):
     permanent_search.grid(row=0, column=0, sticky='ew', pady=(0, 6))
     permanent_search.columnconfigure(1, weight=1)
     ttk.Label(
-        permanent_search, text='Search units, powers, buffs, upgrades:'
+        permanent_search, text='Search:'
     ).grid(
         row=0, column=0, sticky='w', padx=(0, 6)
     )
     ttk.Entry(
-        permanent_search, textvariable=self.shop_permanent_search_var
+        permanent_search, textvariable=self.shop_permanent_search_var, width=1
     ).grid(row=0, column=1, sticky='ew')
     permanent_tabs = ttk.Notebook(permanent, style='Unlocks.TNotebook')
     self.shop_permanent_tabs = permanent_tabs
@@ -647,7 +667,6 @@ def build_shop_tab(self, workspace_tabs):
             ('name', 'Unit', 300), ('tier', 'Tier', 80),
             ('state', 'State', 160), ('price', 'Price', 90),
         ),
-        height=10,
         cameos=True,
     )
     self.shop_permanent_unit_tree.bind(
@@ -659,7 +678,7 @@ def build_shop_tab(self, workspace_tabs):
     self.shop_permanent_unit_info_var = tk.StringVar(
         value='Select a unit to see its permanent price and availability.'
     )
-    ttk.Label(
+    _shop_label(
         permanent_units,
         textvariable=self.shop_permanent_unit_info_var,
         wraplength=620,
@@ -709,7 +728,6 @@ def build_shop_tab(self, workspace_tabs):
             ('state', 'State', 160),
             ('price', 'Price', 90),
         ),
-        height=10,
         cameos=True,
     )
     self.shop_permanent_power_tree.bind(
@@ -721,7 +739,7 @@ def build_shop_tab(self, workspace_tabs):
     self.shop_permanent_power_info_var = tk.StringVar(
         value='Select a superweapon or support power.'
     )
-    ttk.Label(
+    _shop_label(
         permanent_powers,
         textvariable=self.shop_permanent_power_info_var,
         wraplength=620,
@@ -762,7 +780,6 @@ def build_shop_tab(self, workspace_tabs):
             ('state', 'State', 130),
             ('price', 'Next Price', 90),
         ),
-        height=10,
     )
     self.shop_upgrade_tree.column('decrease', stretch=False, anchor='center')
     self.shop_upgrade_tree.column('level', stretch=False, anchor='center')
@@ -781,7 +798,7 @@ def build_shop_tab(self, workspace_tabs):
     permanent_tabs.add(permanent_buffs, text='Permanent Unit Buffs')
     permanent_buffs.columnconfigure(0, weight=1)
     permanent_buffs.rowconfigure(2, weight=1)
-    ttk.Label(
+    _shop_label(
         permanent_buffs,
         text=(
             '1. Buy a unit on Units. 2. Select it below. 3. Buy lasting buff '
@@ -821,7 +838,6 @@ def build_shop_tab(self, workspace_tabs):
             ('state', 'State', 160),
             ('price', 'Next Price', 100),
         ),
-        height=10,
         cameos=True,
     )
     self.shop_permanent_buff_tree.column('decrease', stretch=False, anchor='center')
@@ -835,7 +851,7 @@ def build_shop_tab(self, workspace_tabs):
     self.shop_permanent_buff_info_var = tk.StringVar(
         value='Select a permanently unlocked unit, then choose a buff.'
     )
-    ttk.Label(
+    _shop_label(
         permanent_buffs,
         textvariable=self.shop_permanent_buff_info_var,
         wraplength=620,
@@ -862,7 +878,7 @@ def build_shop_tab(self, workspace_tabs):
     permanent_tabs.add(permanent_power_buffs, text='Permanent Power Buffs')
     permanent_power_buffs.columnconfigure(0, weight=1)
     permanent_power_buffs.rowconfigure(2, weight=1)
-    ttk.Label(
+    _shop_label(
         permanent_power_buffs,
         text=(
             '1. Buy a power on Powers. 2. Select it below. 3. Buy lasting '
@@ -907,7 +923,6 @@ def build_shop_tab(self, workspace_tabs):
             ('state', 'State', 160),
             ('price', 'Next Price', 100),
         ),
-        height=10,
         cameos=True,
     )
     self.shop_permanent_power_buff_tree.column(
@@ -925,7 +940,7 @@ def build_shop_tab(self, workspace_tabs):
     self.shop_permanent_power_buff_info_var = tk.StringVar(
         value='Select a permanently unlocked power, then choose a buff.'
     )
-    ttk.Label(
+    _shop_label(
         permanent_power_buffs,
         textvariable=self.shop_permanent_power_buff_info_var,
         wraplength=620,
@@ -952,7 +967,7 @@ def build_shop_tab(self, workspace_tabs):
     self.shop_ap_panel = ap_purchases
     ap_purchases.columnconfigure(0, weight=1)
     ap_purchases.rowconfigure(1, weight=1)
-    ttk.Label(
+    _shop_label(
         ap_purchases,
         textvariable=self.shop_ap_purchase_status_var,
         wraplength=620,
@@ -969,7 +984,6 @@ def build_shop_tab(self, workspace_tabs):
             ('status', 'Status', 210),
             ('cost', 'Gem Cost', 80),
         ),
-        height=10,
         cameos=True,
     )
     self.shop_ap_purchase_tree.bind(
@@ -990,14 +1004,30 @@ def build_shop_tab(self, workspace_tabs):
     self.shop_summary_panel = summary
     panels.add(summary, text='Run Summary')
     summary.columnconfigure(0, weight=1)
-    ttk.Label(
-        summary,
-        textvariable=self.shop_summary_var,
-        justify='left',
-        anchor='nw',
-        font=('Consolas', 10),
-        wraplength=620,
-    ).grid(row=0, column=0, sticky='nw')
+    summary.rowconfigure(0, weight=1)
+    palette = self.ui_palette()
+    summary_text = tk.Text(
+        summary, width=1, height=8, wrap='word', state='disabled',
+        font=('Consolas', 10), relief='flat', highlightthickness=0,
+        padx=6, pady=6, background=palette['field'],
+        foreground=palette['foreground'], selectbackground=palette['select'],
+        selectforeground=palette['select_foreground'],
+    )
+    self.shop_summary_text = summary_text
+    summary_scrollbar = ttk.Scrollbar(summary, orient='vertical', command=summary_text.yview)
+    summary_text.configure(yscrollcommand=summary_scrollbar.set)
+    summary_text.grid(row=0, column=0, sticky='nsew')
+    summary_scrollbar.grid(row=0, column=1, sticky='ns')
+
+    def refresh_summary_text(*_args):
+        first, _last = summary_text.yview()
+        summary_text.configure(state='normal')
+        summary_text.replace('1.0', 'end-1c', self.shop_summary_var.get())
+        summary_text.configure(state='disabled')
+        summary_text.yview_moveto(first)
+
+    self.shop_summary_var.trace_add('write', refresh_summary_text)
+    refresh_summary_text()
 
     history = ttk.Frame(panels, padding=8)
     self.shop_history_panel = history
@@ -1025,4 +1055,43 @@ def build_shop_tab(self, workspace_tabs):
         'write', lambda *_args: self.schedule_shop_search_refresh('permanent')
     )
     self.sync_shop_workspace()
+    tab_labels = (
+        (panels, run_shop, 'Current Run Shop', 'Shop'),
+        (panels, loadout, 'Current Loadout', 'Loadout'),
+        (panels, permanent, 'Permanent Unlocks', 'Unlocks'),
+        (panels, summary, 'Run Summary', 'Summary'),
+        (panels, history, 'Run History', 'History'),
+        (permanent_tabs, permanent_buffs, 'Permanent Unit Buffs', 'Unit Buffs'),
+        (permanent_tabs, permanent_power_buffs, 'Permanent Power Buffs', 'Power Buffs'),
+    )
+    compact_layout = None
+    stacked_actions = None
+
+    def layout(width):
+        nonlocal compact_layout, stacked_actions
+        self.layout_shop_content(width)
+        logical_width = width / (self.winfo_fpixels('1i') / 96)
+        compact = logical_width < 670
+        if compact != compact_layout:
+            compact_layout = compact
+            for notebook, page, full, short in tab_labels:
+                notebook.tab(page, text=short if compact else full)
+            filters.columnconfigure(0, weight=int(compact))
+            filters.columnconfigure(1, weight=int(not compact))
+            if compact:
+                query.grid_configure(row=2, column=0, columnspan=2, padx=0)
+            else:
+                query.grid_configure(row=0, column=1, columnspan=1, padx=(8, 0))
+
+        stack = logical_width < 520
+        if stack != stacked_actions:
+            stacked_actions = stack
+            self.shop_stock_lock_button.grid_configure(
+                columnspan=3 if stack else 1, sticky='e' if stack else '',
+                padx=0 if stack else (0, 8), pady=(0, 4) if stack else 0,
+            )
+            self.shop_purchase_button.grid_configure(row=2 if stack else 1)
+            self.shop_purchase_max_button.grid_configure(row=2 if stack else 1)
+
+    viewport.layout = layout
     viewport.bind_controls()

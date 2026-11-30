@@ -17,7 +17,9 @@ def _route_wheel(event):
 
 
 class ScrollableViewport(ttk.Frame):
-    def __init__(self, parent, background=None, *, padding=0, fill_height=True):
+    def __init__(
+        self, parent, background=None, *, padding=0, fill_height=True, horizontal=True
+    ):
         super().__init__(parent)
         self.fill_height = fill_height
         self.columnconfigure(0, weight=1)
@@ -28,14 +30,21 @@ class ScrollableViewport(ttk.Frame):
             yscrollincrement=24, xscrollincrement=24,
         )
         self.vertical = ttk.Scrollbar(self, command=self.canvas.yview)
-        self.horizontal = ttk.Scrollbar(self, orient='horizontal', command=self.canvas.xview)
-        self.canvas.configure(yscrollcommand=self.vertical.set, xscrollcommand=self.horizontal.set)
+        self.horizontal = None
+        self.canvas.configure(yscrollcommand=self.vertical.set)
         self.canvas.grid(row=0, column=0, sticky='nsew')
         self.vertical.grid(row=0, column=1, sticky='ns')
-        self.horizontal.grid(row=1, column=0, sticky='ew')
-        self.horizontal.grid_remove()
-        self.content = ttk.Frame(self.canvas, padding=padding)
-        self.window = self.canvas.create_window((0, 0), window=self.content, anchor='nw')
+        if horizontal:
+            self.horizontal = ttk.Scrollbar(self, orient='horizontal', command=self.canvas.xview)
+            self.canvas.configure(xscrollcommand=self.horizontal.set)
+            self.horizontal.grid(row=1, column=0, sticky='ew')
+            self.horizontal.grid_remove()
+        self._body = ttk.Frame(self.canvas)
+        self._body.columnconfigure(0, weight=1)
+        self._body.rowconfigure(0, weight=1)
+        self.content = ttk.Frame(self._body, padding=padding)
+        self.content.grid(row=0, column=0, sticky='nsew')
+        self.window = self.canvas.create_window((0, 0), window=self._body, anchor='nw')
         self.layout = None
         self._pending = None
         self.canvas.bind('<Configure>', self._configure, add='+')
@@ -53,6 +62,9 @@ class ScrollableViewport(ttk.Frame):
             self._pending = None
 
     def _configure(self, event):
+        if self.fill_height:
+            # Give the body a minimum while letting content changes resize it.
+            self._body.rowconfigure(0, minsize=event.height)
         if self.layout is not None:
             self.layout(event.width)
         self._schedule_resize()
@@ -63,7 +75,9 @@ class ScrollableViewport(ttk.Frame):
 
     def _resize(self):
         self._pending = None
-        width = max(self.canvas.winfo_width(), self.content.winfo_reqwidth())
+        width = self.canvas.winfo_width()
+        if self.horizontal is not None:
+            width = max(width, self.content.winfo_reqwidth())
         height = self.content.winfo_reqheight()
         if self.fill_height:
             height = max(self.canvas.winfo_height(), height)
@@ -71,17 +85,14 @@ class ScrollableViewport(ttk.Frame):
         if signature == getattr(self, '_size_signature', None):
             return
         self._size_signature = signature
-        # A natural-height window receives Configure events when descendants
-        # change their requested height, even while the canvas stays the same size.
-        self.canvas.itemconfigure(
-            self.window, width=width, height=height if self.fill_height else 0,
-        )
+        self.canvas.itemconfigure(self.window, width=width)
         self.canvas.configure(scrollregion=(0, 0, width, height))
-        if width > self.canvas.winfo_width():
-            self.horizontal.grid()
-        else:
-            self.horizontal.grid_remove()
-            self.canvas.xview_moveto(0)
+        if self.horizontal is not None:
+            if width > self.canvas.winfo_width():
+                self.horizontal.grid()
+            else:
+                self.horizontal.grid_remove()
+                self.canvas.xview_moveto(0)
 
     def bind_controls(self):
         """Keep nested lists scrolling locally, then scroll their outer pane."""
@@ -107,6 +118,8 @@ class ScrollableViewport(ttk.Frame):
             return
         direction = -1 if delta > 0 or number == 4 else 1
         axis = 'x' if event.state & 1 else 'y'
+        if axis == 'x' and self.horizontal is None:
+            return 'break'
         widget = event.widget
         if widget is not self.canvas and isinstance(widget, (tk.Canvas, tk.Text, tk.Listbox, ttk.Treeview)):
             view = getattr(widget, axis + 'view')()

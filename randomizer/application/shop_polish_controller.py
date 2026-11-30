@@ -814,21 +814,17 @@ class ShopPolishController(ShopArchipelagoController):
     ):
         buff_category = category in {'Unit Buffs', 'Power Buffs'}
         if not buff_category:
-            self.shop_buff_target_frame.pack_forget()
-            self.shop_catalogue_back_button.pack_forget()
+            self.shop_buff_target_frame.grid_remove()
+            self.shop_catalogue_back_button.grid_remove()
             if not self.shop_access_view_frame.winfo_manager():
-                self.shop_access_view_frame.pack(
-                    side='left', before=self.shop_search_label
-                )
+                self.shop_access_view_frame.grid()
             self._shop_buff_target_ids = {}
             return ''
-        self.shop_access_view_frame.pack_forget()
-        self.shop_buff_target_frame.pack(
-            side='left', before=self.shop_search_label
+        self.shop_access_view_frame.grid_remove()
+        self.shop_buff_target_frame.grid(
+            row=1, column=0, columnspan=2, sticky='ew', pady=(0, 4)
         )
-        self.shop_catalogue_back_button.pack(
-            side='left', before=self.shop_buff_target_frame, padx=(0, 10)
-        )
+        self.shop_catalogue_back_button.grid(row=0, column=0, sticky='w', pady=(0, 4))
         is_unit = category == 'Unit Buffs'
         self.shop_buff_target_label.configure(
             text='Upgrade unit:' if is_unit else 'Upgrade power:'
@@ -988,7 +984,7 @@ class ShopPolishController(ShopArchipelagoController):
         if not upgrade_view:
             tree.column(
                 'upgrades', width=130 if access_category else 0,
-                minwidth=100 if access_category else 0, stretch=access_category,
+                minwidth=75 if access_category else 0, stretch=access_category,
             )
             tree.heading('upgrades', text='Upgrades' if access_category else '')
             tree.heading('name', text='Effect' if buff_category else 'Reward')

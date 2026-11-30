@@ -842,9 +842,8 @@ class WindowController(GameModeNavigationController):
                 padx=(0 if column == 0 else 4, 0),
                 pady=(0 if row == 0 else 4, 0),
             )
-        self.shop_message_label.configure(wraplength=max(1, width - 140))
 
-        header_columns = 1 if logical_width < 520 else 3 if compact else 6
+        header_columns = 2 if logical_width < 520 else 3 if compact else 6
         for column in range(6):
             self.shop_header_frame.columnconfigure(
                 column, weight=1 if column < header_columns else 0
