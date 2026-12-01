@@ -247,15 +247,16 @@ def apply_unit_buff_value(values, target, buff_type, count):
         values[existing_key] = format_multiplier(base * multiplier)
     elif buff_type == 'speed':
         speed = str(capped_movement_speed(target, count))
+        _remove_case_insensitive(values, 'Speed')
         values['Speed'] = speed
-        # Jumpjet locomotion reads its own movement speed. Keep both fields
-        # aligned for hover aircraft such as Irkalla and Paradox Engine.
-        jumpjet_key = next(
-            (key for key in values if str(key).lower() == 'jumpjetspeed'),
-            None,
-        )
-        if jumpjet_key is not None:
-            values[jumpjet_key] = speed
+        # Native-unit overlays start empty. Read the jumpjet field from the
+        # effective baseline there, and from the template on full clones.
+        if (
+            target.get('jumpjet_speed', 0) > 0
+            or _value_case_insensitive(values, 'JumpjetSpeed') is not None
+        ):
+            _remove_case_insensitive(values, 'JumpjetSpeed')
+            values['JumpjetSpeed'] = speed
     elif buff_type == 'armor':
         multiplier = stacking_multiplier('armor', count)
         current_strength = resolved_safe_strength(target, values)

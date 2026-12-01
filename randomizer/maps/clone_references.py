@@ -436,6 +436,7 @@ def _target_with_effective_unit_stats(target, effective_values):
         ('passengers', 'Passengers'),
         ('cost', 'Cost'),
         ('speed', 'Speed'),
+        ('jumpjet_speed', 'JumpjetSpeed'),
     ):
         raw_value = _value_case_insensitive(effective_values, rules_key)
         if raw_value is None:

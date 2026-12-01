@@ -209,7 +209,9 @@ MANDATORY_EXCLUDED_BUFF_TYPE_IDS = {
     # units self-destruct before reaching the target, wasting the attack.
     # Keep this mandatory so retry assistance and externally supplied legacy
     # rewards cannot bypass the editable catalogue exclusion.
-    'range': SUICIDE_RANGE_EXCLUDED_UNIT_IDS,
+    # Kirov bombs also land at the firing point. Keep both airships over
+    # their target before releasing the payload.
+    'range': SUICIDE_RANGE_EXCLUDED_UNIT_IDS | frozenset({'ZEP', 'CZEP'}),
     # Rejuvenator needs healing output; Thor uses ammo for ability cooldowns.
     # Legacy stacks migrate to useful same-unit rewards below.
     'ammo': frozenset({'REJU', 'THOR', 'STHOR'}),
@@ -1551,6 +1553,16 @@ REWARD_POOL = (
     + ENEMY_REWARD_POOL
 )
 REWARD_BY_NAME = {reward.get('name'): reward for reward in REWARD_POOL if reward.get('name')}
+# Existing saves and Archipelago rooms may still grant these published items.
+for _retired_optics in ('Kirov Airship Optics I', 'Kirov Command Airship Optics I'):
+    REWARD_BY_NAME[_retired_optics] = {
+        'name': _retired_optics,
+        'description': 'Retired so the Kirov closes over its target before bombing.',
+        'rules': {},
+        'factions': ['Soviets'],
+        'kind': 'retired',
+        'retired_reward': True,
+    }
 REWARD_BY_BUFF_KEY = {
     (reward.get('unit'), reward.get('buff_type')): reward
     for reward in UNIT_BUFF_REWARDS

@@ -42,11 +42,10 @@ MAXIMUM_ENEMY_TRAP_ITEMS = sum(
     if reward.get("enemy_reward")
 )
 
-# Existing IDs and reward semantics are unchanged, and server slot data carries
-# its exact used-item map, location map, and signed state snapshot. Keeping
-# published catalogue checksums compatible lets already-hosted rooms reconnect
-# safely after additive reward catalogue changes.
+# Previously published rooms keep their signed item and mission mappings.
+# Removed Kirov optics resolve to retired rewards in the launcher.
 BACKWARD_COMPATIBLE_CATALOGUE_CHECKSUMS = frozenset({
+    "aa75e68002afa3f963b396d0eca43335c97f15b0f483a8b38c9ed2ef0e3dddac",
     "7a23e462fc403d4de98c998cb0d9a080c2db9a6fa53011198edc361870eb3cb6",
     "95688361a34d7c613ef10861d6be2611ab7841a0c993bf7a9ede0b86c651622b",
     "9e48592b713501cdc12d29acad98e34b1f2d0b046113e0f0ff6f37de519163d4",

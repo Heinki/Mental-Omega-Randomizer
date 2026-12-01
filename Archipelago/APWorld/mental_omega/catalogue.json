@@ -15481,13 +15481,6 @@
       "id": 81065757
     },
     {
-      "name": "Kirov Airship Optics I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81065758
-    },
-    {
       "name": "Kirov Airship Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -15584,13 +15577,6 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065771
-    },
-    {
-      "name": "Kirov Command Airship Optics I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81065772
     },
     {
       "name": "Kirov Command Airship Rapid Regeneration I",
@@ -34428,7 +34414,7 @@
       ]
     }
   ],
-  "catalogue_checksum": "aa75e68002afa3f963b396d0eca43335c97f15b0f483a8b38c9ed2ef0e3dddac",
+  "catalogue_checksum": "2fbf526b2ac1eeeeacc0518919b6aa219418d3e4f820c5877e9513bc001dee28",
   "locations": [
     {
       "name": "Allied 01: RED DAWN RISING - Objective 1 - Reward 1",
