@@ -81,24 +81,36 @@ def map_fingerprint(root, source):
     return hashlib.sha256(canonical.encode('latin-1')).hexdigest()
 
 
-def _clear_scenario_scripts(rows):
+def _clear_scenario_scripts(rows, rules):
     """Convert authored standard maps into ordinary Conquest skirmishes.
 
     Remove the complete source trigger graph, including attached object tags.
-    Native terrain, scenery, resources and authored start positions remain.
+    Keep the terrain, resources, starting positions and supported scenery.
     """
     houses = set(rows.get('Houses', {}).values())
     for section in ('Triggers', 'Events', 'Actions', 'Tags', 'CellTags', 'VariableNames',
                     'TeamTypes', 'TaskForces', 'ScriptTypes', 'AITriggerTypes',
                     'AITriggerTypesEnable', 'Houses', 'Countries', 'Digest', *houses):
         rows.pop(section, None)
-    for section, tag_index in (('Structures', 6), ('Units', 7), ('Infantry', 8), ('Aircraft', 7)):
-        for key, value in rows.get(section, {}).items():
+    definitions = {name.casefold(): name for name in (*rows, *rules)}
+    for section, registry, tag_index in (('Structures', 'BuildingTypes', 6),
+            ('Units', 'VehicleTypes', 7), ('Infantry', 'InfantryTypes', 8),
+            ('Aircraft', 'AircraftTypes', 7)):
+        registered = {kind.casefold() for source in (rules, rows)
+                      for kind in source.get(registry, {}).values()}
+        placements = rows.get(section, {})
+        for key, value in list(placements.items()):
             fields = value.split(',')
+            kind = fields[1].strip().casefold()
+            # Standard maps can contain props defined only by other game modes.
+            if kind not in registered or kind not in definitions:
+                del placements[key]
+                continue
+            fields[1] = definitions[kind]
             fields[tag_index] = 'None'
             if fields[0] in houses and fields[0] not in ('Neutral', 'Special'):
                 fields[0] = 'Neutral'
-            rows[section][key] = ','.join(fields)
+            placements[key] = ','.join(fields)
 
 
 def catalogue(root):
@@ -437,7 +449,7 @@ def render(root, state, attempt_id, *, game_speed=2, coop_slot=0, endpoints=None
         raise ValueError('Invalid game speed.')
     rules = _validate_runtime(root, battle)
     rows = _map_rows(source)
-    _clear_scenario_scripts(rows)
+    _clear_scenario_scripts(rows, rules)
     for section, values in rows.items():
         rules.setdefault(section, {}).update(values)
     rows.setdefault('Basic', {}).update(Name='Conquest: ' + battle['map']['name'],
