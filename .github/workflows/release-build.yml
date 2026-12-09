@@ -40,6 +40,8 @@ jobs:
           python tools/write_release_manifest.py --verify-tag-only
           --tag "$env:RELEASE_TAG"
 
+      - name: Validate committed APWorld
+        run: python Archipelago/build_apworld.py --verify-checked-in
       - name: Install pinned build dependencies
         run: python -m pip install --disable-pip-version-check -r requirements-build.txt
 
