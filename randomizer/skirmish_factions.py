@@ -94,12 +94,16 @@ def map_countries(root, definition, *, rows=None):
     }
 
 
-def mission_countries(mission):
+def mission_countries(mission, *, reward_mode=None):
     """Use discovered map support, including for runs saved before the picker."""
     from randomizer.skirmish import playable_countries
     countries = playable_countries()
     supported = mission.get('skirmish_map', {}).get('countries', tuple(countries.values()))
-    return {label: country for label, country in countries.items() if country in supported}
+    return {
+        label: country for label, country in countries.items()
+        if country in supported
+        and (reward_mode != 'Standard' or faction_for_country(country) != 'Foehn')
+    }
 
 
 def faction_for_country(country):
@@ -111,16 +115,18 @@ def faction_for_country(country):
     return next(label for label, value in playable_countries().items() if value == country)
 
 
-def selected_mission(mission, selections):
+def selected_mission(mission, selections, *, reward_mode=None):
     """Keep the saved mission code, map weight, and progression receipt intact."""
     if not mission or not mission.get('skirmish'):
         return mission
-    countries = mission_countries(mission)
+    countries = mission_countries(mission, reward_mode=reward_mode)
     country = selections.get(mission['scenario']) if isinstance(selections, dict) else None
     if country not in countries.values():
         country = mission['skirmish_country']
     if country not in countries.values():
-        raise ValueError('This Skirmish has no supported selected faction.')
+        country = next(iter(countries.values()), None)
+    if country is None:
+        return None
     label = next(label for label, value in countries.items() if value == country)
     faction = faction_for_country(country)
     return dict(mission, skirmish_country=country, side=faction, faction=faction,

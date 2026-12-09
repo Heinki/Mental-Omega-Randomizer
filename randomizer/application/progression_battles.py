@@ -73,8 +73,13 @@ class ProgressionBattlesController:
     def selected_mission(self):
         self._sync_skirmish_references()
         from randomizer.skirmish_factions import selected_mission
-        return selected_mission(super().selected_mission(),
-                                self.config.get('skirmish_factions', {}))
+        mission = super().selected_mission()
+        return selected_mission(mission, self.config.get('skirmish_factions', {}),
+                                reward_mode=self.active_reward_mode()) or mission
+
+    def on_reward_mode_changed(self, event=None):
+        super().on_reward_mode_changed(event)
+        self.refresh_progress_view(refresh_unlocks=False)
 
     def refresh_progress_view(self, *, refresh_unlocks=True):
         result = super().refresh_progress_view(refresh_unlocks=refresh_unlocks)
@@ -481,7 +486,13 @@ class ProgressionBattlesController:
         if process is not None and process.poll() is None:
             return
         from randomizer.skirmish_factions import selected_mission
-        mission = selected_mission(mission, self.config.get('skirmish_factions', {}))
+        mission = selected_mission(mission, self.config.get('skirmish_factions', {}),
+                                   reward_mode=self.active_reward_mode())
+        if mission is None:
+            messagebox.showwarning('Skirmish Faction Unavailable',
+                                   'This Skirmish has no faction available in the active reward mode.',
+                                   parent=self)
+            return
         code, country = mission['code'], mission['skirmish_country']
         definition = deepcopy(mission['skirmish_map'])
         definition['path'] = str(GAME_ROOT / definition['path'])

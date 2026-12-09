@@ -34,8 +34,13 @@ class SkirmishFactionPicker(ttk.Frame):
         if not mission or not mission.get('skirmish'):
             self.grid_remove()
             return
-        self.countries = mission_countries(mission)
-        current = selected_mission(mission, self.app.config.get('skirmish_factions', {}))
+        reward_mode = self.app.active_reward_mode()
+        self.countries = mission_countries(mission, reward_mode=reward_mode)
+        if not self.countries:
+            self.grid_remove()
+            return
+        current = selected_mission(
+            mission, self.app.config.get('skirmish_factions', {}), reward_mode=reward_mode)
         self.combo.configure(values=tuple(self.countries),
                              state='readonly' if editable else 'disabled')
         self.value.set(next(label for label, country in self.countries.items()
