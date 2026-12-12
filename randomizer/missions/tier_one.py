@@ -225,97 +225,84 @@ def _random_tier_one_variant(rng, role, family):
         return variants[0][0]
     return rng.choice(variants)[0]
 
-def random_chaos_tier_one_unit_ids(rng, excluded_unit_ids=()):
-    """Fill every available combat role while preserving unrestricted seeds."""
-    excluded = {
-        str(unit_id or '').upper()
-        for unit_id in excluded_unit_ids
-        if unit_id
+def _chaos_starter_candidates(role):
+    if role in TIER_ONE_DEFENSE_ROLE_UNITS:
+        yield from TIER_ONE_DEFENSE_ROLE_UNITS[role].values()
+    else:
+        for family in TIER_ONE_ROLE_UNITS[role]:
+            for unit_id, _category in _tier_one_variant_entries(role, family):
+                yield unit_id
+
+
+def _fill_chaos_starters(rng, roles, rolled, excluded_unit_ids):
+    """Keep the original rolls and refill blocked roles from their allowed pool."""
+    excluded = {str(value).upper() for value in excluded_unit_ids if value}
+    if not excluded.intersection(rolled):
+        return tuple(dict.fromkeys(rolled))
+
+    choices = {
+        role: tuple(dict.fromkeys(
+            unit_id for unit_id in _chaos_starter_candidates(role)
+            if unit_id not in excluded
+        ))
+        for role in roles
     }
+    preferred = dict(zip(roles, rolled))
+
+    def priority(role):
+        # Reserve sole choices first. A dual-role starter can then cover the
+        # narrower role while the other takes a distinct allowed alternative.
+        if len(choices[role]) == 1:
+            return 0
+        return 1 if preferred[role] in choices[role] else 2
+
+    selected = {}
+    for role in sorted(roles, key=priority):
+        available = [item for item in choices[role] if item not in selected.values()]
+        if preferred[role] in available:
+            selected[role] = preferred[role]
+        elif available:
+            selected[role] = rng.choice(available)
+    return tuple(selected[role] for role in roles if role in selected)
+
+
+def random_chaos_tier_one_unit_ids(rng, excluded_unit_ids=()):
+    """Roll the original faction mix before resolving exclusions."""
     families = list(STANDARD_TIER_ONE_FAMILIES) + ['foehn']
     rng.shuffle(families)
-    role_families = list(zip(TIER_ONE_GROUND_ROLES, families))
     units = [
         _random_tier_one_variant(rng, role, family)
-        for role, family in role_families
+        for role, family in zip(TIER_ONE_GROUND_ROLES, families)
     ]
     aircraft_family = rng.choice(STANDARD_TIER_ONE_FAMILIES)
-    role_families.append(('basic_aircraft', aircraft_family))
-    units.append(_random_tier_one_variant(
-        rng, 'basic_aircraft', aircraft_family
-    ))
-    for index, (role, _family) in enumerate(role_families):
-        if units[index] not in excluded:
-            continue
-        candidate_families = (
-            STANDARD_TIER_ONE_FAMILIES
-            if role == 'basic_aircraft'
-            else STANDARD_TIER_ONE_FAMILIES + ('foehn',)
-        )
-        candidates = tuple(dict.fromkeys(
-            entry[0]
-            for family in candidate_families
-            for entry in _tier_one_variant_entries(role, family)
-            if entry[0] not in excluded
-        ))
-        units[index] = rng.choice(candidates) if candidates else ''
+    units.append(_random_tier_one_variant(rng, 'basic_aircraft', aircraft_family))
+    units = _fill_chaos_starters(
+        rng, (*TIER_ONE_GROUND_ROLES, 'basic_aircraft'), units, excluded_unit_ids,
+    )
 
     naval_families = list(STANDARD_TIER_ONE_FAMILIES) + ['foehn']
     rng.shuffle(naval_families)
-    naval_role_families = list(zip(TIER_ONE_NAVAL_ROLES, naval_families))
     naval_units = [
         _random_tier_one_variant(rng, role, family)
-        for role, family in naval_role_families
+        for role, family in zip(TIER_ONE_NAVAL_ROLES, naval_families)
     ]
-    for index, (role, _family) in enumerate(naval_role_families):
-        if naval_units[index] not in excluded:
-            continue
-        candidates = tuple(dict.fromkeys(
-            entry[0]
-            for family in STANDARD_TIER_ONE_FAMILIES + ('foehn',)
-            for entry in _tier_one_variant_entries(role, family)
-            if entry[0] not in excluded
-            and entry[0] not in naval_units[:index]
-        ))
-        if not candidates:
-            candidates = tuple(dict.fromkeys(
-                entry[0]
-                for family in STANDARD_TIER_ONE_FAMILIES + ('foehn',)
-                for entry in _tier_one_variant_entries(role, family)
-                if entry[0] not in excluded
-            ))
-        naval_units[index] = rng.choice(candidates) if candidates else ''
-    return tuple(dict.fromkeys(
-        unit_id for unit_id in (*units, *naval_units) if unit_id
-    ))
+    return units + _fill_chaos_starters(
+        rng, TIER_ONE_NAVAL_ROLES, naval_units, excluded_unit_ids,
+    )
+
 
 def random_chaos_tier_one_defense_ids(rng, excluded_unit_ids=()):
-    """Fill both available defense roles while preserving unrestricted seeds."""
-    excluded = {
-        str(unit_id or '').upper()
-        for unit_id in excluded_unit_ids
-        if unit_id
-    }
+    """Prefer distinct factions, allowing the same faction to fill both roles."""
     families = list(STANDARD_TIER_ONE_FAMILIES) + ['foehn']
     rng.shuffle(families)
-    selected = list(
+    defenses = [
         TIER_ONE_DEFENSE_ROLE_UNITS[role][family]
         for role, family in zip(TIER_ONE_DEFENSE_ROLES, families)
+    ]
+    return _fill_chaos_starters(
+        rng, TIER_ONE_DEFENSE_ROLES, defenses, excluded_unit_ids,
     )
-    if not excluded:
-        return tuple(selected)
-    for index, role in enumerate(TIER_ONE_DEFENSE_ROLES):
-        if selected[index] not in excluded:
-            continue
-        candidates = tuple(dict.fromkeys(
-            TIER_ONE_DEFENSE_ROLE_UNITS[role][family]
-            for family in STANDARD_TIER_ONE_FAMILIES + ('foehn',)
-            if TIER_ONE_DEFENSE_ROLE_UNITS[role][family] not in excluded
-        ))
-        selected[index] = rng.choice(candidates) if candidates else ''
-    return tuple(dict.fromkeys(
-        unit_id for unit_id in selected if unit_id
-    ))
+
 
 def _selected_tier_one_roles(selected_ids):
     roles = {
