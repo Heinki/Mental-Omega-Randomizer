@@ -106,6 +106,10 @@ class _AuditLauncher(LaunchController):
             "Stalin's Fist Recon Package I",
             "Stalin's Fist Stealth Systems I",
             "Stalin's Fist Sensor Suite I",
+            'Allied Engineer Stealth Systems I',
+            'Soviet Engineer Stealth Systems I',
+            'Epsilon Engineer Stealth Systems I',
+            'Foehn Engineer Stealth Systems I',
             'Stinger Access',
             'Tanya Access',
         ]
@@ -826,13 +830,48 @@ def _assert_enemy_power_cooldowns(missions):
     print(f'Campaign AI power cooldown audit: {isolated}', flush=True)
 
 
-def _assert_native_mcvs_untouched(source_path, generated_path, context):
-    """MCV rewards stay cloned but deploy into unchanged native Yards."""
+def _assert_engineer_boarding(source, generated, context):
+    """Compare installed driver-removal triggers with registered player Engineers."""
+    drivers = {
+        key for key, action in source.get('Actions', {}).items()
+        if any(group[0] == '147' for group in parse_action_groups(action)[1])
+    }
+    for key in drivers:
+        if generated['Actions'].get(key) != source['Actions'][key]:
+            raise AssertionError(f'{context} changed driver removal action {key}')
+    removes_drivers = bool(drivers) or any(
+        step.partition(',')[0].strip() == '66'
+        for script in source.get('ScriptTypes', {}).values()
+        for key, step in source.get(script, {}).items()
+        if key.isdigit()
+    )
+    # Include compact Engineering Team payload IDs as well as factory clones.
+    found_cloak = False
+    for unit in generated.get('InfantryTypes', {}).values():
+        values = generated.get(unit, {})
+        if values.get('Engineer') != 'yes':
+            continue
+        if values.get('CanDrive') != 'yes' or values.get('VehicleThief') == 'yes':
+            raise AssertionError(f'{context} changed vehicle access for {unit}')
+        cloaked = values.get('Cloakable') == 'yes'
+        found_cloak |= cloaked
+        toggle = values.get('Cloakable.Deployed') == 'yes'
+        if toggle != (removes_drivers and cloaked):
+            raise AssertionError(f'{context} incorrect boarding cloak for {unit}')
+        if toggle and (values.get('Deployer'), values.get('DeployFire')) != ('yes', 'yes'):
+            raise AssertionError(f'{context} missing Engineer deployment for {unit}')
+    if not found_cloak:
+        raise AssertionError(f'{context} missing Stealth Systems Engineer')
+
+
+def _assert_campaign_vehicles(source_path, generated_path, context):
+    """Check Engineer boarding and deployment into unchanged native Yards."""
     source_lines = source_path.read_text(encoding='utf-8-sig').splitlines()
     source = all_section_value_maps_preserve(source_lines)
     generated = all_section_value_maps_preserve(
         generated_path.read_text(encoding='utf-8-sig').splitlines()
     )
+    _assert_engineer_boarding(source, generated, context)
     # Unchanged buildings inherit installed prerequisites without a generated
     # map section. Locked rewards no longer create incidental building clones
     # that used to mask this omission in the audit.
@@ -952,7 +991,7 @@ def _assert_all_mission_mcv_mode(
             )
         generated_path = GENERATED_MAP_DIR / mission['scenario'].upper()
         _assert_miner_docking(generated_path)
-        _assert_native_mcvs_untouched(
+        _assert_campaign_vehicles(
             launcher.extract_campaign_map(mission['scenario']),
             generated_path,
             mission['code'],
@@ -1570,7 +1609,7 @@ def main():
             if not generated_path.is_file():
                 raise AssertionError(f'Missing generated map {generated_path}')
             _assert_miner_docking(generated_path)
-            _assert_native_mcvs_untouched(
+            _assert_campaign_vehicles(
                 launcher.extract_campaign_map(mission['scenario']),
                 generated_path,
                 mission['code'],

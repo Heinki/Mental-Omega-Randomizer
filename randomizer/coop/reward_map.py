@@ -5,7 +5,9 @@ from __future__ import annotations
 import hashlib
 import re
 
-from randomizer.maps.buff_values import apply_unit_buff_value, apply_weapon_buff_value
+from randomizer.maps.buff_values import (
+    apply_unit_buff_value, apply_weapon_buff_value, configure_engineer_cloak,
+)
 from randomizer.maps.base import cloned_superweapon_plan
 from randomizer.maps.power_buffs import apply_power_buffs_to_unlock_rewards
 from randomizer.maps._shared import (
@@ -248,6 +250,7 @@ def apply_coop_rewards(lines: list[str], manifest: dict, family: str, *,
             amount = unit_counts[buff_type]
             if not apply_unit_buff_value(values, effective_target, buff_type, amount):
                 raise ValueError(f'Cannot apply {buff_type} to {source_id}')
+        configure_engineer_cloak(values, source_id, map_sections)
         for buff_type in sorted(set(unit_counts) - set(_BUFF_ORDER)):
             amount = unit_counts[buff_type]
             if buff_type in {'build_limit', 'building_limit'}:

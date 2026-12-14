@@ -2,6 +2,17 @@
 
 This document is the authoritative implementation reference. Player-facing option semantics are intentionally kept in [README_RANDOMIZER.md](README_RANDOMIZER.md#settings-reference) so they are not duplicated here.
 
+## Engineer boarding and Stealth Systems
+
+On Eagle Fly Free, a cloaked Engineer receives a move order instead of
+boarding an empty Abrams even with `CanDrive=yes`. `CloakStop=yes` still
+blocks the initial order from rest. Missions using trigger action 147 or
+team script 66 now give player Engineer clones with Stealth Systems a
+deploy toggle. They start visible and cloak only while deployed. The
+temporary art overlay uses the installed Engineer sequence's down, prone,
+fire-prone and up frames for deployment. Native Engineers, vehicle tags,
+driver protection and trigger ownership stay as authored.
+
 ## Progression skirmish result detection
 
 `SkirmishResultWatch` uses the same solo victory contract as

@@ -729,6 +729,24 @@ def generated_unit_art_aliases(map_path, art_text, include_nanofiber=True):
             (configured_cameo or {}).get('art_id') or image_id
         ).upper()
         source_art = art_sections.get(source_art_id, {})
+        if (values.get('engineer') == 'yes'
+                and values.get('cloakable.deployed') == 'yes'):
+            # All four Engineer models already have prone frames. Reuse
+            # them for the deploy toggle without replacing the normal art.
+            sequence = source_art.get('sequence', '')
+            frames = art_sections.get(sequence.upper(), {})
+            deploy = {
+                key: frames[source]
+                for key, source in (
+                    ('Deploy', 'down'), ('Deployed', 'prone'),
+                    ('DeployedFire', 'fireprone'), ('Undeploy', 'up'),
+                )
+                if key.lower() not in frames and source in frames
+            }
+            if deploy:
+                if 'deployedidle' not in frames:
+                    deploy['DeployedIdle'] = '0,0,0'
+                aliases[sequence] = deploy
         cameo = source_art.get('cameopcx')
         alt_cameo = source_art.get('altcameopcx')
         if name == 'jackal racer prototype':

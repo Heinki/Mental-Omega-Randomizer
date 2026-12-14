@@ -5,6 +5,7 @@ import re
 from .definitions import (
     BUFF_EFFECTS,
     BUFF_TARGETS,
+    ENGINEER_UNIT_IDS,
     NONTRAINABLE_UNIT_IDS,
     RETIRED_REWARD_BY_NAME,
     REWARD_ALIASES,
@@ -701,6 +702,9 @@ def buff_effect_lines(
             ' seconds',
         )
     if buff_type == 'cloak':
+        if reward.get('unit') in ENGINEER_UNIT_IDS:
+            return [f'{prefix}Cloaking enabled. On maps with empty vehicles, '
+                    'deploy to cloak and undeploy to board.']
         return [stacked(f'{prefix}Cloaking enabled')]
     if buff_type == 'sensors':
         sensor_range = int(round(

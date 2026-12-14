@@ -6,6 +6,7 @@ from ._shared import (
     BUFF_EFFECTS,
     BUFF_TARGETS,
     CLONE_REQUIRED_BUFF_TYPES,
+    ENGINEER_UNIT_IDS,
     MANDATORY_EXCLUDED_BUFF_TYPE_IDS,
     RANDOMIZER_TYPE_LIST_KEY_START,
     WEAPON_STAT_BUFF_TYPES,
@@ -17,6 +18,7 @@ from ._shared import (
     expand_equivalent_role_buffs,
     linked_buff_variant_ids,
     map_house_records,
+    parse_action_groups,
     player_controlled_houses,
     player_house_from_map,
     resolve_configured_helper_houses,
@@ -152,6 +154,34 @@ def veteran_armor_safety_rules(lines, installed_sections):
             'VeteranArmor': format_multiplier(installed_multiplier),
         },
     }
+
+
+def configure_engineer_cloak(values, unit_id, map_sections):
+    """Keep Stealth Systems optional where the mission leaves empty vehicles."""
+    if unit_id not in ENGINEER_UNIT_IDS or values.get('Cloakable') != 'yes':
+        return
+
+    # Ares refuses the boarding order while cloaked, even with CanDrive=yes
+    # and CloakStop=yes. Check action opcodes, not waypoint/house arguments.
+    sections = {name.lower(): section for name, section in map_sections.items()}
+    removes_drivers = any(
+        group[0] == '147'
+        for action in sections.get('actions', {}).values()
+        for group in parse_action_groups(action)[1]
+    ) or any(
+        step.partition(',')[0].strip() == '66'
+        for script in sections.get('scripttypes', {}).values()
+        for key, step in sections.get(script.lower(), {}).items()
+        if key.isdigit()
+    )
+    if removes_drivers:
+        values.update({
+            'Deployer': 'yes',
+            'DeployFire': 'yes',
+            'Cloakable.Deployed': 'yes',
+            'UIDescription': 'NOSTR:Deploy to cloak. Undeploy to take empty vehicles.',
+        })
+
 
 def apply_unit_buff_value(values, target, buff_type, count):
     if buff_type == 'health':

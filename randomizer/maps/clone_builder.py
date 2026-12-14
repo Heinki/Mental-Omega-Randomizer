@@ -34,6 +34,7 @@ from .buff_values import (
     _register_map_type,
     apply_unit_buff_value,
     apply_weapon_buff_value,
+    configure_engineer_cloak,
     normalize_unit_strength,
     unit_reload_timing_values,
 )
@@ -1674,6 +1675,8 @@ def build_player_clone_sections(
             )
             section_rules[reference_clone_id] = reference_values
             reference_clone_id_by_source[unit_id] = reference_clone_id
+        # Locked, uncloaked reference copies must not inherit a deploy toggle.
+        configure_engineer_cloak(clone_values, target_unit_id, native_map_sections)
         if safe_direct_rewrite:
             direct_replacements[unit_id] = reference_clone_id
         if not build_only_clone and not preserve_native_engineer_references:
