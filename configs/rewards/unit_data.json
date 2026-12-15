@@ -522,7 +522,8 @@
         "pcx": "morhcanicon.pcx"
       },
       "YURIX2": {
-        "source_pcx": "yuriicon.pcx",
+        "image": "yuri_prime.png",
+        "pcx": "moryurixicon.pcx",
         "art_id": "YURIX"
       }
     },

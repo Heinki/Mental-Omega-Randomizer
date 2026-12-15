@@ -1233,8 +1233,14 @@ def validate_special_roster_contracts():
     ):
         errors.append(f'YURIX2 target metadata={yuri_target!r}')
     yuri_cameo = UNIT_SIDEBAR_IMAGES.get('YURIX2', {})
-    if yuri_cameo != {'source_pcx': 'yuriicon.pcx', 'art_id': 'YURIX'}:
+    if yuri_cameo != {
+        'image': 'yuri_prime.png',
+        'pcx': 'moryurixicon.pcx',
+        'art_id': 'YURIX',
+    }:
         errors.append(f'YURIX2 cameo mapping={yuri_cameo!r}')
+    if not (SOURCE_DIR / 'assets' / 'yuri_prime.png').is_file():
+        errors.append('Yuri Prime cameo asset is missing')
     for key in (
         'AttachEffect.Animation', 'AttachEffect.Duration',
         'ImmuneToPsionicWeapons', 'OpenTransportWeapon',
