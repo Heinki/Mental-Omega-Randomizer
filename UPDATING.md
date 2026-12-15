@@ -97,13 +97,18 @@ APWorld archive version. Version-tag builds also require the tag to match
 assets before publishing. Build a new version rather than changing the assets
 of an already published release.
 
-Players on versions without the updater must download an updater-enabled
-launcher manually once. They can then accept future releases inside the launcher.
+If the installed launcher cannot start or finish an update, close it and
+download `MentalOmegaRandomizer.exe` and `mental_omega.apworld` from the same
+stable release. Place both files in the Mental Omega folder, replacing the
+previous copies. Keep `RandomizerLauncherData` in place to retain saves and
+settings. Use this manual update once for 1.50 or 1.51 if startup fails with
+`KeyError: 'CALAB'` or the update reports that the launcher is busy.
 
 ## Repairing missing release metadata
 
-Reloaded V2.2, Mental Omega V1.49, and DTA V2.7 were published with only their
-EXE and APWorld. Older updaters reject these releases before showing a prompt.
+Mental Omega releases including V1.49 and V1.54 were published with only their
+EXE and APWorld. Updaters that predate GitHub digest support reject these
+releases before showing a prompt.
 Attach a format-1 `release_manifest.json` with `launcher_version` matching the
 published tag and `files` mapping the published EXE/APWorld names to SHA-256
 values. Use GitHub's asset `digest` values or hashes of the downloaded published

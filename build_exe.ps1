@@ -188,7 +188,6 @@ try {
         --noconfirm `
         --clean `
         --onefile `
-        --runtime-tmpdir . `
         --noupx `
         --optimize 1 `
         --windowed `

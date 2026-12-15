@@ -188,8 +188,6 @@ def build(output: Path) -> None:
             '--noconfirm',
             '--clean',
             '--onefile',
-            '--runtime-tmpdir',
-            '.',
             '--noupx',
             '--optimize',
             '1',
