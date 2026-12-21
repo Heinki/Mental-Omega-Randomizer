@@ -271,9 +271,28 @@ def validate_generated_unit_buff_changes(
                 valid = False
                 for peer_id in peers:
                     details = clone_handled.get(peer_id, {})
+                    timing_applied = False
+                    if buff_type == 'reload':
+                        timings = unit_reload_timing_values(
+                            details.get('clone_base_values', {}),
+                            BUFF_TARGETS.get(peer_id, target), count,
+                        )
+                        if timings:
+                            final_values = _lower_values(sections.get(
+                                str(details.get('clone_id') or ''), {},
+                            ))
+                            if any(
+                                _numeric(final_values.get(key.lower())) != float(value)
+                                for key, value in timings.items()
+                            ):
+                                continue
+                            timing_applied = True
                     if buff_type not in set(
                         details.get('clone_weapon_buff_types', ())
                     ):
+                        if timing_applied:
+                            valid = True
+                            break
                         continue
                     if _weapon_field_is_effective(
                         buff_type,
@@ -281,18 +300,6 @@ def validate_generated_unit_buff_changes(
                         details,
                         sections,
                     ):
-                        if buff_type == 'reload' and target.get('gattling_reload_cycle'):
-                            timings = unit_reload_timing_values(
-                                details.get('clone_base_values', {}), target, count,
-                            )
-                            final_values = _lower_values(sections.get(
-                                str(details.get('clone_id') or ''), {},
-                            ))
-                            if not timings or any(
-                                _numeric(final_values.get(key.lower())) != float(value)
-                                for key, value in timings.items()
-                            ):
-                                continue
                         valid = True
                         break
             else:
@@ -320,7 +327,9 @@ def validate_generated_unit_buff_changes(
                 applied.append(entry)
             else:
                 entry['reason'] = (
-                    'no changed private weapon field'
+                    'no effective private weapon or ammo recharge change'
+                    if buff_type == 'reload'
+                    else 'no changed private weapon field'
                     if buff_type in _WEAPON_BUFF_FIELDS
                     else 'no changed player-clone field'
                 )

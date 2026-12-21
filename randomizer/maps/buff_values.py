@@ -35,6 +35,7 @@ from .base import (
     parse_float,
 )
 from randomizer.config.tuning import (
+    automatic_ammo_reload_delays,
     stacked_cost,
     stacked_self_heal_rate,
     stacked_weapon_damage,
@@ -296,21 +297,19 @@ def apply_unit_buff_value(values, target, buff_type, count):
     return True
 
 def unit_reload_timing_values(base_values, target, count):
-    """Scale reviewed timed firing cycles without collapsing stage windows."""
-    if not target.get('gattling_reload_cycle') or count <= 0:
+    """Scale ammo recovery and reviewed timed firing cycles with weapon ROF."""
+    if count <= 0:
         return {}
-    if any(
+    timings = {
+        key: str(stacked_weapon_rof(delay, count))
+        for key, delay in automatic_ammo_reload_delays(base_values).items()
+    }
+    if not target.get('gattling_reload_cycle') or any(
         str(_value_case_insensitive(base_values, key, 'no')).casefold()
         not in {'yes', 'true', '1'}
         for key in ('IsGattling', 'Gattling.Cycle')
     ):
-        return {}
-    timings = {}
-    if parse_float(_value_case_insensitive(base_values, 'Ammo'), 0) > 0:
-        for key in ('Reload', 'EmptyReload'):
-            delay = parse_float(_value_case_insensitive(base_values, key), 0)
-            if delay > 1:
-                timings[key] = str(stacked_weapon_rof(delay, count))
+        return timings
     stages = int(parse_float(
         _value_case_insensitive(base_values, 'WeaponStages'), 0
     ))

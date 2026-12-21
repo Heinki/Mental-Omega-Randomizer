@@ -4,6 +4,7 @@ from copy import deepcopy
 from math import ceil, floor
 import re
 
+from randomizer.config.tuning import automatic_ammo_reload_delays
 from .buff_links import linked_types, rewrite_type_links
 from randomizer.final_fortress.player_perks import register_building_equivalent
 from randomizer.final_fortress.utilities import utility_updates
@@ -175,16 +176,24 @@ def apply_effects(writer, members, difficulty):
                        RequiredHouses=actor if kind in allowed else 'Neutral', ForbiddenHouses='')
             row.update(utilities.get(kind, {}))
             rewrite_type_links(row, aliases)
-            for field in weapon_fields(original):
+            combat_fields = [
+                field for field in weapon_fields(original)
+                if combat_weapon(rules, original[field])
+            ]
+            reload_factor = 1 + stats['reload'] / 100
+            if combat_fields and stats['reload']:
+                row.update({
+                    field: str(max(1, ceil(delay / reload_factor)))
+                    for field, delay in automatic_ammo_reload_delays(original).items()
+                })
+            for field in combat_fields:
                 name = original[field]
-                if not combat_weapon(rules, name):
-                    continue
                 if name not in weapons:
                     weapon = deepcopy(rules[name])
                     damage = (1 + stats['damage'] / 100) * (1.25 if difficulty == 'Impossible' and member['controller'] == 'ai' else 1)
                     weapon['Damage'] = str(max(1, floor(float(weapon['Damage']) * damage)))
                     if float(weapon.get('ROF', 0)) > 0:
-                        weapon['ROF'] = str(max(1, ceil(float(weapon['ROF']) / (1 + stats['reload'] / 100))))
+                        weapon['ROF'] = str(max(1, ceil(float(weapon['ROF']) / reload_factor)))
                     rank = perks.get('extended_arsenal', 0)
                     weapon['Range'] = f'{float(weapon["Range"]) + rank:g}'
                     if rank and float(weapon.get('ProjectileRange', 0)) > 0:

@@ -1487,6 +1487,9 @@
       ]
     },
     "native_production_gate_exclusions": {
+      "FEMPIRE": [
+        "YUNRU"
+      ],
       "ASIREN": [
         "TANY"
       ],

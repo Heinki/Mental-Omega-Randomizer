@@ -337,6 +337,16 @@ def player_unit_clone_rules(
     native_map_name_by_lower = {
         str(section).lower(): section for section in native_map_sections
     }
+    # Prefer the installed type's exact spelling when an authored country
+    # shares its case-folded ID (for example YUNRU and Yunru).
+    map_name_by_lower.update({
+        str(section).lower(): section for section in map_sections
+        if section in installed_sections
+    })
+    native_map_name_by_lower.update({
+        str(section).lower(): section for section in native_map_sections
+        if section in installed_sections
+    })
     reserved_ids = {str(section).lower() for section in installed_sections}
     reserved_ids.update(str(section).lower() for section in map_sections)
     forced_clone_ids = {

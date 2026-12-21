@@ -133,8 +133,9 @@ def unit_weapon_buff_rules(
             effective_values = _standalone_clone_values_from_maps(
                 installed_sections.get(installed_name, {})
                 if installed_name else {},
-                native_map_sections.get(native_name, {})
-                if native_name else {},
+                native_map_sections.get(
+                    unit_upper, native_map_sections.get(native_name, {}),
+                ),
             )
         possible = set(techno_type_possible_houses(
             lines,
@@ -180,8 +181,9 @@ def unit_weapon_buff_rules(
         effective_values = _standalone_clone_values_from_maps(
             installed_sections.get(installed_name, {})
             if installed_name else {},
-            native_map_sections.get(native_name, {})
-            if native_name else {},
+            native_map_sections.get(
+                unit_id, native_map_sections.get(native_name, {}),
+            ),
         )
         unsafe_unit_houses = sorted({
             house
@@ -396,7 +398,9 @@ def native_variant_unit_buff_rules(
         native_name = native_by_lower.get(native_unit_id.lower())
         base_values = _standalone_clone_values_from_maps(
             installed_sections.get(installed_name, {}) if installed_name else {},
-            native_map_sections.get(native_name, {}) if native_name else {},
+            native_map_sections.get(
+                native_unit_id, native_map_sections.get(native_name, {}),
+            ),
         )
         if not base_values:
             continue

@@ -78,6 +78,10 @@ MISSION_NATIVE_PRODUCTION_GATE_EXCLUSIONS = {
         {'SRED': ['SAPC']},
     ).items()
 }
+# Preserve the scripted para-drop even on older editable mission configs.
+MISSION_NATIVE_PRODUCTION_GATE_EXCLUSIONS.setdefault(
+    'FEMPIRE', frozenset({'YUNRU'}),
+)
 
 # Map-local sidebar aliases which duplicate an earned native source. When that
 # source has a player production clone, keep the alias usable by authored map

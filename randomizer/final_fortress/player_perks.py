@@ -4,6 +4,7 @@ from copy import deepcopy
 from math import ceil, floor
 import re
 
+from randomizer.config.tuning import automatic_ammo_reload_delays
 from randomizer.maps.buff_values import _register_map_type
 from randomizer.maps.enemy_scaling import _authored_tech_tier
 
@@ -406,6 +407,7 @@ def apply_player_types(writer, plan, rules, *, reserved_aliases=None):
             # initial ranks are also set explicitly on preplaced defenses.
             row.setdefault('VeteranAbilities', 'STRONGER')
             row.setdefault('EliteAbilities', 'STRONGER,FIREPOWER,ROF')
+        weapon_buff_applied = False
         for field, weapon in tuple(row.items()):
             if not re.fullmatch(r'(?:Elite)?(?:Primary|Secondary|Weapon\d+)', field) or weapon not in rules:
                 continue
@@ -417,6 +419,7 @@ def apply_player_types(writer, plan, rules, *, reserved_aliases=None):
             # multiply their launch-count pseudo damage.
             if base.get('Spawner', 'no').lower() == 'yes':
                 continue
+            weapon_buff_applied = True
             weapon_key = (weapon, percent, defense)
             if weapon_key not in weapons:
                 clone = writer.key()
@@ -431,6 +434,11 @@ def apply_player_types(writer, plan, rules, *, reserved_aliases=None):
                 _register_map_type(writer.sections, writer.lines, rules, 'WeaponTypes', clone)
                 weapons[weapon_key] = clone
             row[field] = weapons[weapon_key]
+        if weapon_buff_applied:
+            row.update({
+                field: str(max(1, ceil(delay / factor)))
+                for field, delay in automatic_ammo_reload_delays(row).items()
+            })
         for field in (*TYPE_REFERENCE_FIELDS, 'FreeUnit', 'PowersUpBuilding', 'Academy.Types'):
             if row.get(field):
                 row[field] = ','.join(aliases.get(part.strip(), part.strip()) for part in row[field].split(','))

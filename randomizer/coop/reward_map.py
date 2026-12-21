@@ -7,8 +7,9 @@ import re
 
 from randomizer.maps.buff_values import (
     apply_unit_buff_value, apply_weapon_buff_value, configure_engineer_cloak,
+    unit_reload_timing_values,
 )
-from randomizer.maps.base import cloned_superweapon_plan
+from randomizer.maps.base import cloned_superweapon_plan, _remove_case_insensitive
 from randomizer.maps.power_buffs import apply_power_buffs_to_unlock_rewards
 from randomizer.maps._shared import (
     STANDALONE_UNIT_RULE_TEMPLATES, STANDALONE_WEAPON_TEMPLATES,
@@ -215,7 +216,9 @@ def apply_coop_rewards(lines: list[str], manifest: dict, family: str, *,
             if key.lower() in {
                 'strength', 'cost', 'speed', 'sight', 'ammo', 'primary',
                 'secondary', 'eliteprimary', 'elitesecondary',
+                'reload', 'emptyreload', 'reloadincrement', 'manualreload',
             } or _weapon_key(key):
+                _remove_case_insensitive(values, key)
                 values[key] = value
         # Portable access replaces the source's campaign/factory gates. For
         # example, Stardust's installed stolen-tech flag otherwise silently
@@ -276,6 +279,11 @@ def apply_coop_rewards(lines: list[str], manifest: dict, family: str, *,
         weapon_counts = {
             key: value for key, value in unit_counts.items() if key in _WEAPON_BUFFS
         }
+        reload_timings = unit_reload_timing_values(
+            values, target, weapon_counts.get('reload', 0),
+        )
+        _remove_case_insensitive(values, *reload_timings)
+        values.update(reload_timings)
         if weapon_counts:
             weapon_targets = {
                 str(key).upper(): stats
@@ -382,6 +390,7 @@ def apply_coop_rewards(lines: list[str], manifest: dict, family: str, *,
             if key.lower() in {
                 'strength', 'armor', 'power', 'powered', 'cost', 'sight',
                 'ammo', 'storage', 'producecashamount', 'producecashdelay',
+                'reload', 'emptyreload', 'reloadincrement', 'manualreload',
                 'primary', 'secondary', 'eliteprimary', 'elitesecondary',
             } or _weapon_key(key):
                 for previous in list(values):

@@ -173,6 +173,57 @@ def check_units(missions, launcher_type):
     assert 'RACC' in inhibitors and 'MORPRACC' in inhibitors
 
 
+def check_fempire_yunru_and_ammo(missions, launcher_type):
+    """Audit the native objective hero and finite-ammo upgrades on Tainted Empire."""
+    from randomizer.config.tuning import stacked_weapon_rof, stacking_multiplier
+    from randomizer.ui.cameos import installed_rules_registry
+
+    mission = missions['FEMPIRE']
+    _, installed = installed_rules_registry(synchronous=True)
+    ammo_units = ('HTNK', 'ZEP', 'BUZZ', 'VIRUS', 'PROME')
+    access_names = (
+        'Yunru Access', 'Rhino Heavy Tank Access', 'Kirov Airship Access',
+        'Buzzard Access', 'Virus Access', 'Mastodon Access',
+    )
+    for progression in ('Mission List', 'Shop Mode'):
+        launcher = launcher_type(progression_mode=progression, enemy_effect_ids=[])
+        original = all_section_value_maps_preserve(
+            launcher.extract_campaign_map(mission['scenario']).read_text().splitlines()
+        )
+        launcher.player_rewards = [
+            *(REWARD_BY_NAME[name] for name in access_names),
+            REWARD_BY_BUFF_KEY[('YUNRU', 'veteran')],
+            *([REWARD_BY_BUFF_KEY[('YUNRU', 'health')]] * 3),
+            *(REWARD_BY_BUFF_KEY[(unit, 'reload')] for unit in ammo_units for _ in range(3)),
+        ]
+        sections = generate(launcher, mission)
+        yunru = sections['YUNRU']
+        assert yunru['TechLevel'] == original['YUNRU']['TechLevel'] == '11'
+        assert not yunru.get('Prerequisite.Negative')
+        expected_health = round(int(original['YUNRU']['Strength']) * stacking_multiplier('health', 3))
+        assert int(yunru['Strength']) == expected_health
+        assert 'VeteranInfantry' not in yunru
+        assert 'YUNRU' in sections['Yunru']['VeteranInfantry'].split(',')
+        for house in ('Yunru House', 'Yunru_AI House'):
+            for field in ('Country', 'PlayerControl', 'Allies'):
+                assert sections[house][field] == original[house][field], (house, field)
+        for team in ('01000135', '01000219', '01000326'):
+            for field in ('House', 'TaskForce', 'Script'):
+                assert sections[team][field] == original[team][field], (team, field)
+        assert sections['01000131']['0'] == original['01000131']['0'] == '1,YUNRU'
+        assert sections['LibraCloneSpecial']['ParaDrop.Types'] == 'YUNRU'
+        for unit in ammo_units:
+            clone = sections['MORP' + unit]
+            effective = {**installed[unit], **original.get(unit, {})}
+            for field in ('Reload', 'EmptyReload', 'ReloadIncrement'):
+                if field not in effective:
+                    continue
+                base = int(effective[field])
+                expected = stacked_weapon_rof(base, 3) if base > 1 else base
+                assert int(clone[field]) == expected, (progression, unit, field)
+        print(f'Tainted Empire: {progression}, native Yunru and automatic ammo recharge passed', flush=True)
+
+
 def check_bottleneck(missions, launcher_type):
     class DemolitionLauncher(launcher_type):
         def active_reward_settings(self):
@@ -740,6 +791,7 @@ def main():
     missions = {mission['code']: mission for mission in parse_missions(BATTLE_CLIENT_INI)}
     check_noise(missions, _AuditLauncher)
     check_units(missions, _AuditLauncher)
+    check_fempire_yunru_and_ammo(missions, _AuditLauncher)
     check_bottleneck(missions, _AuditLauncher)
     check_shrike_and_nanocharge(missions, _AuditLauncher)
     check_tempest(missions, _AuditLauncher)

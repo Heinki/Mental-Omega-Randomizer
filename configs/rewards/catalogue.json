@@ -722,7 +722,7 @@
         "id": "reload",
         "name": "Weapon Tuning",
         "setting_label": "Unit fire rate",
-        "description": "{plural} fire their weapons faster in future launched missions.",
+        "description": "{plural} fire their weapons faster and automatically replenish ammunition faster where applicable in future launched missions.",
         "requires_weapons": true,
         "requires_weapon_stat": "rof",
         "requires_weapon_min": 1,

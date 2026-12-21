@@ -365,7 +365,10 @@ def build_player_clone_sections(
         while current and current.lower() not in {item.lower() for item in ancestry}:
             ancestry.append(current)
             installed_country = installed_name_by_lower.get(current.lower())
-            native_country = native_map_name_by_lower.get(current.lower())
+            native_country = (
+                current if current in native_map_sections
+                else native_map_name_by_lower.get(current.lower())
+            )
             country_values = _standalone_clone_values_from_maps(
                 installed_sections.get(installed_country, {}) if installed_country else {},
                 native_map_sections.get(native_country, {}) if native_country else {},

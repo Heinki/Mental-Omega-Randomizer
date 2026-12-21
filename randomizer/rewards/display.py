@@ -18,6 +18,7 @@ from .definitions import (
 )
 from randomizer.config.tuning import (
     REWARD_PLANNING,
+    automatic_ammo_reload_delays,
     stacked_cost,
     stacked_self_heal_rate,
     stacked_weapon_damage,
@@ -26,6 +27,7 @@ from randomizer.config.tuning import (
     stacking_multiplier,
     stacking_stack_limit,
 )
+from randomizer.rewards.roster import randomizer_unit_template_values
 from randomizer.rewards.power_buff_definitions import (
     power_buff_effect_text,
     power_buff_stack_limit,
@@ -605,11 +607,26 @@ def buff_effect_lines(
         return weapon_text('Damage', 'damage', lambda base: stacked_weapon_damage(base, count))
 
     if buff_type == 'reload':
-        return weapon_text(
+        lines = weapon_text(
             'Fire rate', 'rof',
             lambda base: round((base / stacked_weapon_rof(base, count) - 1) * 100),
             minimum=1, unit='% faster', show_base=False,
         )
+        delays = automatic_ammo_reload_delays(
+            randomizer_unit_template_values().get(reward.get('unit'), {}),
+        )
+        if delays.get('Reload') == delays.get('EmptyReload'):
+            delays.pop('EmptyReload', None)
+        labels = {
+            'Reload': 'Ammo recharge',
+            'EmptyReload': 'Empty ammo recharge',
+            'ReloadIncrement': 'Extra ammo recharge delay',
+        }
+        for field, base in delays.items():
+            lines.extend(value_text(
+                labels[field], stacked_weapon_rof(base, count), base, ' frames',
+            ))
+        return lines
 
     if buff_type == 'range':
         return weapon_text(

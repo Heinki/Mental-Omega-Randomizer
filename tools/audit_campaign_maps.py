@@ -1680,11 +1680,13 @@ def main():
         _assert_taciturn_tier_three_weapon_clone(missions)
         _assert_reality_engineering_team_clone(missions)
         from tools.check_reported_regressions import (
-            check_bottleneck, check_noise, check_powerhouse_death_triggers, check_units,
+            check_bottleneck, check_fempire_yunru_and_ammo, check_noise,
+            check_powerhouse_death_triggers, check_units,
         )
         mission_by_code = {mission['code']: mission for mission in missions}
         check_noise(mission_by_code, _AuditLauncher)
         check_units(mission_by_code, _AuditLauncher)
+        check_fempire_yunru_and_ammo(mission_by_code, _AuditLauncher)
         check_bottleneck(mission_by_code, _AuditLauncher)
         check_powerhouse_death_triggers(mission_by_code, _AuditLauncher)
         if not any(

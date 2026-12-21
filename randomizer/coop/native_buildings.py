@@ -6,7 +6,9 @@ import hashlib
 import re
 
 from randomizer.maps.base import parse_float, resolved_native_designator_clone_rules
-from randomizer.maps.buff_values import apply_unit_buff_value, apply_weapon_buff_value
+from randomizer.maps.buff_values import (
+    apply_unit_buff_value, apply_weapon_buff_value, unit_reload_timing_values,
+)
 from randomizer.maps.clone_references import (
     _target_with_effective_unit_stats, prism_forwarding_clone_rules,
 )
@@ -88,6 +90,10 @@ def apply_building_reward_buffs(changes, source, values, target, counts,
 
     weapon_counts = {buff: count for buff, count in counts.items()
                      if buff in _WEAPON_BUFFS}
+    for field, value in unit_reload_timing_values(
+        values, target, weapon_counts.get('reload', 0),
+    ).items():
+        _set(values, field, value)
     if not weapon_counts:
         return
     targets = {str(name).upper(): stats

@@ -1,7 +1,8 @@
-"""Small, case-insensitive INI helpers used by map and launcher patching.
+"""Small INI helpers used by map and launcher patching.
 
 Mental Omega maps are INI-like but may contain repeated numeric lists and must
-retain their original ordering, so ConfigParser is not suitable here.
+retain their original ordering. Distinct section names can differ only in
+case, such as the YUNRU TechnoType and Yunru CountryType in Tainted Empire.
 """
 
 
@@ -114,31 +115,43 @@ def find_section_bounds(lines, section):
             # Support placement reads many generated type sections, including
             # absent types. Index all bounds once per map revision instead of
             # scanning the entire enlarged map for every individual lookup.
-            bounds = {}
+            exact_bounds = {}
+            folded_bounds = {}
             current = None
             start = None
             for index, line in enumerate(lines):
                 stripped = line.split(';', 1)[0].strip()
                 if stripped.startswith('[') and stripped.endswith(']'):
                     if current is not None:
-                        bounds.setdefault(current, (start, index))
-                    current = stripped[1:-1].strip().lower()
+                        exact_bounds.setdefault(current, (start, index))
+                        folded_bounds.setdefault(current.lower(), (start, index))
+                    current = stripped[1:-1].strip()
                     start = index
             if current is not None:
-                bounds.setdefault(current, (start, len(lines)))
-            lines._section_bounds_cache = bounds
-        return lines._section_bounds_cache.get(wanted, (None, None))
+                exact_bounds.setdefault(current, (start, len(lines)))
+                folded_bounds.setdefault(current.lower(), (start, len(lines)))
+            lines._section_bounds_cache = (exact_bounds, folded_bounds)
+        exact_bounds, folded_bounds = lines._section_bounds_cache
+        return exact_bounds.get(section, folded_bounds.get(wanted, (None, None)))
     start = None
+    fallback = (None, None)
+    exact = False
     for index, line in enumerate(lines):
         stripped = line.split(';', 1)[0].strip()
         if stripped.startswith('[') and stripped.endswith(']'):
             if start is not None:
-                bounds = (start, index)
-                return bounds
-            if stripped[1:-1].strip().lower() == wanted:
+                if exact:
+                    return start, index
+                if fallback[0] is None:
+                    fallback = (start, index)
+                start = None
+            name = stripped[1:-1].strip()
+            if name.lower() == wanted:
                 start = index
-    bounds = (None, None) if start is None else (start, len(lines))
-    return bounds
+                exact = name == section
+    if start is not None and (exact or fallback[0] is None):
+        return start, len(lines)
+    return fallback
 
 
 def section_lines(lines, section):
@@ -147,7 +160,7 @@ def section_lines(lines, section):
 
 
 def section_value_map(lines, section):
-    cache_key = section.lower()
+    cache_key = section
     if isinstance(lines, IniLines):
         cached = lines._section_values_cache.get(cache_key)
         if cached is not None:
@@ -163,7 +176,7 @@ def section_value_map(lines, section):
 
 
 def section_value_map_preserve(lines, section):
-    cache_key = section.lower()
+    cache_key = section
     if isinstance(lines, IniLines):
         cached = lines._section_values_preserve_cache.get(cache_key)
         if cached is not None:
@@ -280,16 +293,30 @@ def action_group_tokens(groups):
 
 def merge_ini_section_values(lines, section_values):
     """Merge many sections in one pass instead of rescanning per key."""
-    pending = {
-        section.lower(): (
-            section,
-            {key.lower(): (key, value) for key, value in values.items()},
-        )
-        for section, values in section_values.items()
-        if values
-    }
-    if not pending:
+    if not any(section_values.values()):
         return
+    # Match exact authored headers first. Country and unit IDs can differ
+    # only in case. Keep the existing case-insensitive fallback for callers
+    # that use a different spelling of an otherwise unambiguous section.
+    names = set()
+    first_by_lower = {}
+    for line in lines:
+        if not line.lstrip().startswith('['):
+            continue
+        stripped = line.split(';', 1)[0].strip()
+        if stripped.endswith(']'):
+            name = stripped[1:-1].strip()
+            names.add(name)
+            first_by_lower.setdefault(name.lower(), name)
+    pending = {}
+    for section, values in section_values.items():
+        if values:
+            name = section if section in names else first_by_lower.setdefault(
+                section.lower(), section,
+            )
+            pending.setdefault(name, {}).update({
+                key.lower(): (key, value) for key, value in values.items()
+            })
 
     output = []
     active_values = None
@@ -308,11 +335,11 @@ def merge_ini_section_values(lines, section_values):
         stripped = line.split(';', 1)[0].strip()
         if stripped.startswith('[') and stripped.endswith(']'):
             flush_missing_values()
-            section_key = stripped[1:-1].strip().lower()
+            section_key = stripped[1:-1].strip()
             active_key = section_key if section_key in pending and section_key not in found_sections else None
             if active_key is not None:
                 found_sections.add(active_key)
-                active_values = pending[active_key][1]
+                active_values = pending[active_key]
                 seen_keys = set()
             else:
                 active_values = None
@@ -331,8 +358,8 @@ def merge_ini_section_values(lines, section_values):
         output.append(line)
 
     flush_missing_values()
-    for section_key, (section, values) in pending.items():
-        if section_key in found_sections:
+    for section, values in pending.items():
+        if section in found_sections:
             continue
         if output and output[-1].strip():
             output.append('')

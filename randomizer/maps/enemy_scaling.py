@@ -36,6 +36,7 @@ from .buff_values import (
     apply_unit_buff_value,
     apply_weapon_buff_value,
     resolved_safe_strength,
+    unit_reload_timing_values,
 )
 from .clone_references import (
     _standalone_clone_values_from_maps,
@@ -537,6 +538,30 @@ def enemy_native_unit_buff_rules(
                     'base_engine_value': base_value,
                     'final_engine_value': final_value,
                 })
+
+        reload_effect = unit_effects.get((tier, 'reload'))
+        if reload_effect and (buff_source_id, 'reload') in player_buff_pairs:
+            definition, count = reload_effect
+            timings = unit_reload_timing_values(current_values, target, count)
+            for field, value in timings.items():
+                base_value = parse_float(_value_case_insensitive(current_values, field), 0)
+                if float(value) == base_value:
+                    continue
+                unit_updates[field] = value
+                unit_applied = True
+                for house in relevant_houses:
+                    applications.append({
+                        **enemy_effect_values(definition, count),
+                        'effect_id': definition['enemy_effect_id'],
+                        'effect': enemy_effect_text(definition, count),
+                        'category': definition.get('enemy_category', f'T{tier} Units'),
+                        'house': house,
+                        'country': str(records.get(house, {}).get('country') or ''),
+                        'target': unit_id,
+                        'engine_field': field,
+                        'base_engine_value': base_value,
+                        'final_engine_value': float(value),
+                    })
 
         direct_weapons = {}
         for key, weapon_id in current_values.items():

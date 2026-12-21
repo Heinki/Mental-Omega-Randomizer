@@ -204,7 +204,9 @@ def original_player_production_gate_rules(
                 and source_id not in player_runtime_ids
             ):
                 factory_forbidden = comma_items(_value_case_insensitive(
-                    native_by_lower.get(source_id.lower(), {}),
+                    (native_sections or {}).get(
+                        source_id, native_by_lower.get(source_id.lower(), {}),
+                    ),
                     'FactoryOwners.Forbidden',
                     _value_case_insensitive(
                         installed_by_lower.get(source_id.lower(), {}),
@@ -235,7 +237,9 @@ def original_player_production_gate_rules(
                 )) or None
             )
         installed_values = installed_by_lower.get(source_id.lower(), {})
-        native_values = native_by_lower.get(source_id.lower(), {})
+        native_values = (native_sections or {}).get(
+            source_id, native_by_lower.get(source_id.lower(), {}),
+        )
         # Clone discovery finishes after the earlier native-overlay pass.  Add
         # the player-country exclusion here, where every actual registered
         # clone source is known.  This hides originals exposed by captured

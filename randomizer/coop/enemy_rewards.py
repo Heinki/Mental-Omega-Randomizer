@@ -5,9 +5,12 @@ import hashlib
 import re
 
 from randomizer.config.tuning import stacked_self_heal_amount
-from randomizer.maps.base import cloned_superweapon_plan, format_multiplier, parse_float
+from randomizer.maps.base import (
+    _remove_case_insensitive, cloned_superweapon_plan, format_multiplier, parse_float,
+)
 from randomizer.maps.buff_values import (
     apply_unit_buff_value, apply_weapon_buff_value, resolved_safe_strength,
+    unit_reload_timing_values,
 )
 from randomizer.maps.clone_references import _target_with_effective_unit_stats
 from randomizer.maps.enemy_scaling import (
@@ -114,6 +117,11 @@ def _safe_enemy_unit_buffs(lines, enemies, players, counts, rewards, installed):
             if (tier, buff_type) in effects
             and (unit_id, buff_type) in player_buff_pairs
         }
+        reload_timings = unit_reload_timing_values(
+            values, target, weapon_counts.get('reload', 0),
+        )
+        _remove_case_insensitive(updated, *reload_timings)
+        updated.update(reload_timings)
         if weapon_counts:
             cloned_weapons = {}
             for field, weapon_id in list(updated.items()):

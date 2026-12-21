@@ -265,7 +265,7 @@ offensive powers Houses receive them through runtime Action 34.
 | `health` | Health | 15% more health, capped at +1000% | Direct unit type; applied only when enemy use of that global type is not detected. |
 | `sight` | Vision | +1 sight, capped at +100 | Direct unit type with the same safety guard. |
 | `damage` | Damage | 15% more real impact/payload damage per stack | Direct or spawned-payload weapon data with unit, spawner, and shared-weapon safety guards. |
-| `reload` | Unit fire rate | 10% shorter weapon reload | Direct weapon type with unit and shared-weapon safety guards. |
+| `reload` | Unit fire rate | 10% shorter weapon and automatic ammo recharge delays | Applies to weapon `ROF` and automatic finite-ammo `Reload`, `EmptyReload`, and positive `ReloadIncrement` with unit and shared-weapon safety guards. Unlocks displays the resulting recharge delays. |
 | `range` | Attack range | +0.5 weapon range, capped at +50 | Direct weapon type with unit and shared-weapon safety guards. |
 | `ammo` | Ammo | +1 ammo capacity | Direct unit type with the same safety guard. |
 | `mind_control` | Mind control capacity +1 | +1 controlled target per stack, up to 20 stacks | Private controlling weapons for Epsilon Adept, Epsilon Elite, Mastermind, Dybbuk-Seizer, and Psychic Tower. On Mastermind, this raises the safe threshold before overload. Permanent mind control is excluded. |

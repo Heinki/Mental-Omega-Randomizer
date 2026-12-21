@@ -112,6 +112,30 @@ def stacked_weapon_rof(base_rof, count):
     return rounded
 
 
+def automatic_ammo_reload_delays(values):
+    """Return reducible automatic ammunition delays in engine frames."""
+    lowered = {str(key).lower(): value for key, value in values.items()}
+    try:
+        ammo = float(lowered.get('ammo', -1))
+    except (TypeError, ValueError):
+        return {}
+    if not isfinite(ammo) or ammo <= 0 or str(
+        lowered.get('manualreload', 'no')
+    ).strip().casefold() in {'yes', 'true', '1'}:
+        return {}
+    delays = {}
+    # Missing EmptyReload and -1 inherit Reload. Preserve sentinel values,
+    # zero delays, and the engine's one-frame floor.
+    for field in ('Reload', 'EmptyReload', 'ReloadIncrement'):
+        try:
+            delay = float(lowered.get(field.lower(), 0))
+        except (TypeError, ValueError):
+            continue
+        if isfinite(delay) and delay > 1:
+            delays[field] = delay
+    return delays
+
+
 def stacked_self_heal_rate(count, base_rate=None):
     """Return Ares minutes between healing ticks after rate upgrades."""
     values = BUFF_EFFECTS['self_heal_rate']

@@ -347,8 +347,9 @@ def prepare_hooked_map(self, mission, extra_rules=None):
     # locks and ownership rewrites are merged into this launch copy.
     native_map_sections = all_section_value_maps(lines)
     native_map_sections_preserve = {
-        str(section).upper(): section_value_map_preserve(lines, section)
-        for section in native_map_sections
+        str(section).upper(): values
+        for section, values in all_section_value_maps_preserve(lines).items()
+        if section == section.upper() or section.upper() not in native_map_sections
     }
     scripted_story_unit_ids = script_referenced_taskforce_unit_ids(
         lines,
@@ -463,7 +464,10 @@ def prepare_hooked_map(self, mission, extra_rules=None):
         str(section).lower(): section for section in native_map_sections
     }
     for section, values in mission_base_rules.items():
-        native_section = native_names_by_lower.get(section.lower(), section)
+        native_section = (
+            section if section in native_map_sections
+            else native_names_by_lower.get(section.lower(), section)
+        )
         native_values = native_map_sections.setdefault(native_section, {})
         for key, value in values.items():
             native_values[str(key).lower()] = value
@@ -1304,7 +1308,7 @@ def prepare_hooked_map(self, mission, extra_rules=None):
             installed_names.get(source_id.lower()), {}
         )
         native_source_values = native_map_sections.get(
-            native_names.get(source_id.lower()), {}
+            source_id, native_map_sections.get(native_names.get(source_id.lower()), {}),
         )
 
         def forbidden_value(values, missing=None):
