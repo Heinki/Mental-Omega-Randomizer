@@ -1940,7 +1940,8 @@
     },
     "enemy_scaling_disabled_missions": [
       "AWITHER",
-      "ASOMNIA"
+      "ASOMNIA",
+      "ERAGE"
     ],
     "enemy_native_buff_exclusions": {
       "ESHIP": ["AHMV"]
