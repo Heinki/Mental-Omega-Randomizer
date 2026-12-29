@@ -44,8 +44,11 @@ class ProgressionController(GridAccessController):
     def mission_search_codes(self):
         if not self.mission_search_var.get().strip():
             return set()
+        nodes = self.state.get('grid', {}).get('nodes', {})
+        hide_locked = self.grid_mission_names_hidden()
         return {
             mission['code'] for mission in self.missions
+            if not (hide_locked and nodes.get(mission['code'], {}).get('state') == GRID_LOCKED)
             if self.mission_matches_search(mission)
         }
 
@@ -180,6 +183,7 @@ class ProgressionController(GridAccessController):
         search_codes = self.mission_search_codes()
         canvas_color = self.ui_palette()['canvas']
         hide_locked = self.grid_mission_names_hidden()
+        goals = set(required_goals(grid)) if states else set()
         hover_codes = getattr(self, 'unlock_hover_grid_codes', set())
         codes = list(mission_codes) if mission_codes is not None else list(self.grid_tile_widgets)
         for code in codes:
@@ -192,8 +196,8 @@ class ProgressionController(GridAccessController):
             gradient_enabled = getattr(widgets['body'], 'set_gradient_enabled', None)
             if gradient_enabled is not None:
                 gradient_enabled(challenge_group == 'Mixed' and state != GRID_LOCKED)
-            if hide_locked and state == GRID_LOCKED and code not in required_goals(grid) and (self.grid_access_contract() or {}).get('mode', 'Standard') == 'Standard':
-                signature = ('hidden', code in search_codes, canvas_color)
+            if hide_locked and state == GRID_LOCKED:
+                signature = ('hidden', canvas_color)
                 if self.grid_tile_signatures.get(code) == signature:
                     continue
                 self.grid_tile_signatures[code] = signature
@@ -204,16 +208,11 @@ class ProgressionController(GridAccessController):
                     widget.mission_tooltip.text = ''
                 widgets['tile'].configure(
                     background=background,
-                    highlightthickness=(
-                        6 if code in search_codes else 3
-                    ),
-                    highlightbackground=(
-                        '#00eaff'
-                        if code in search_codes
-                        else canvas_color
-                    ),
+                    highlightthickness=3,
+                    highlightbackground=canvas_color,
                 )
                 widgets['selection'].configure(background=background)
+                widgets['selection'].grid_configure(padx=0, pady=0)
                 widgets['banner'].grid_remove()
                 widgets['body'].grid_configure(pady=4)
                 widgets['body'].configure(
@@ -233,7 +232,7 @@ class ProgressionController(GridAccessController):
                 if started and self.failure_assistance_enabled()
                 else 0
             )
-            is_goal = code in required_goals(grid)
+            is_goal = code in goals
             hover_highlight = code in hover_codes
             signature = (
                 state, started, counts, assistance_stacks,
@@ -291,6 +290,10 @@ class ProgressionController(GridAccessController):
             widgets['selection'].configure(
                 background='#86cdf7' if code == selected_code else background,
             )
+            widgets['selection'].grid_configure(
+                padx=3 if is_goal else 0,
+                pady=3 if is_goal else 0,
+            )
             if state == GRID_UNLOCKED and not started:
                 widgets['banner'].grid_remove()
                 widgets['body'].grid_configure(pady=4)
@@ -319,8 +322,7 @@ class ProgressionController(GridAccessController):
                 code = self.missions[index]['code']
             except (IndexError, TypeError):
                 return
-            grid = self.state.get('grid', {})
-            if self.sync_grid_progression().get(code) == GRID_LOCKED and code not in required_goals(grid) and (self.grid_access_contract() or {}).get('mode', 'Standard') == 'Standard':
+            if self.sync_grid_progression().get(code) == GRID_LOCKED:
                 return
         previous_code = self.selected_mission_code()
         self.selected_index.set(index)

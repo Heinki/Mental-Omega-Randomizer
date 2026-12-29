@@ -850,8 +850,8 @@ class StateController(GenerationSettings):
         self.append_log(f'Loaded portable settings: {path}')
         messagebox.showinfo(
             'Settings Loaded',
-            'All settings loaded. They apply to the next generated seed; '
-            'current run progress was not changed.',
+            'Settings loaded. Mission visibility applies immediately. '
+            'Seed generation settings apply to the next seed.',
             parent=self,
         )
 
@@ -1110,6 +1110,7 @@ class StateController(GenerationSettings):
         self.refresh_advanced_pool_views()
         self.grid_render_signature = None
         self.unlock_dashboard_signature = None
+        self.refresh_grid_mission_visibility()
         self.refresh_progress_view()
         self.refresh_coop_controls()
         if previous_setup != self.selected_mission_setup():

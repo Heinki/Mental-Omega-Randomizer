@@ -445,6 +445,10 @@ class WindowController(GameModeNavigationController):
 
     def on_hide_locked_grid_missions_changed(self):
         self.save_ui_preferences()
+        self.refresh_grid_mission_visibility()
+        self.refresh_progress_view()
+
+    def refresh_grid_mission_visibility(self):
         if (
             self.grid_mission_names_hidden()
             and self.active_progression_mode() == 'Grid Mode'
@@ -469,7 +473,6 @@ class WindowController(GameModeNavigationController):
                     if visible_index is not None:
                         self.selected_index.set(visible_index)
         self.refresh_grid_tiles()
-        self.refresh_progress_view()
 
     def show_busy(self, title, detail='Please wait.'):
         first_busy = self.busy_depth == 0

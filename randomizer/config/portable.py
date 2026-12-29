@@ -39,6 +39,10 @@ def read_portable_settings(path):
     settings = document.get('settings')
     if not isinstance(settings, dict):
         raise ValueError('Portable settings payload must be an object.')
+    if 'hide_locked_grid_missions' in settings and not isinstance(
+        settings['hide_locked_grid_missions'], bool
+    ):
+        raise ValueError('Hide locked Grid Mode mission names must be true or false.')
     settings = deep_copy(settings)
     migrate_loaded_config(settings)
     return deep_merge(DEFAULT_CONFIG, settings)
