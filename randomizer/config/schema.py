@@ -275,6 +275,7 @@ def _validate_missions(sections, path):
         'native_runtime_identity_preserve_ids',
         'time_freeze_immune_techno_ids',
         'enemy_native_buff_exclusions',
+        'player_production_exclusions',
     ):
         for code, unit_ids in sections.get(section, {}).items():
             if (
@@ -413,7 +414,14 @@ def _validate_missions(sections, path):
             ):
                 _invalid(f'Invalid native variant units for {code}', path)
 
-    for code, section_rules in sections['map_section_rules'].items():
+    for rules in (sections['map_section_rules'], sections.get('randomizer_map_setup_rules', {})):
+        _validate_map_section_rules(rules, path)
+
+
+def _validate_map_section_rules(rules, path):
+    if not isinstance(rules, dict):
+        _invalid('Invalid map section rules', path)
+    for code, section_rules in rules.items():
         if not _is_nonempty_string(code) or not isinstance(section_rules, dict):
             _invalid(f'Invalid map section rules for {code!r}', path)
         for section, values in section_rules.items():

@@ -200,6 +200,13 @@ MISSION_TECHNO_BASE_RULES = dict(_MISSION_CONFIG['techno_base_rules'])
 # patches resolved against the extracted mission map before bulk injection.
 MISSION_MAP_SECTION_RULES = dict(_MISSION_CONFIG['map_section_rules'])
 
+# Apply these to the source map before planning production and rewriting teams.
+MISSION_RANDOMIZER_MAP_SETUP_RULES = _MISSION_CONFIG.get('randomizer_map_setup_rules', {})
+MISSION_PLAYER_PRODUCTION_EXCLUSIONS = {
+    code: frozenset(unit_id.upper() for unit_id in unit_ids)
+    for code, unit_ids in _MISSION_CONFIG.get('player_production_exclusions', {}).items()
+}
+
 MISSION_NATIVE_DIRECT_BUFF_EXCLUSIONS = _frozenset_mapping('native_direct_buff_exclusions')
 
 # Missions whose scripted opening cannot absorb accumulated AI rewards without

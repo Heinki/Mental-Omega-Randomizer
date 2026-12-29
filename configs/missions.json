@@ -1500,6 +1500,28 @@
         "SDRN"
       ]
     },
+    "player_production_exclusions": {
+      "SPEACE": ["E2", "FLAKT"]
+    },
+    "randomizer_map_setup_rules": {
+      "SPEACE": {
+        "01000051": {
+          "0": "6,E1",
+          "1": "4,KNIGHT"
+        },
+        "01000108": {
+          "1": "4,KNIGHT"
+        },
+        "01000109": {
+          "0": "8,E1"
+        }
+      },
+      "FBEYOND": {
+        "NACLON": {
+          "TechLevel": "-1"
+        }
+      }
+    },
     "native_production_aliases": {},
     "objective_hook_action_redirects": {
       "EMIGDAL": {

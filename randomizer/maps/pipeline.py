@@ -142,6 +142,8 @@ from randomizer.missions.overrides import (
     MISSION_SCRIPTED_PLAYER_BUFF_TASKFORCES,
     MISSION_SCRIPTED_PLAYER_BUFF_TASKFORCE_ACCESS_REQUIREMENTS,
     MISSION_MAP_SECTION_RULES,
+    MISSION_PLAYER_PRODUCTION_EXCLUSIONS,
+    MISSION_RANDOMIZER_MAP_SETUP_RULES,
     MISSION_SUPERWEAPON_TECHNO_CLONE_OVERRIDES,
     MISSION_TIME_FREEZE_IMMUNE_TECHNO_IDS,
     MISSION_TEAM_HOUSE_OVERRIDES,
@@ -182,6 +184,20 @@ from randomizer.rewards.arsenal import ARSENAL_MODE
 
 def prepare_hooked_map(self, mission, extra_rules=None):
     launch_active = self.randomizer_launch_active()
+    scenario = mission.get('scenario')
+    code = mission.get('code')
+    if not scenario or not code:
+        return None
+
+    production_exclusions = (
+        MISSION_PLAYER_PRODUCTION_EXCLUSIONS.get(code, frozenset())
+        if launch_active else frozenset()
+    )
+    if production_exclusions:
+        extra_rules = {
+            section: values for section, values in (extra_rules or {}).items()
+            if section.upper() not in production_exclusions
+        }
     active_campaign_filter = self.active_launch_campaign_filter()
     fallback_tech_ids = {
         section.upper()
@@ -207,12 +223,12 @@ def prepare_hooked_map(self, mission, extra_rules=None):
     }
     buff_allied_helpers = bool(self.active_reward_settings().get('buff_allied_helpers', False))
 
-    scenario = mission.get('scenario')
-    code = mission.get('code')
-    if not scenario or not code:
-        return None
     source_path = self.extract_campaign_map(scenario)
     lines = IniLines(read_text(source_path).splitlines())
+    if launch_active:
+        merge_ini_section_values(lines, resolved_map_section_rules(
+            lines, MISSION_RANDOMIZER_MAP_SETUP_RULES.get(code, {})
+        ))
     native_mcv_conyard_ids = {
         str(conyard_id).upper()
         for conyard_id in CONYARD_BY_MCV.values()
@@ -477,7 +493,7 @@ def prepare_hooked_map(self, mission, extra_rules=None):
         mission,
         lines,
         fallback_tech_ids,
-    )
+    ) - production_exclusions
     rule_sections = self.map_rules_for_launch(
         extra_rules,
         allowed_unlocked_tech_ids=mission_effective_tech_ids,
@@ -1827,6 +1843,7 @@ def prepare_hooked_map(self, mission, extra_rules=None):
                 }
                 and not target.get('power_payload_only')
             )
+        buildable_clone_ids.difference_update(production_exclusions)
         helper_autobuild = (
             helper_ai_autobuild_plan(
                 lines,
@@ -1946,6 +1963,7 @@ def prepare_hooked_map(self, mission, extra_rules=None):
             (set(isolated_native_ids) - set(preserved_native_access_ids))
             | actual_clone_source_ids
             | production_alias_ids
+            | production_exclusions
             # One selected Engineer clone is the only factory cameo. Other
             # faction Engineers may still occur in authored player teams, but
             # must remain production-gated even though they are not cloned.
@@ -3072,7 +3090,8 @@ def prepare_hooked_map(self, mission, extra_rules=None):
     randomized_tech_ids = (
         self.randomized_tech_ids() - set(MCV_UNIT_IDS)
     ) | suppressed_power_buildings
-    unlocked_tech_ids.difference_update(suppressed_power_buildings)
+    randomized_tech_ids.update(production_exclusions)
+    unlocked_tech_ids.difference_update(suppressed_power_buildings | production_exclusions)
     removed_techlevel_actions = remove_locked_techlevel_actions(
         lines,
         unlocked_tech_ids,

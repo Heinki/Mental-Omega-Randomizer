@@ -65,14 +65,14 @@ def build_general_settings(self, settings_frame):
     )
     self.hide_locked_grid_missions_check = ttk.Checkbutton(
         appearance_frame,
-        text='Hide locked Grid Mode mission names',
+        text='Hide locked missions and remaining victory objectives in Grid Mode',
         variable=self.hide_locked_grid_missions_var,
         command=self.on_hide_locked_grid_missions_changed,
     )
     self.hide_locked_grid_missions_check.grid(row=2, column=0, sticky='w', pady=(4, 0))
     WidgetTooltip(
         self.hide_locked_grid_missions_check,
-        'Shows locked grid nodes as ? tiles. Completing a visible mission reveals '
-        'newly unlocked mission names and faction colors. Archipelago key modes '
-        'always show mission names, costs, and access requirements.',
+        'Shows locked grid nodes as ? tiles and hides which missions are required '
+        'for victory until they are completed. Archipelago key modes always show '
+        'mission names, costs, and access requirements.',
     )

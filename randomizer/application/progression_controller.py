@@ -232,7 +232,7 @@ class ProgressionController(GridAccessController):
                 if started and self.failure_assistance_enabled()
                 else 0
             )
-            is_goal = code in goals
+            is_goal = code in goals and (not hide_locked or state == GRID_COMPLETED)
             hover_highlight = code in hover_codes
             signature = (
                 state, started, counts, assistance_stacks,

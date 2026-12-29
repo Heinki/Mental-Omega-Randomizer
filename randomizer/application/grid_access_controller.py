@@ -49,17 +49,14 @@ class GridAccessController:
         lookup = self.mission_lookup()
         unfinished = [code for code in goals if code not in completed]
         hide_locked = self.grid_mission_names_hidden()
-        remaining = [
+        remaining = [] if hide_locked else [
             lookup.get(code, {}).get('title', code) for code in unfinished
-            if not (hide_locked and grid['nodes'][code].get('state', LOCKED) == LOCKED)
         ]
         remaining_label = ', '.join(remaining[:4] if compact else remaining)
         if compact and len(remaining) > 4:
             remaining_label += f' (+{len(remaining)-4} more; full list in Details)'
-        hidden_count = len(unfinished) - len(remaining)
-        if hidden_count:
-            hidden_label = f'{hidden_count} undiscovered'
-            remaining_label = ', '.join(filter(None, (remaining_label, hidden_label)))
+        if hide_locked and unfinished:
+            remaining_label = f'{len(unfinished)} hidden'
         lines = [f'Required Victory Missions: {sum(code in completed for code in goals)} / {len(goals)} completed',
                  'Remaining: ' + (remaining_label or 'None')]
         access = self.grid_access_contract()
@@ -81,9 +78,12 @@ class GridAccessController:
         if code not in grid.get('nodes', {}):
             return ''
         node = grid['nodes'][code]
-        required = code in required_goals(grid)
-        lines = [f'Required Victory Mission: {"Yes" if required else "No"}',
-                 f'Status: {node.get("state", LOCKED).title()}']
+        state = node.get('state', LOCKED)
+        lines = []
+        if not self.grid_mission_names_hidden() or state == COMPLETED:
+            required = code in required_goals(grid)
+            lines.append(f'Required Victory Mission: {"Yes" if required else "No"}')
+        lines.append(f'Status: {state.title()}')
         access = self.grid_access_contract()
         if access and access['mode'] != 'Standard':
             projection = self.grid_key_projection()
