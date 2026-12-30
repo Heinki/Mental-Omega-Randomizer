@@ -33,6 +33,9 @@ def deferred_cameos(unit_loader, power_loader, *, synchronous=False):
             self.scheduled = None
             self.running = False
             self.revision = 0
+            # Count requests, including repeated requests for in-flight work.
+            # A render that saw a miss contains placeholders, not final cards.
+            self.misses = 0
 
         def has_pending(self):
             return bool(self.pending_units or self.pending_powers or self.pending_previews)
@@ -40,6 +43,7 @@ def deferred_cameos(unit_loader, power_loader, *, synchronous=False):
         def request_preview(self, loader, value):
             key = loader, str(value)
             if key not in self.previews:
+                self.misses += 1
                 self.pending_previews.add(key)
                 if not self.running and self.scheduled is None:
                     self.scheduled = self.app.after(1, self.start)
@@ -54,6 +58,7 @@ def deferred_cameos(unit_loader, power_loader, *, synchronous=False):
             for identity in ids:
                 key = (identity, overrides.get(identity, '')) if powers else identity
                 if key not in cache:
+                    self.misses += 1
                     pending.add(key)
                 elif cache[key] is not None:
                     result[identity] = cache[key]
@@ -110,23 +115,30 @@ def deferred_cameos(unit_loader, power_loader, *, synchronous=False):
             def failed(exc, detail):
                 # Remember unavailable artwork for this session. Retrying a
                 # missing icon on every tab switch is expensive on slow disks.
-                self.previews.update({key: None for key in previews})
-                self.units.update({identity: None for identity in units})
-                self.powers.update({key: None for key in powers})
-                self.running = False
                 self.app.append_log(f'Cameo loading failed: {exc}', error=True)
-                self.refresh()
-                if self.has_pending() and self.scheduled is None:
-                    self.scheduled = self.app.after(1, self.start)
+                finish(({}, dict.fromkeys(powers), dict.fromkeys(previews)))
 
-            self.app.run_in_background('Loading cameos…', 'Reading artwork for this page. Please wait.', work, finish, failed)
+            # A quick switch back to a ready tab must not be interrupted by
+            # an older request. Keep its result in the shared cache regardless.
+            def visible_pages():
+                return tuple(
+                    notebook.select() for notebook in (
+                        self.app.workspace_tabs, self.app.info_tabs,
+                        self.app.unlocks_notebook, self.app.advanced_notebook,
+                        self.app.shop_panels,
+                        getattr(self.app, 'shop_permanent_tabs', None),
+                    ) if notebook is not None and notebook.winfo_ismapped()
+                )
+
+            pages = visible_pages()
+            self.app.run_in_background(
+                'Loading cameos…', 'Reading artwork for this page. Please wait.',
+                work, finish, failed, busy_if_pending=lambda: pages == visible_pages(),
+            )
 
         def refresh(self):
             app = self.app
             self.revision += 1
-            app.advanced_unit_cameo_paths = None
-            app.unlock_dashboard_signature = None
-            app.unlock_dashboard_structure_signatures = {}
             app._unlocks_view_dirty = True
             # Refresh consumers only while visible. Hidden pages pick up the
             # shared cache when opened, without rebuilding their widgets now.
@@ -136,7 +148,7 @@ def deferred_cameos(unit_loader, power_loader, *, synchronous=False):
             elif app.unlock_dashboard_visible():
                 app.refresh_unlock_dashboard()
             if hasattr(app, 'refresh_visible_shop_panel') and app.shop_mode_selected():
-                app.refresh_visible_shop_panel()
+                app.refresh_shop_artwork()
 
     @wraps(unit_loader)
     def units(ids, **options):

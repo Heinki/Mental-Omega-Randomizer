@@ -303,35 +303,12 @@ class WindowController(GameModeNavigationController):
         elif hasattr(self, 'advanced_tab') and selected == str(self.advanced_tab):
             self.on_advanced_notebook_tab_changed()
         elif shop_tab_selected:
-            self.after_idle(self.refresh_shop_mode)
+            self.after_idle(self.refresh_shop_tab_if_changed)
         elif (
             hasattr(self, 'mission_view_frame')
             and selected == str(self.mission_view_frame)
         ):
             self.after_idle(self.resize_grid_canvas_window)
-
-    def queue_view_refresh(self, callback):
-        """Coalesce page renders and paint the existing modal before Tk work."""
-        jobs = self.__dict__.setdefault('_pending_view_refreshes', set())
-        key = callback
-        if key in jobs:
-            return
-        jobs.add(key)
-
-        def render():
-            jobs.discard(key)
-            if not getattr(self, 'initial_load_complete', False) or self.busy_depth:
-                callback()
-                return
-            self.show_busy('Loading page…', 'Preparing this page. Please wait.')
-            def display():
-                try:
-                    callback()
-                finally:
-                    self.hide_busy()
-            self.after(20, display)
-
-        self.after_idle(render)
 
     def on_info_tab_changed(self, _event=None):
         if self.details_view_visible():
@@ -570,22 +547,39 @@ class WindowController(GameModeNavigationController):
             text=f'{self.busy_detail_text}\nElapsed: {elapsed}s',
         )
 
-    def run_in_background(self, title, detail, callback, on_success, on_error):
+    def run_in_background(self, title, detail, callback, on_success, on_error,
+                          *, busy_if_pending=None):
         """Run filesystem/CPU work without blocking Tk's event loop."""
-        self.show_busy(title, detail)
+        # Cached artwork can finish before Tk even polls the result queue.
+        # Start it immediately and let only outstanding, visible work grab Tk.
+        shown = busy_if_pending is None
+        if shown:
+            self.show_busy(title, detail)
+        else:
+            finished = threading.Event()
+
+            def show_if_needed():
+                nonlocal shown
+                if not finished.is_set() and not self.busy_depth and busy_if_pending():
+                    self.show_busy(title, detail)
+                    shown = True
+
+            self.after(120, show_if_needed)
 
         def worker():
             previous_switch_interval = sys.getswitchinterval()
             # Reward planning is Python-heavy. A shorter handoff interval keeps
             # Tk's elapsed label and indeterminate bar repainting smoothly.
-            sys.setswitchinterval(min(previous_switch_interval, 0.0005))
+            if busy_if_pending is None:
+                sys.setswitchinterval(min(previous_switch_interval, 0.0005))
             try:
                 result = callback()
             except Exception as exc:
                 error_detail = traceback.format_exc()
 
                 def deliver_error(exc=exc, error_detail=error_detail):
-                    self.hide_busy()
+                    if shown:
+                        self.hide_busy()
                     try:
                         on_error(exc, error_detail)
                     except Exception:
@@ -594,22 +588,27 @@ class WindowController(GameModeNavigationController):
                 self.ui_queue.put(('callback', deliver_error))
                 return
             finally:
-                sys.setswitchinterval(previous_switch_interval)
+                if busy_if_pending is not None:
+                    finished.set()
+                else:
+                    sys.setswitchinterval(previous_switch_interval)
 
             def deliver_result(result=result):
                 # Keep the modal visible until the result has been displayed.
                 try:
                     on_success(result)
                 except Exception as exc:
-                    self.hide_busy()
+                    if shown:
+                        self.hide_busy()
                     on_error(exc, traceback.format_exc())
                 else:
-                    self.hide_busy()
+                    if shown:
+                        self.hide_busy()
 
             self.ui_queue.put(('callback', deliver_result))
 
         self.after(
-            50,
+            50 if shown else 0,
             lambda: threading.Thread(
                 target=worker,
                 name='MentalOmegaRandomizerWorker',

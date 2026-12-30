@@ -85,9 +85,7 @@ class AdvancedSettingsController:
             'excluded_mission_codes', 'excluded_unit_access_ids', 'excluded_superweapon_ids',
             'excluded_unit_buff_types', 'excluded_power_buff_types', 'manual_starting_reward_names'))
         return (key, controls, exclusions, id(self.missions), len(self.missions),
-                tuple(sorted(getattr(self, 'advanced_pool_column_counts', {}).items())),
-                self.gameplay_settings_locked(),
-                getattr(getattr(self, '_cameo_loader', None), 'revision', 0))
+                self.advanced_pool_column_counts.get(key), self.gameplay_settings_locked())
 
     def refresh_active_advanced_view(self):
         key = self.active_advanced_view_key()
@@ -97,13 +95,18 @@ class AdvancedSettingsController:
         signatures = self.__dict__.setdefault('_advanced_view_signatures', {})
         if signatures.get(key) == signature:
             return
-        signatures[key] = signature
+        # Only completed renders are reusable. A placeholder page must be
+        # retried when its artwork arrives, even if it is currently hidden.
+        signatures.pop(key, None)
+        misses = self._cameo_loader.misses
         if key == 'starting_unlocks':
             self.refresh_starting_unlocks_view()
         elif key == 'negative_buffs':
             self.refresh_advanced_enemy_buff_controls()
-        elif key:
+        else:
             self.refresh_advanced_pool_views(key)
+        if misses == self._cameo_loader.misses:
+            signatures[key] = self.advanced_view_signature(key)
 
     def on_advanced_notebook_tab_changed(self, _event=None):
         if self.__dict__.get('_active_advanced_refresh_after_id') is not None:
@@ -113,8 +116,8 @@ class AdvancedSettingsController:
             self._active_advanced_refresh_after_id = None
             self.refresh_active_advanced_view()
 
-        self._active_advanced_refresh_after_id = True
-        self.queue_view_refresh(refresh)
+        # The cards are local. Only the artwork loader can require a wait.
+        self._active_advanced_refresh_after_id = self.after_idle(refresh)
 
     def advanced_search_matches(self, pool_key, *values):
         variable = getattr(self, 'advanced_pool_search_vars', {}).get(pool_key)
@@ -171,12 +174,9 @@ class AdvancedSettingsController:
         self.__dict__.setdefault(
             '_advanced_search_refresh_after_ids', {}
         ).pop(pool_key, None)
-        if pool_key == 'unit_buffs':
-            self.refresh_advanced_buff_view()
-        elif pool_key == 'power_buffs':
-            self.refresh_advanced_power_buff_view()
-        else:
-            self.refresh_advanced_pool_views(pool_key)
+        self.__dict__.setdefault('_advanced_view_signatures', {}).pop(pool_key, None)
+        if self.active_advanced_view_key() == pool_key:
+            self.refresh_active_advanced_view()
         canvas = self.advanced_pool_canvases.get(pool_key)
         if canvas is not None:
             canvas.yview_moveto(0)
@@ -224,14 +224,7 @@ class AdvancedSettingsController:
             return
         if self.active_advanced_view_key() != pool_key:
             return
-        if self.__dict__.get('_advanced_pool_refresh_after_id') is not None:
-            return
-
-        def refresh():
-            self._advanced_pool_refresh_after_id = None
-            self.refresh_advanced_pool_views(pool_key)
-
-        self._advanced_pool_refresh_after_id = self.after_idle(refresh)
+        self.on_advanced_notebook_tab_changed()
 
     def advanced_unit_pool_entries(self):
         """Return combat-unit access targets represented by the reward pool."""
