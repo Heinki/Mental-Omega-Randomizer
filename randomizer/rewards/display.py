@@ -166,11 +166,19 @@ HOUSE_CATEGORY_SUFFIXES = {
 # CountryType Veteran* lists because the engine exposes no per-type equivalent.
 HOUSE_SCOPED_BUFF_TYPES = {'production', 'veteran'}
 HOUSE_WIDE_BUFF_TYPES = {'production'}
-WEAPON_STAT_BUFF_TYPES = {'damage', 'range', 'reload', 'mind_control'}
+from randomizer.rewards.on_kill import ON_KILL_BUFF_TYPES
+
+WEAPON_STAT_BUFF_TYPES = {
+    'damage', 'range', 'reload', 'mind_control',
+    'suppressive_fire', 'armor_shredder', 'emp_ammunition',
+    'cryogenic_ammunition', 'cryogenic_ammunition_upgrade',
+} | ON_KILL_BUFF_TYPES
 UNIT_STAT_BUFF_TYPES = {
     'health', 'sight', 'ammo', 'storage', 'income',
     'passenger_capacity', 'open_topped', 'initial_passenger',
     'self_healing', 'self_healing_cap', 'self_healing_rate', 'cloak', 'sensors',
+    'psychic_resistance',
+    'emp_shielding', 'unstoppable_infantry', 'toxic_adaptation',
 }
 MAP_GUARDED_BUFF_TYPES = WEAPON_STAT_BUFF_TYPES | UNIT_STAT_BUFF_TYPES
 CLONE_REQUIRED_BUFF_TYPES = (
@@ -366,7 +374,11 @@ def _uncached_buff_stack_limit(reward):
             for stacks in range(1, 257):
                 if capped_movement_speed(target, stacks) >= safe_ceiling:
                     return stacks
-    if buff_type in {'open_topped', 'cloak', 'sensors', 'veteran'}:
+    if buff_type in {'open_topped', 'cloak', 'sensors', 'veteran', 'psychic_resistance',
+                     'emp_shielding', 'unstoppable_infantry',
+                     'toxic_adaptation', 'suppressive_fire', 'armor_shredder',
+                     'emp_ammunition', 'cryogenic_ammunition',
+                     'cryogenic_ammunition_upgrade'}:
         return 1
     return None
 
@@ -728,6 +740,24 @@ def buff_effect_lines(
             target.get('sight', 5) + float(BUFF_EFFECTS['sensor_sight_bonus'])
         ))
         return [stacked(f'{prefix}Sensors {sensor_range} cells')]
+    if buff_type == 'psychic_resistance':
+        return [stacked(f'{prefix}Psychic Resistance')]
+    if buff_type == 'emp_shielding':
+        return [stacked(f'{prefix}EMP Shielding')]
+    if buff_type == 'unstoppable_infantry':
+        return [stacked(f'{prefix}Cannot be crushed')]
+    if buff_type == 'toxic_adaptation':
+        return [stacked(f'{prefix}Radiation immunity')]
+    if buff_type == 'suppressive_fire':
+        return [stacked(f'{prefix}Suppressive Fire')]
+    if buff_type == 'armor_shredder':
+        return [stacked(f'{prefix}Armor Shredder')]
+    if buff_type == 'emp_ammunition':
+        return [stacked(f'{prefix}EMP Ammunition')]
+    if buff_type == 'cryogenic_ammunition':
+        return [stacked(f'{prefix}Cryogenic slow')]
+    if buff_type == 'cryogenic_ammunition_upgrade':
+        return [stacked(f'{prefix}Stronger cryogenic slow')]
     return []
 
 

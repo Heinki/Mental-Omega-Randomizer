@@ -4,12 +4,14 @@ from dataclasses import dataclass, replace
 from collections import Counter
 from hashlib import sha256
 
+from .active import active_shop_rewards, active_shop_tech_ids
 from .archipelago import ap_automatic_reward_ids
 from .config import SHOP_CONFIG
 from .catalogue import (
     canonical_reward_for_id,
     catalogue_entry,
     shop_catalogue,
+    shop_entry_excluded,
     shop_entry_available,
 )
 from .economy import mission_reward, starting_run_coins
@@ -22,6 +24,7 @@ from .modifiers import (
 )
 from .meta import validate_starting_loadout
 from .model import (
+    BuffPurchase,
     CurrencyReward,
     MissionOffer,
     RunStatus,
@@ -51,6 +54,7 @@ class VictoryTransition:
     reward: CurrencyReward
     victory_key: str
     changed: bool
+    mystery_box_reward_id: str | None = None
 
 
 @dataclass(frozen=True)
@@ -73,6 +77,41 @@ def _gem_dividend(profile, remaining_ore, config):
         profile.upgrade_level('gem_dividend')
         * (max(0, remaining_ore) // ore_per_gem)
     )
+
+
+def _mystery_box_upgrade(run):
+    """Award one eligible upgrade without unlocking any new TechnoType."""
+    owned_types = set(active_shop_tech_ids(run))
+    stacks = Counter(reward.get('name') for reward in active_shop_rewards(run))
+    enabled = run.reward_settings.get('enabled_buff_types')
+    by_target = {}
+    for entry in shop_catalogue():
+        if entry.reward_type is not ShopRewardType.UNIT_BUFF or entry.target_id not in owned_types:
+            continue
+        if entry.stack_limit is not None and stacks[entry.reward_id] >= entry.stack_limit:
+            continue
+        if shop_entry_excluded(entry, run.reward_settings):
+            continue
+        reward = canonical_reward_for_id(entry.reward_id)
+        if enabled is not None and reward.get('buff_type') not in enabled:
+            continue
+        by_target.setdefault(entry.target_id, []).append(entry.reward_id)
+    if not by_target:
+        return run, None
+
+    def roll(label, choices):
+        return min(choices, key=lambda value: (
+            sha256(f'{run.seed}:{run.stage}:mystery_box:{label}:{value}'.encode('utf-8')).digest(),
+            value,
+        ))
+
+    unit_id = roll('unit', by_target)
+    reward_id = roll('upgrade', by_target[unit_id])
+    existing = {buff.reward_id: buff.stacks for buff in run.run_buffs}
+    existing[reward_id] = existing.get(reward_id, 0) + 1
+    return replace(run, run_buffs=tuple(
+        BuffPurchase(key, stacks) for key, stacks in existing.items()
+    )), reward_id
 
 
 def victory_key(run_id, stage, mission_code):
@@ -316,6 +355,26 @@ def start_new_run(
         lifetime_runs_started=profile.lifetime_runs_started + 1,
         salvaged_run_coins=0,
     )
+    initial_ore = min(
+        config.maximum_starting_ore,
+        starting_run_coins(
+            starting_capital_level=profile.upgrade_level('starting_capital'),
+            modifiers=modifier_ids,
+            config=config,
+        ) + profile.salvaged_run_coins,
+    )
+    if 'emergency_loan' in modifier_ids:
+        without_loan = min(
+            config.maximum_starting_ore,
+            starting_run_coins(
+                starting_capital_level=profile.upgrade_level('starting_capital'),
+                modifiers=tuple(
+                    item for item in modifier_ids if item != 'emergency_loan'
+                ),
+                config=config,
+            ) + profile.salvaged_run_coins,
+        )
+        reward_settings['shop_emergency_loan_ore'] = max(0, initial_ore - without_loan)
     run = ShopRun(
         run_id=run_id,
         seed=seed,
@@ -323,14 +382,7 @@ def start_new_run(
         stage=1,
         run_length=(len(reward_settings['classic_mission_order'])
                     if reward_settings.get('classic_mission_order') else config.run_length),
-        run_coins=min(
-            config.maximum_starting_ore,
-            starting_run_coins(
-                starting_capital_level=profile.upgrade_level('starting_capital'),
-                modifiers=modifier_ids,
-                config=config,
-            ) + profile.salvaged_run_coins,
-        ),
+        run_coins=initial_ore,
         campaign_filter=str(campaign_filter or 'All Campaigns'),
         reward_mode=str(reward_mode or 'Standard'),
         reward_settings=reward_settings,
@@ -524,6 +576,7 @@ def apply_mission_victory(
     mission_code,
     *,
     next_offers=(),
+    mission=None,
     config: ShopModeConfig = SHOP_CONFIG,
 ):
     mission_code = str(mission_code or '').upper()
@@ -582,9 +635,11 @@ def apply_mission_victory(
             'victory_run_coin_bonus'
         ),
         modifiers=run.modifiers,
+        run=run,
         mission_modifier=mission_modifier_for_run_offer(
             run,
             offer,
+            mission=mission,
             challenge_slots=profile.upgrade_level(
                 'permanent_challenge_slots'
             ),
@@ -658,9 +713,13 @@ def apply_mission_victory(
         ),
         stock_lock_stage=None if expire_stock_lock else run.stock_lock_stage,
     )
+    mystery_box_reward_id = None
+    if not final_victory and effects['mystery_box']:
+        updated_run, mystery_box_reward_id = _mystery_box_upgrade(updated_run)
     updated_run = normalize_shop_run(updated_run.to_dict(), config=config)
     return VictoryTransition(
-        updated_profile, updated_run, reward, key, True
+        updated_profile, updated_run, reward, key, True,
+        mystery_box_reward_id=mystery_box_reward_id,
     )
 
 

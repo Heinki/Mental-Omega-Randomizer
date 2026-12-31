@@ -5,7 +5,7 @@ from randomizer.rewards.enemy_scaling import enemy_effect_text
 from .config import SHOP_CONFIG
 from .economy import mission_reward
 from .model import RunStatus
-from .modifiers import modifier_difficulty
+from .modifiers import modifier_difficulty, shop_pricing_modifier_lines
 from .text import gem_text
 
 
@@ -16,6 +16,7 @@ def run_modifier_reward_delta(
     modifiers=(),
     mission_modifier=None,
     challenge_hunter_level=0,
+    run=None,
     config=SHOP_CONFIG,
 ):
     """Return exact Ore/Gem change caused by selected run modifiers."""
@@ -25,6 +26,7 @@ def run_modifier_reward_delta(
         modifiers=modifiers,
         mission_modifier=mission_modifier,
         challenge_hunter_level=challenge_hunter_level,
+        run=run,
         config=config,
     )
     unmodified = mission_reward(
@@ -33,6 +35,7 @@ def run_modifier_reward_delta(
         modifiers=(),
         mission_modifier=mission_modifier,
         challenge_hunter_level=challenge_hunter_level,
+        run=run,
         config=config,
     )
     return (
@@ -50,7 +53,7 @@ def run_modifier_bonus_text(run_coins, meta_coins):
 
 def run_modifier_reward_parts(
     mission_class, *, modifiers=(), mission_modifier=None,
-    victory_coin_bonus_level=0, challenge_hunter_level=0, config=SHOP_CONFIG,
+    victory_coin_bonus_level=0, challenge_hunter_level=0, run=None, config=SHOP_CONFIG,
 ):
     """Return modifier currency changes excluding the shown mission bonus."""
     modifier_ids = tuple(dict.fromkeys(str(item) for item in modifiers or ()))
@@ -59,6 +62,7 @@ def run_modifier_reward_parts(
         'mission_modifier': mission_modifier,
         'victory_coin_bonus_level': victory_coin_bonus_level,
         'challenge_hunter_level': challenge_hunter_level,
+        'run': run,
         'config': config,
     }
     previous = mission_reward(modifiers=(), **reward_options)
@@ -107,6 +111,7 @@ def reward_breakdown_lines(
     modifiers=(),
     mission_modifier=None,
     challenge_hunter_level=0,
+    run=None,
     config=SHOP_CONFIG,
 ):
     definition = config.mission_rewards[mission_class]
@@ -116,6 +121,7 @@ def reward_breakdown_lines(
         modifiers=modifiers,
         mission_modifier=mission_modifier,
         challenge_hunter_level=challenge_hunter_level,
+        run=run,
         config=config,
     )
     lines = [
@@ -129,6 +135,7 @@ def reward_breakdown_lines(
             modifiers=modifiers,
             mission_modifier=mission_modifier,
             challenge_hunter_level=challenge_hunter_level,
+            run=run,
             config=config,
         )
         lines.append(run_modifier_bonus_text(
@@ -189,6 +196,7 @@ def run_summary_lines(profile, run, mission_titles=None, config=SHOP_CONFIG):
             if run.modifiers else 'None'
         ),
     ]
+    lines.extend(shop_pricing_modifier_lines(run, config))
     if run.status is RunStatus.FAILED:
         if run.failed_mission_code == 'GAVE_UP':
             lines.append(f'Run given up at stage {run.failed_stage}.')

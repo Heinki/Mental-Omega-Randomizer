@@ -404,6 +404,7 @@ class ShopPolishController(ShopArchipelagoController):
                 mission_modifier = mission_modifier_for_run_offer(
                     run,
                     offer,
+                    mission=mission,
                     challenge_slots=self._shop_challenge_slots(),
                 )
                 definition = self.shop_config.mission_rewards[
@@ -512,12 +513,13 @@ class ShopPolishController(ShopArchipelagoController):
                 continue
             card['frame'].grid()
             offer = offers[index]
+            mission = self._shop_mission(offer.mission_code)
             mission_modifier = mission_modifier_for_run_offer(
                 run,
                 offer,
+                mission=mission,
                 challenge_slots=self._shop_challenge_slots(),
             )
-            mission = self._shop_mission(offer.mission_code)
             definition = self.shop_config.mission_rewards[offer.economy_class]
             reward = mission_reward(
                 offer.economy_class,
@@ -525,6 +527,7 @@ class ShopPolishController(ShopArchipelagoController):
                     'victory_run_coin_bonus'
                 ),
                 modifiers=run.modifiers,
+                run=run,
                 mission_modifier=mission_modifier,
                 challenge_hunter_level=self.shop_profile.upgrade_level(
                     'challenge_hunter'
@@ -536,6 +539,7 @@ class ShopPolishController(ShopArchipelagoController):
                     'victory_run_coin_bonus'
                 ),
                 modifiers=run.modifiers,
+                run=run,
                 mission_modifier=mission_modifier,
                 challenge_hunter_level=self.shop_profile.upgrade_level(
                     'challenge_hunter'
@@ -637,6 +641,7 @@ class ShopPolishController(ShopArchipelagoController):
                     'victory_run_coin_bonus'
                 ),
                 modifiers=run.modifiers,
+                run=run,
                 mission_modifier=mission_modifier,
                 challenge_hunter_level=self.shop_profile.upgrade_level(
                     'challenge_hunter'
@@ -769,6 +774,7 @@ class ShopPolishController(ShopArchipelagoController):
             current_stacks=current_stacks,
             shop_discount_level=self.shop_profile.upgrade_level('shop_discount'),
             modifiers=run.modifiers,
+            run=run,
             specialization_level=self.shop_profile.upgrade_level(
                 'discount_specialization'
             ),
@@ -1916,9 +1922,11 @@ class ShopPolishController(ShopArchipelagoController):
                 'victory_run_coin_bonus'
             ),
             modifiers=previous_run.modifiers,
+            run=previous_run,
             mission_modifier=mission_modifier_for_run_offer(
                 previous_run,
                 offer,
+                mission=self._shop_mission(code),
                 challenge_slots=self._shop_challenge_slots(),
             ),
             challenge_hunter_level=self.shop_profile.upgrade_level(
@@ -1926,6 +1934,8 @@ class ShopPolishController(ShopArchipelagoController):
             ),
         )
         dividend = transition.reward.gem_dividend_meta_coins
+        if transition.mystery_box_reward_id:
+            lines += (f'Mystery Box: {transition.mystery_box_reward_id} (free)',)
         completion_bonus = transition.reward.run_completion_meta_coins
         modifier_completion_gems = (
             len(tuple(dict.fromkeys(previous_run.modifiers)))

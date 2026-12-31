@@ -11,6 +11,7 @@ from ._shared import (
     build_unit_usage_index,
     canonical_house_name,
     comma_items,
+    country_family,
     linked_buff_variant_ids,
     player_controlled_houses,
     player_house_from_map,
@@ -223,6 +224,7 @@ def player_unit_clone_rules(
     ]
     if not player_houses and player_house:
         player_houses = [player_house]
+    owner_family = country_family(records.get(player_house, {}))
     native_helper_houses, _ = resolve_configured_helper_houses(
         records,
         native_ai_helper_houses,
@@ -602,6 +604,7 @@ def player_unit_clone_rules(
             for unit_id in native_trigger_reference_ids
             if unit_id
         },
+        owner_family=owner_family,
         objective_clone_source_ids={
             str(unit_id).upper()
             for unit_id in (objective_clone_event_refs or {})

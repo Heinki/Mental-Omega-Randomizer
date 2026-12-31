@@ -866,6 +866,58 @@
       }
     },
     "modifiers": {
+      "mystery_box": {
+        "display_name": "Mystery Box",
+        "description": "After a victory that continues the run, gain one random eligible buff for a random unit or building you already have access to. Buff caps and exclusions still apply.",
+        "effects": {
+          "mystery_box": 1
+        }
+      },
+      "faction_loyalty": {
+        "display_name": "Faction Loyalty",
+        "description": "Offers from your selected faction cost 1 less Ore. An all-factions run chooses one loyal faction for the whole run.",
+        "effects": {
+          "faction_loyalty_discount_ore": 1
+        }
+      },
+      "specialization_bonus": {
+        "display_name": "Specialization Bonus",
+        "description": "Pay 1 less Ore for another stack of a unit or power buff you already have.",
+        "effects": {
+          "specialization_bonus_ore": 1
+        }
+      },
+      "flash_sale": {
+        "display_name": "Flash Sale",
+        "description": "A different category rotates onto sale each stage. Offers in the sale category cost 2 less Ore.",
+        "effects": {
+          "flash_sale_ore": 2
+        }
+      },
+      "risk_investment": {
+        "display_name": "Risk Investment",
+        "description": "Start with 2 less Ore. Each victory on a mission marked Challenge pays 3 additional Ore.",
+        "effects": {
+          "starting_run_coins_flat": -2,
+          "risk_challenge_ore": 3
+        }
+      },
+      "emergency_loan": {
+        "display_name": "Emergency Loan",
+        "description": "Start with up to 4 extra Ore within the starting cap. Repay up to 2 Ore from each of your first two victories.",
+        "effects": {
+          "starting_run_coins_flat": 4,
+          "loan_repayment_ore": 2
+        }
+      },
+      "black_market_deal": {
+        "display_name": "Black Market",
+        "description": "All current-run offers cost 2 less Ore. The selected mission gains one extra Challenge when its rules allow it.",
+        "effects": {
+          "shop_price_flat": -2,
+          "black_market_challenge": 1
+        }
+      },
       "greedy": {
         "display_name": "Greedy",
         "description": "Each victory gives 1 extra Gem. You start with 2 less Ore.",

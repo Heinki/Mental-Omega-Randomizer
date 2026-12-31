@@ -738,6 +738,56 @@
         "requires_clone": true
       },
       {
+        "id": "suppressive_fire",
+        "name": "Suppressive Fire",
+        "setting_label": "Suppression ammunition",
+        "description": "The reviewed M60 and M1 Carbine weapons briefly reduce enemy firepower on hit in future launched missions.",
+        "requires_weapons": true,
+        "requires_weapon_ids": ["M60", "M60E", "M1Carbine", "M1CarbineE"],
+        "requires_clone": true,
+        "stack_limit": 1
+      },
+      {
+        "id": "armor_shredder",
+        "name": "Armor Shredder",
+        "setting_label": "Armor shred ammunition",
+        "description": "The reviewed M60 and M1 Carbine weapons briefly weaken enemy armor on hit in future launched missions.",
+        "requires_weapons": true,
+        "requires_weapon_ids": ["M60", "M60E", "M1Carbine", "M1CarbineE"],
+        "requires_clone": true,
+        "stack_limit": 1
+      },
+      {
+        "id": "emp_ammunition",
+        "name": "EMP Ammunition",
+        "setting_label": "EMP ammunition",
+        "description": "The reviewed M60 and M1 Carbine weapons apply a short capped EMP effect on hit. Their cloned firing interval is limited so repeated hits cannot hold a target disabled continuously.",
+        "requires_weapons": true,
+        "requires_weapon_ids": ["M60", "M60E", "M1Carbine", "M1CarbineE"],
+        "requires_clone": true,
+        "stack_limit": 1
+      },
+      {
+        "id": "cryogenic_ammunition",
+        "name": "Cryogenic Ammunition",
+        "setting_label": "Cryogenic ammunition",
+        "description": "The reviewed M60 and M1 Carbine weapons briefly slow enemies on hit in future launched missions.",
+        "requires_weapons": true,
+        "requires_weapon_ids": ["M60", "M60E", "M1Carbine", "M1CarbineE"],
+        "requires_clone": true,
+        "stack_limit": 1
+      },
+      {
+        "id": "cryogenic_ammunition_upgrade",
+        "name": "Cryogenic Ammunition Upgrade",
+        "setting_label": "Cryogenic ammunition upgrade",
+        "description": "The reviewed M60 and M1 Carbine weapons apply a stronger brief slow on hit in future launched missions.",
+        "requires_weapons": true,
+        "requires_weapon_ids": ["M60", "M60E", "M1Carbine", "M1CarbineE"],
+        "requires_clone": true,
+        "stack_limit": 1
+      },
+      {
         "id": "ammo",
         "name": "Ammo Reserves",
         "setting_label": "Ammo",
@@ -818,6 +868,34 @@
         "name": "Sensor Suite",
         "setting_label": "Sensors",
         "description": "{plural} gain sensors in future launched missions.",
+        "requires_clone": true
+      },
+      {
+        "id": "psychic_resistance",
+        "name": "Psychic Resistance",
+        "setting_label": "Psychic Resistance",
+        "description": "{plural} gain immunity to ordinary mind control and berserk attacks. Effects that bypass psionic immunity still apply.",
+        "requires_clone": true
+      },
+      {
+        "id": "emp_shielding",
+        "name": "EMP Shielding",
+        "setting_label": "EMP protection",
+        "description": "{plural} become immune to EMP disabling effects in future launched missions.",
+        "requires_clone": true
+      },
+      {
+        "id": "unstoppable_infantry",
+        "name": "Unstoppable Infantry",
+        "setting_label": "Crush resistance",
+        "description": "{plural} infantry resist both ordinary and OmniCrusher vehicles in future launched missions.",
+        "requires_clone": true
+      },
+      {
+        "id": "toxic_adaptation",
+        "name": "Toxic Adaptation",
+        "setting_label": "Radiation protection",
+        "description": "{plural} become immune to radiation in future launched missions.",
         "requires_clone": true
       },
       {

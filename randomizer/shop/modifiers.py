@@ -3,6 +3,8 @@
 from fractions import Fraction
 from hashlib import sha256
 
+from randomizer.missions.catalogue import normalize_faction
+
 from .config import SHOP_CONFIG
 from .model import ShopModeConfig
 
@@ -48,6 +50,13 @@ def modifier_effects(modifier_ids, config: ShopModeConfig = SHOP_CONFIG):
         'exclude_power_offers': 0,
         'cross_faction_power_offers': 0,
         'enemy_armor_stacks': 0,
+        'mystery_box': 0,
+        'faction_loyalty_discount_ore': 0,
+        'specialization_bonus_ore': 0,
+        'flash_sale_ore': 0,
+        'risk_challenge_ore': 0,
+        'loan_repayment_ore': 0,
+        'black_market_challenge': 0,
         'force_hardest_difficulty': 0,
         'force_enemy_challenge': 0,
         'rotate_shop_faction': 0,
@@ -116,6 +125,56 @@ def shop_faction_rotation(run_key):
             f'{run_key}:faction-roulette:{faction}'.encode('utf-8')
         ).digest(),
     ))
+
+
+_FLASH_SALE_CATEGORIES = {
+    'unit_buff': 'Unit and building upgrades',
+    'power_access': 'Power unlocks',
+    'unit_access': 'Unit and building unlocks',
+    'power_buff': 'Power upgrades',
+}
+
+
+def loyalty_faction(run):
+    """Use the run's fixed faction or assign one for a mixed campaign."""
+    selected = run.reward_settings.get('shop_faction_filter') or run.campaign_filter
+    return normalize_faction(selected) or shop_faction_rotation(
+        f'{run.seed}:{run.run_id}'
+    )[0]
+
+
+def flash_sale_category(run):
+    """Rotate through each category once every four stages."""
+    categories = tuple(_FLASH_SALE_CATEGORIES)
+    start = sha256(f'{run.seed}:flash_sale'.encode('utf-8')).digest()[0]
+    return categories[(start + run.stage - 1) % len(categories)]
+
+
+def shop_modifier_discount(entry, run, current_stacks, config):
+    """Use the same contextual discounts in the shop and purchase service."""
+    pricing_modifiers = {'faction_loyalty', 'specialization_bonus', 'flash_sale'}
+    if run is None or not pricing_modifiers.intersection(run.modifiers):
+        return 0
+    effects = modifier_effects(run.modifiers, config)
+    reward_type = entry.reward_type.value
+    discount = 0
+    if effects['faction_loyalty_discount_ore'] and loyalty_faction(run) in entry.factions:
+        discount += effects['faction_loyalty_discount_ore']
+    if current_stacks and reward_type in {'unit_buff', 'power_buff'}:
+        discount += effects['specialization_bonus_ore']
+    if effects['flash_sale_ore'] and reward_type == flash_sale_category(run):
+        discount += effects['flash_sale_ore']
+    return discount
+
+
+def shop_pricing_modifier_lines(run, config: ShopModeConfig = SHOP_CONFIG):
+    lines = []
+    effects = modifier_effects(run.modifiers, config)
+    if effects['faction_loyalty_discount_ore']:
+        lines.append(f'Faction Loyalty: {loyalty_faction(run)}')
+    if effects['flash_sale_ore']:
+        lines.append(f'Flash Sale: {_FLASH_SALE_CATEGORIES[flash_sale_category(run)]}')
+    return tuple(lines)
 
 
 def modifier_shop_faction(

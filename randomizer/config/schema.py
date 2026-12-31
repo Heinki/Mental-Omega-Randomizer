@@ -151,6 +151,7 @@ REQUIRED_SECTIONS = {
         'retired_reward_by_name': dict,
         'access_reward_aliases': dict,
     },
+    'rewards/on_kill.json': {'variants': list},
     'rewards/tuning.json': {
         'buff_effects': dict,
         'clone_policy': dict,
@@ -702,6 +703,11 @@ def _validate_unit_policy(sections, path):
     for key in policy_lists:
         if not all(_is_nonempty_string(value) for value in sections[key]):
             _invalid(f'Invalid unit policy list {key!r}', path)
+    psychic_resistance_units = sections.get('psychic_resistance_unit_ids', [])
+    if not isinstance(psychic_resistance_units, list) or not all(
+        _is_nonempty_string(unit_id) for unit_id in psychic_resistance_units
+    ):
+        _invalid('Invalid unit policy list psychic_resistance_unit_ids', path)
     if not all(
         isinstance(values, list)
         and all(_is_nonempty_string(value) for value in values)
@@ -939,6 +945,57 @@ def _validate_tuning(sections, path):
         )
     ):
         _invalid('Invalid movement speed tuning', path)
+
+    weapon_effects = effects.get('weapon_effects')
+    if not isinstance(weapon_effects, dict):
+        _invalid('Invalid reviewed weapon effect tuning', path)
+    minimum_rof = weapon_effects.get('minimum_rof')
+    if (
+        not isinstance(minimum_rof, (int, float))
+        or isinstance(minimum_rof, bool)
+        or not isfinite(minimum_rof)
+        or minimum_rof <= 0
+    ):
+        _invalid('Invalid reviewed weapon rate floor', path)
+    for effect_name in (
+        'suppressive_fire', 'armor_shredder', 'emp_ammunition',
+        'cryogenic_ammunition', 'cryogenic_ammunition_upgrade',
+    ):
+        effect = weapon_effects.get(effect_name)
+        if not isinstance(effect, dict):
+            _invalid(f'Invalid reviewed weapon effect {effect_name!r}', path)
+        duration = effect.get('duration')
+        if (
+            not isinstance(duration, int)
+            or isinstance(duration, bool)
+            or duration < 1
+        ):
+            _invalid(f'Invalid duration for reviewed effect {effect_name!r}', path)
+    for effect_name, multiplier_key in (
+        ('suppressive_fire', 'firepower_multiplier'),
+        ('armor_shredder', 'armor_multiplier'),
+        ('cryogenic_ammunition', 'speed_multiplier'),
+        ('cryogenic_ammunition_upgrade', 'speed_multiplier'),
+    ):
+        multiplier = weapon_effects[effect_name].get(multiplier_key)
+        if (
+            not isinstance(multiplier, (int, float))
+            or isinstance(multiplier, bool)
+            or not isfinite(multiplier)
+            or multiplier <= 0
+            or (effect_name.startswith('cryogenic') and multiplier >= 1)
+        ):
+            _invalid(
+                f'Invalid {multiplier_key} for reviewed effect {effect_name!r}',
+                path,
+            )
+    emp_effect = weapon_effects['emp_ammunition']
+    if (
+        not isinstance(emp_effect.get('cap'), int)
+        or isinstance(emp_effect.get('cap'), bool)
+        or emp_effect['cap'] < emp_effect['duration']
+    ):
+        _invalid('Invalid EMP ammunition cap', path)
 
     clone_policy = sections['clone_policy']
     for key in ('unit_id_prefix', 'weapon_id_prefix'):

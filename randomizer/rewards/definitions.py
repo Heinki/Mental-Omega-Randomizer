@@ -1,5 +1,9 @@
 """Reward catalogue and display helpers for the Mental Omega randomizer."""
 
+from randomizer.rewards.on_kill import (
+    ON_KILL_BUFF_TYPES, on_kill_buff_definitions, on_kill_variant,
+)
+
 from randomizer.rewards.weapon_stats import (
     ROSTER_DAMAGE_WEAPON_REFS,
     ROSTER_WEAPON_REFS,
@@ -163,6 +167,28 @@ EXISTING_CLOAK_IDS = frozenset(
 EXISTING_SENSOR_IDS = frozenset(
     _UNIT_POLICY_CONFIG['existing_capability_ids']['sensors']
 )
+EXISTING_EMP_IMMUNE_IDS = frozenset(
+    unit_id for value in ('yes', 'true', '1')
+    for unit_id in randomizer_unit_ids_with_behavior('ImmuneToEMP', value)
+)
+EXISTING_RADIATION_IMMUNE_IDS = frozenset(
+    unit_id for value in ('yes', 'true', '1')
+    for unit_id in randomizer_unit_ids_with_behavior('ImmuneToRadiation', value)
+)
+EXISTING_NORMALLY_UNCRUSHABLE_IDS = frozenset(
+    unit_id for value in ('no', 'false', '0')
+    for unit_id in randomizer_unit_ids_with_behavior('Crushable', value)
+)
+EXISTING_OMNI_CRUSH_RESISTANT_IDS = frozenset(
+    unit_id for value in ('yes', 'true', '1')
+    for unit_id in randomizer_unit_ids_with_behavior(
+        'OmniCrushResistant', value
+    )
+)
+EXISTING_UNCRUSHABLE_IDS = (
+    EXISTING_NORMALLY_UNCRUSHABLE_IDS
+    & EXISTING_OMNI_CRUSH_RESISTANT_IDS
+)
 TRANSPORT_BASE_STATS = {
     str(unit_id).upper(): dict(stats)
     for unit_id, stats in _UNIT_DATA_CONFIG.get(
@@ -189,6 +215,9 @@ EXISTING_CAPABILITY_IDS = {
     'cloak': EXISTING_CLOAK_IDS,
     'sensors': EXISTING_SENSOR_IDS,
     'open_topped': EXISTING_OPEN_TOPPED_IDS,
+    'emp_shielding': EXISTING_EMP_IMMUNE_IDS,
+    'toxic_adaptation': EXISTING_RADIATION_IMMUNE_IDS,
+    'unstoppable_infantry': EXISTING_UNCRUSHABLE_IDS,
 }
 
 # Reviewed gameplay exclusions for buffs that are technically constructible
@@ -593,6 +622,51 @@ def default_plural(label):
     return special.get(label, f'{label}s')
 
 
+def emp_immunity_is_effective(target, template):
+    """Resolve Ares' default EMP immunity before offering a no-op reward."""
+    values = {
+        str(key).casefold(): value for key, value in (template or {}).items()
+    }
+    explicit = str(values.get('immunetoemp', '')).strip().casefold()
+    if explicit in {'yes', 'true', '1'}:
+        return True
+    if explicit in {'no', 'false', '0'}:
+        return False
+    category = str(target.get('category') or '').casefold()
+    if category == 'infantry':
+        return str(values.get('cyborg', '')).strip().casefold() not in {
+            'yes', 'true', '1',
+        }
+    if category in {'units', 'aircraft'}:
+        return str(values.get('organic', '')).strip().casefold() in {
+            'yes', 'true', '1',
+        }
+    if category in {'buildings', 'defenses', 'special_buildings'}:
+        try:
+            powered_drain = (
+                str(values.get('powered', '')).strip().casefold()
+                in {'yes', 'true', '1'}
+                and float(str(values.get('power', '0')).strip()) < 0
+            )
+        except (TypeError, ValueError):
+            powered_drain = False
+        has_special_function = any(
+            str(values.get(key, '')).strip().casefold()
+            in {'yes', 'true', '1'}
+            for key in (
+                'radar', 'superweapon', 'superweapon2', 'gapgenerator',
+                'sensorsight', 'laserfencepost', 'robotcontrolcenter',
+                'powersunit',
+            )
+        ) or any(
+            str(values.get(key, '')).strip().casefold()
+            not in {'', 'none', '<none>'}
+            for key in ('undeploysinto', 'undeployinto')
+        )
+        return not (powered_drain or has_special_function)
+    return False
+
+
 def add_complete_faction_buff_targets():
     for faction, categories in FACTION_UNIT_ROSTERS.items():
         for category, units in categories.items():
@@ -922,7 +996,9 @@ def normalize_access_reward_display_names():
 normalize_access_reward_display_names()
 
 
-BUFF_TYPES = _REWARD_CATALOGUE_CONFIG['buff_types']
+BUFF_TYPES = [
+    *_REWARD_CATALOGUE_CONFIG['buff_types'], *on_kill_buff_definitions(),
+]
 GLOBAL_BUFF_REWARDS = _REWARD_CATALOGUE_CONFIG['global_buff_rewards']
 
 
@@ -938,6 +1014,22 @@ def build_buff_rewards():
             continue
         for buff_type in BUFF_TYPES:
             buff_type_id = buff_type['id']
+            if buff_type_id in ON_KILL_BUFF_TYPES and not on_kill_variant(
+                buff_type_id, unit_id
+            ):
+                continue
+            if (
+                buff_type_id == 'psychic_resistance'
+                and not target.get('psychic_resistance_eligible')
+            ):
+                continue
+            if (
+                buff_type_id == 'emp_shielding'
+                and emp_immunity_is_effective(
+                    target, _RANDOMIZER_TEMPLATE_VALUES.get(unit_id, {})
+                )
+            ):
+                continue
             if (
                 buff_type_id in {'self_healing', 'self_healing_cap', 'self_healing_rate'}
                 and (
@@ -969,6 +1061,8 @@ def build_buff_rewards():
                 continue
             if buff_type_id == 'veteran' and not target.get('trainable', True):
                 continue
+            if buff_type_id == 'unstoppable_infantry' and target.get('category') != 'infantry':
+                continue
             if (
                 buff_type_id == 'speed'
                 and movement_speed_ceiling(target) is not None
@@ -987,9 +1081,23 @@ def build_buff_rewards():
                 continue
             if buff_type.get('requires_weapons') and not target.get('weapons'):
                 continue
+            required_weapon_ids = {
+                str(weapon_id).upper()
+                for weapon_id in buff_type.get('requires_weapon_ids', ())
+            }
+            if required_weapon_ids and not required_weapon_ids.intersection(
+                str(weapon_id).upper() for weapon_id in target.get('weapons', {})
+            ):
+                continue
             required_weapon_stat = buff_type.get('requires_weapon_stat')
             if required_weapon_stat:
                 required_weapon_min = buff_type.get('requires_weapon_min', 0)
+                ignored_weapon_ids = set()
+                if buff_type_id == 'damage':
+                    ignored_weapon_ids.update(target.get('mind_control_weapons', {}))
+                ignored_weapon_ids = {
+                    str(weapon_id).upper() for weapon_id in ignored_weapon_ids
+                }
                 has_weapon_stat = any(
                     stats.get(required_weapon_stat, 0) > required_weapon_min
                     or (
@@ -998,10 +1106,7 @@ def build_buff_rewards():
                         and stats.get('damage', 0) < 0
                     )
                     for weapon_id, stats in target.get('weapons', {}).items()
-                    if not (
-                        buff_type_id == 'damage'
-                        and weapon_id.upper() in target.get('mind_control_weapons', {})
-                    )
+                    if weapon_id.upper() not in ignored_weapon_ids
                 )
                 has_special_damage = (
                     required_weapon_stat == 'damage'
@@ -1072,6 +1177,26 @@ for source_id, variants in LINKED_BUFF_VARIANTS.items():
                 if str(weapon_id).upper() not in source_weapon_ids:
                     source_weapons[weapon_id] = dict(stats)
                     source_weapon_ids.add(str(weapon_id).upper())
+
+
+# Apply the earned protection to compatible alternate forms as well.
+psychic_resistance_unit_ids = {
+    unit_id.upper()
+    for unit_id in _UNIT_POLICY_CONFIG.get('psychic_resistance_unit_ids', ())
+}
+psionics_immune_ids = {
+    unit_id
+    for value in ('yes', 'true', '1')
+    for unit_id in randomizer_unit_ids_with_behavior('ImmuneToPsionics', value)
+}
+for unit_id, target in BUFF_TARGETS.items():
+    source_id = target.get('linked_buff_source', unit_id)
+    if (
+        source_id in psychic_resistance_unit_ids
+        and target.get('category') in {'infantry', 'units'}
+        and unit_id not in psionics_immune_ids
+    ):
+        target['psychic_resistance_eligible'] = True
 
 
 # Clone payloads retain native regeneration, with the same rate/cap upgrades

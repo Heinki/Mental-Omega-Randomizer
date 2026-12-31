@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "description": "Reviewed direct-weapon on-kill spawning variants. Each attacker may receive at most one variant.",
+  "sections": {
+    "variants": [
+      {
+        "id": "necromancy",
+        "name": "Necromancy",
+        "enabled": true,
+        "setting_label": "Necromancy (infantry mutation)",
+        "description": "{plural} turn eligible non-allied human infantry they kill with their combat weapons into one friendly infantry unit matching their launch faction. Neutral infantry can count as non-allied.",
+        "victims": "infantry",
+        "spawn_unit": "E1",
+        "spawn_art": "GENDEATH",
+        "spawn_overrides": {},
+        "attackers": {
+          "E1": {
+            "M60": "SA",
+            "M60E": "SAE",
+            "Para": "SSA",
+            "ParaE": "SSAE"
+          },
+          "E2": {
+            "M1Carbine": "SA",
+            "M1CarbineE": "SAE"
+          }
+        },
+        "default_weight": 100
+      }
+    ]
+  }
+}

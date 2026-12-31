@@ -39,6 +39,173 @@ from .base import (
     merge_unique_csv_bounded,
     parse_float,
 )
+from randomizer.config.tuning import BUFF_EFFECTS
+
+SPECIAL_WEAPON_EFFECT_BUFF_TYPES = frozenset({
+    'suppressive_fire', 'armor_shredder', 'emp_ammunition',
+    'cryogenic_ammunition', 'cryogenic_ammunition_upgrade',
+})
+SPECIAL_WEAPON_EFFECT_WEAPON_IDS = frozenset({
+    'M60', 'M60E', 'M1CARBINE', 'M1CARBINEE',
+})
+
+
+def reviewed_weapon_effects(weapon_id, counts):
+    """Return active special effects for the reviewed direct ground guns."""
+    if str(weapon_id).upper() not in SPECIAL_WEAPON_EFFECT_WEAPON_IDS:
+        return ()
+    return tuple(sorted(
+        buff_type
+        for buff_type in SPECIAL_WEAPON_EFFECT_BUFF_TYPES
+        if int(counts.get(buff_type, 0) or 0) > 0
+    ))
+
+
+def apply_reviewed_weapon_rate_floor(weapon_values, effect_types):
+    """Keep EMP and cryogenic shots below their short per-hit effect window."""
+    if not set(effect_types).intersection({
+        'emp_ammunition', 'cryogenic_ammunition',
+        'cryogenic_ammunition_upgrade',
+    }):
+        return False
+    minimum_rof = float(BUFF_EFFECTS['weapon_effects']['minimum_rof'])
+    current_rof = parse_float(
+        _value_case_insensitive(weapon_values, 'ROF', 0), 0
+    )
+    if current_rof <= 0 or current_rof >= minimum_rof:
+        return False
+    for key in list(weapon_values):
+        if str(key).lower() == 'rof':
+            weapon_values.pop(key)
+    weapon_values['ROF'] = str(int(minimum_rof))
+    return True
+
+
+def apply_reviewed_weapon_warhead_effects(warhead_values, effect_types):
+    """Apply short, private, stack-safe effects to a cloned native warhead."""
+    config = BUFF_EFFECTS['weapon_effects']
+    attach_durations = []
+    for buff_type in effect_types:
+        effect = config[buff_type]
+        if buff_type == 'suppressive_fire':
+            warhead_values['AttachEffect.FirepowerMultiplier'] = str(
+                effect['firepower_multiplier']
+            )
+            attach_durations.append(int(effect['duration']))
+        elif buff_type == 'armor_shredder':
+            warhead_values['AttachEffect.ArmorMultiplier'] = str(
+                effect['armor_multiplier']
+            )
+            attach_durations.append(int(effect['duration']))
+        elif buff_type == 'emp_ammunition':
+            warhead_values['EMP.Duration'] = str(effect['duration'])
+            warhead_values['EMP.Cap'] = str(effect['cap'])
+        else:
+            attach_durations.append(int(effect['duration']))
+    cryogenic_types = set(effect_types).intersection({
+        'cryogenic_ammunition', 'cryogenic_ammunition_upgrade',
+    })
+    if cryogenic_types:
+        warhead_values['AttachEffect.SpeedMultiplier'] = str(min(
+            float(config[buff_type]['speed_multiplier'])
+            for buff_type in cryogenic_types
+        ))
+    if attach_durations:
+        warhead_values['AttachEffect.Duration'] = str(max(attach_durations))
+    warhead_values['AffectsAllies'] = 'no'
+    warhead_values['AffectsEnemies'] = 'yes'
+    return bool(effect_types)
+
+
+def reviewed_weapon_effect_is_effective(
+    buff_type,
+    weapon_values,
+    warhead_values,
+    effect_types,
+    source_warhead,
+    clone_weapon_id,
+    registered_weapon_ids,
+    registered_warhead_ids,
+):
+    """Verify a private weapon/warhead pair contains one requested effect."""
+    if buff_type not in effect_types:
+        return False
+    weapon = {str(key).lower(): value for key, value in weapon_values.items()}
+    warhead = {str(key).lower(): value for key, value in warhead_values.items()}
+    clone_warhead = str(weapon.get('warhead') or '').strip().casefold()
+    if not clone_warhead or clone_warhead == str(source_warhead).strip().casefold():
+        return False
+    if str(clone_weapon_id).upper() not in registered_weapon_ids:
+        return False
+    if clone_warhead.upper() not in registered_warhead_ids:
+        return False
+    if str(warhead.get('affectsallies', '')).strip().casefold() not in {
+        'no', 'false', '0',
+    } or str(warhead.get('affectsenemies', '')).strip().casefold() not in {
+        'yes', 'true', '1',
+    }:
+        return False
+    config = BUFF_EFFECTS['weapon_effects']
+    if buff_type == 'suppressive_fire':
+        effect_field = 'attacheffect.firepowermultiplier'
+        expected = float(config[buff_type]['firepower_multiplier'])
+    elif buff_type == 'armor_shredder':
+        effect_field = 'attacheffect.armormultiplier'
+        expected = float(config[buff_type]['armor_multiplier'])
+    elif buff_type in {
+        'cryogenic_ammunition', 'cryogenic_ammunition_upgrade',
+    }:
+        effect_field = 'attacheffect.speedmultiplier'
+        expected = min(
+            float(config[item]['speed_multiplier'])
+            for item in effect_types
+            if item in {
+                'cryogenic_ammunition', 'cryogenic_ammunition_upgrade',
+            }
+        )
+    else:
+        effect_field = 'emp.duration'
+        expected = float(config[buff_type]['duration'])
+    try:
+        actual = float(str(warhead.get(effect_field, '')).strip())
+    except (TypeError, ValueError):
+        return False
+    if actual != expected:
+        return False
+    attach_types = set(effect_types).intersection({
+        'suppressive_fire', 'armor_shredder', 'cryogenic_ammunition',
+        'cryogenic_ammunition_upgrade',
+    })
+    if attach_types:
+        expected_duration = max(
+            int(config[item]['duration']) for item in attach_types
+        )
+        try:
+            actual_duration = float(
+                str(warhead.get('attacheffect.duration', '')).strip()
+            )
+        except (TypeError, ValueError):
+            return False
+        if actual_duration != expected_duration:
+            return False
+    if buff_type == 'emp_ammunition':
+        try:
+            actual_cap = float(str(warhead.get('emp.cap', '')).strip())
+        except (TypeError, ValueError):
+            return False
+        if actual_cap != float(config[buff_type]['cap']):
+            return False
+    if buff_type in {
+        'emp_ammunition', 'cryogenic_ammunition',
+        'cryogenic_ammunition_upgrade',
+    }:
+        try:
+            actual_rof = float(str(weapon.get('rof', '')).strip())
+        except (TypeError, ValueError):
+            return False
+        if actual_rof < float(config['minimum_rof']):
+            return False
+    return True
 
 
 def spawned_missile_range_guard_rules(target, range_count):
@@ -233,7 +400,8 @@ def unit_weapon_buff_rules(
                 'passenger_capacity',
                 'open_topped', 'self_healing', 'self_healing_cap',
                 'self_healing_rate', 'cloak', 'sensors', 'cost',
-                'speed',
+                'speed', 'emp_shielding', 'unstoppable_infantry',
+                'toxic_adaptation',
             ):
                 if buff_type in direct_types and apply_unit_buff_value(
                     unit_values,
@@ -416,7 +584,8 @@ def native_variant_unit_buff_rules(
             'passenger_capacity',
             'open_topped', 'self_healing', 'self_healing_cap',
             'self_healing_rate', 'cloak', 'sensors', 'production',
-            'cost', 'speed',
+            'cost', 'speed', 'emp_shielding', 'unstoppable_infantry',
+            'toxic_adaptation',
         ):
             if buff_type in counts:
                 applied = (

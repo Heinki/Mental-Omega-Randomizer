@@ -11,13 +11,18 @@ LEGACY_CONFIG_PATH = LEGACY_CONFIG_DIR / CONFIG_PATH.name
 DEFAULT_CONFIG = static_config_section(
     'default_player_config.json', 'defaults', dict
 )
-UNIT_BUFF_CATALOGUE_VERSION = 5
+UNIT_BUFF_CATALOGUE_VERSION = 9
 UNIT_BUFF_TYPES_INTRODUCED = {
     1: ('passenger_capacity', 'open_topped'),
     2: ('storage', 'income'),
     3: ('mind_control',),
     4: ('initial_passenger',),
     5: ('self_healing_cap', 'self_healing_rate'),
+    6: ('psychic_resistance',),
+    7: ('emp_shielding', 'unstoppable_infantry', 'toxic_adaptation'),
+    8: ('suppressive_fire', 'armor_shredder', 'emp_ammunition',
+        'cryogenic_ammunition', 'cryogenic_ammunition_upgrade'),
+    9: ('necromancy',),
 }
 POWER_BUFF_CATALOGUE_VERSION = 1
 POWER_BUFF_TYPES_INTRODUCED = {

@@ -375,6 +375,13 @@
       "id": 81063949
     },
     {
+      "name": "Abrams Tank EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068435
+    },
+    {
       "name": "Abrams Tank Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -438,6 +445,13 @@
       "id": 81063957
     },
     {
+      "name": "Abrams Tank Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068436
+    },
+    {
       "name": "Abrams Tank Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -471,6 +485,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81063962
+    },
+    {
+      "name": "Aegis Cruiser EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068438
     },
     {
       "name": "Aegis Cruiser Firepower I",
@@ -543,6 +564,13 @@
       "id": 81063969
     },
     {
+      "name": "Aegis Cruiser Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068439
+    },
+    {
       "name": "Aegis Cruiser Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -583,6 +611,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81063974
+    },
+    {
+      "name": "Aerial Fortress Irkalla EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068441
     },
     {
       "name": "Aerial Fortress Irkalla Firepower I",
@@ -648,6 +683,13 @@
       "id": 81063982
     },
     {
+      "name": "Aerial Fortress Irkalla Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068442
+    },
+    {
       "name": "Aerial Fortress Irkalla Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -674,6 +716,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81063986
+    },
+    {
+      "name": "Aeroblaze EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068444
     },
     {
       "name": "Aeroblaze Firepower I",
@@ -746,6 +795,13 @@
       "id": 81063995
     },
     {
+      "name": "Aeroblaze Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068445
+    },
+    {
       "name": "Aeroblaze Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -779,6 +835,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064000
+    },
+    {
+      "name": "Airborne Humvee EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068447
     },
     {
       "name": "Airborne Humvee Expanded Transport I",
@@ -865,6 +928,13 @@
       "id": 81064011
     },
     {
+      "name": "Airborne Humvee Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068448
+    },
+    {
       "name": "Airborne Humvee Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -928,6 +998,13 @@
       "id": 81064020
     },
     {
+      "name": "Akula Missile Sub EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068450
+    },
+    {
       "name": "Akula Missile Sub Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -970,6 +1047,13 @@
       "id": 81064025
     },
     {
+      "name": "Akula Missile Sub Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068451
+    },
+    {
       "name": "Akula Missile Sub Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -1010,6 +1094,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064031
+    },
+    {
+      "name": "Alanqa Skystation EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068452
     },
     {
       "name": "Alanqa Skystation Firepower I",
@@ -1068,6 +1159,13 @@
       "id": 81064038
     },
     {
+      "name": "Alanqa Skystation Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068453
+    },
+    {
       "name": "Alanqa Skystation Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -1115,6 +1213,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064045
+    },
+    {
+      "name": "Alize EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068455
     },
     {
       "name": "Alize Firepower I",
@@ -1173,6 +1278,20 @@
       "id": 81064052
     },
     {
+      "name": "Alize Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068456
+    },
+    {
+      "name": "Alize Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068457
+    },
+    {
       "name": "Alize Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -1206,6 +1325,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064057
+    },
+    {
+      "name": "Allied Attack Dog EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068459
     },
     {
       "name": "Allied Attack Dog Firepower I",
@@ -1269,6 +1395,20 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064065
+    },
+    {
+      "name": "Allied Attack Dog Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068460
+    },
+    {
+      "name": "Allied Attack Dog Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068461
     },
     {
       "name": "Allied Attack Dog Veteran Training I",
@@ -1901,6 +2041,13 @@
       "id": 81064147
     },
     {
+      "name": "Angelshark EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068463
+    },
+    {
       "name": "Angelshark Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -1950,6 +2097,13 @@
       "id": 81064153
     },
     {
+      "name": "Angelshark Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068464
+    },
+    {
       "name": "Angelshark Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -1983,6 +2137,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067808
+    },
+    {
+      "name": "Apocalypse Prototype EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068466
     },
     {
       "name": "Apocalypse Prototype Firepower I",
@@ -2048,6 +2209,13 @@
       "id": 81067816
     },
     {
+      "name": "Apocalypse Prototype Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068467
+    },
+    {
       "name": "Apocalypse Prototype Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -2081,6 +2249,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064158
+    },
+    {
+      "name": "Apocalypse Tank EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068469
     },
     {
       "name": "Apocalypse Tank Firepower I",
@@ -2146,6 +2321,13 @@
       "id": 81064166
     },
     {
+      "name": "Apocalypse Tank Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068470
+    },
+    {
       "name": "Apocalypse Tank Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -2179,6 +2361,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064171
+    },
+    {
+      "name": "Archelon EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068472
     },
     {
       "name": "Archelon Firepower I",
@@ -2230,6 +2419,13 @@
       "id": 81064177
     },
     {
+      "name": "Archelon Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068473
+    },
+    {
       "name": "Archelon Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -2265,6 +2461,13 @@
       "id": 81064182
     },
     {
+      "name": "Archer EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068475
+    },
+    {
       "name": "Archer Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -2291,6 +2494,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064186
+    },
+    {
+      "name": "Archer Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068419
     },
     {
       "name": "Archer Rapid Regeneration I",
@@ -2335,6 +2545,20 @@
       "id": 81064191
     },
     {
+      "name": "Archer Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068476
+    },
+    {
+      "name": "Archer Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068477
+    },
+    {
       "name": "Archer Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -2368,6 +2592,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064196
+    },
+    {
+      "name": "Archon AMC EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068479
     },
     {
       "name": "Archon AMC Firepower I",
@@ -2440,6 +2671,13 @@
       "id": 81064205
     },
     {
+      "name": "Archon AMC Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068480
+    },
+    {
       "name": "Archon AMC Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -2473,6 +2711,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064210
+    },
+    {
+      "name": "Armadillo EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068482
     },
     {
       "name": "Armadillo Expanded Transport I",
@@ -2552,6 +2797,13 @@
       "id": 81064220
     },
     {
+      "name": "Armadillo Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068483
+    },
+    {
       "name": "Armadillo Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -2592,6 +2844,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067822
+    },
+    {
+      "name": "Arnie Frankfurter EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068485
     },
     {
       "name": "Arnie Frankfurter Firepower I",
@@ -2657,6 +2916,20 @@
       "id": 81067830
     },
     {
+      "name": "Arnie Frankfurter Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068486
+    },
+    {
+      "name": "Arnie Frankfurter Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068487
+    },
+    {
       "name": "Arnie Frankfurter Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -2697,6 +2970,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064226
+    },
+    {
+      "name": "Arsonist EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068489
     },
     {
       "name": "Arsonist Logistics I",
@@ -2762,6 +3042,20 @@
       "id": 81064234
     },
     {
+      "name": "Arsonist Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068490
+    },
+    {
+      "name": "Arsonist Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068491
+    },
+    {
       "name": "Arsonist Weapon Tuning I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -2795,6 +3089,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064239
+    },
+    {
+      "name": "Athena Cannon EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068492
     },
     {
       "name": "Athena Cannon Firepower I",
@@ -2867,6 +3168,13 @@
       "id": 81064248
     },
     {
+      "name": "Athena Cannon Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068493
+    },
+    {
       "name": "Athena Cannon Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -2930,6 +3238,13 @@
       "id": 81064257
     },
     {
+      "name": "Barracuda EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068495
+    },
+    {
       "name": "Barracuda Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -2986,6 +3301,13 @@
       "id": 81064264
     },
     {
+      "name": "Barracuda Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068496
+    },
+    {
       "name": "Barracuda Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -3012,6 +3334,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064268
+    },
+    {
+      "name": "Basilisk EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068498
     },
     {
       "name": "Basilisk Firepower I",
@@ -3070,6 +3399,13 @@
       "id": 81064275
     },
     {
+      "name": "Basilisk Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068499
+    },
+    {
       "name": "Basilisk Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -3103,6 +3439,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064280
+    },
+    {
+      "name": "Battle Tortoise EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068501
     },
     {
       "name": "Battle Tortoise Expanded Transport I",
@@ -3175,6 +3518,13 @@
       "id": 81064289
     },
     {
+      "name": "Battle Tortoise Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068502
+    },
+    {
       "name": "Battle Tortoise Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -3210,6 +3560,13 @@
       "id": 81064294
     },
     {
+      "name": "Bison Combat Tank EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068504
+    },
+    {
       "name": "Bison Combat Tank Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -3236,6 +3593,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064298
+    },
+    {
+      "name": "Bison Combat Tank Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068420
     },
     {
       "name": "Bison Combat Tank Rapid Regeneration I",
@@ -3280,6 +3644,13 @@
       "id": 81064303
     },
     {
+      "name": "Bison Combat Tank Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068505
+    },
+    {
       "name": "Bison Combat Tank Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -3313,6 +3684,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064308
+    },
+    {
+      "name": "Bison Prototype EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068507
     },
     {
       "name": "Bison Prototype Firepower I",
@@ -3385,6 +3763,13 @@
       "id": 81064317
     },
     {
+      "name": "Bison Prototype Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068508
+    },
+    {
       "name": "Bison Prototype Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -3425,6 +3810,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064323
+    },
+    {
+      "name": "Black Eagle EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068510
     },
     {
       "name": "Black Eagle Firepower I",
@@ -3481,6 +3873,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064330
+    },
+    {
+      "name": "Black Eagle Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068511
     },
     {
       "name": "Black Eagle Veteran Training I",
@@ -3588,6 +3987,13 @@
       "id": 81064345
     },
     {
+      "name": "Blizzard Tank EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068513
+    },
+    {
       "name": "Blizzard Tank Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -3658,6 +4064,13 @@
       "id": 81064354
     },
     {
+      "name": "Blizzard Tank Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068514
+    },
+    {
       "name": "Blizzard Tank Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -3691,6 +4104,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064359
+    },
+    {
+      "name": "Bloatick EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068516
     },
     {
       "name": "Bloatick Firepower I",
@@ -3749,6 +4169,13 @@
       "id": 81064366
     },
     {
+      "name": "Bloatick Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068517
+    },
+    {
       "name": "Bloatick Trap Power",
       "classification": "progression",
       "category": "power_unlocks",
@@ -3789,6 +4216,13 @@
       "category": "power_buffs",
       "repeatable": true,
       "id": 81067835
+    },
+    {
+      "name": "Bloatick Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068518
     },
     {
       "name": "Bloodhounds Power",
@@ -3861,6 +4295,13 @@
       "id": 81064379
     },
     {
+      "name": "Boidmachine EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068519
+    },
+    {
       "name": "Boidmachine Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -3910,6 +4351,13 @@
       "id": 81064385
     },
     {
+      "name": "Boidmachine Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068520
+    },
+    {
       "name": "Bomb Buggy Access",
       "classification": "progression",
       "category": "unit_unlocks",
@@ -3929,6 +4377,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064388
+    },
+    {
+      "name": "Bomb Buggy EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068521
     },
     {
       "name": "Bomb Buggy Firepower I",
@@ -3994,6 +4449,13 @@
       "id": 81064396
     },
     {
+      "name": "Bomb Buggy Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068522
+    },
+    {
       "name": "Bomb Buggy Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -4020,6 +4482,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064413
+    },
+    {
+      "name": "Borillo EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068524
     },
     {
       "name": "Borillo Expanded Transport I",
@@ -4099,6 +4568,13 @@
       "id": 81064423
     },
     {
+      "name": "Borillo Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068525
+    },
+    {
       "name": "Borillo Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -4139,6 +4615,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064429
+    },
+    {
+      "name": "Boris EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068527
     },
     {
       "name": "Boris Firepower I",
@@ -4197,6 +4680,20 @@
       "id": 81064436
     },
     {
+      "name": "Boris Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068528
+    },
+    {
+      "name": "Boris Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068529
+    },
+    {
       "name": "Boris Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -4230,6 +4727,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064441
+    },
+    {
+      "name": "Brute EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068531
     },
     {
       "name": "Brute Firepower I",
@@ -4295,6 +4799,20 @@
       "id": 81064449
     },
     {
+      "name": "Brute Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068532
+    },
+    {
+      "name": "Brute Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068533
+    },
+    {
       "name": "Brute Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -4337,6 +4855,13 @@
       "id": 81064455
     },
     {
+      "name": "Bulldog Light Tank EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068535
+    },
+    {
       "name": "Bulldog Light Tank Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -4363,6 +4888,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064459
+    },
+    {
+      "name": "Bulldog Light Tank Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068421
     },
     {
       "name": "Bulldog Light Tank Rapid Regeneration I",
@@ -4407,6 +4939,13 @@
       "id": 81064464
     },
     {
+      "name": "Bulldog Light Tank Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068536
+    },
+    {
       "name": "Bulldog Light Tank Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -4447,6 +4986,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064470
+    },
+    {
+      "name": "Buratino EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068538
     },
     {
       "name": "Buratino Firepower I",
@@ -4519,6 +5065,13 @@
       "id": 81064479
     },
     {
+      "name": "Buratino Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068539
+    },
+    {
       "name": "Buratino Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -4559,6 +5112,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064485
+    },
+    {
+      "name": "Buzzard EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068541
     },
     {
       "name": "Buzzard Firepower I",
@@ -4615,6 +5175,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064492
+    },
+    {
+      "name": "Buzzard Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068542
     },
     {
       "name": "Buzzard Veteran Training I",
@@ -4743,6 +5310,13 @@
       "id": 81064509
     },
     {
+      "name": "Catastrophe Tank EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068544
+    },
+    {
       "name": "Catastrophe Tank Expanded Transport I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -4813,6 +5387,13 @@
       "id": 81064518
     },
     {
+      "name": "Catastrophe Tank Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068545
+    },
+    {
       "name": "Catastrophe Tank Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -4848,6 +5429,13 @@
       "id": 81064523
     },
     {
+      "name": "Cavalier Medium Tank EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068547
+    },
+    {
       "name": "Cavalier Medium Tank Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -4874,6 +5462,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064527
+    },
+    {
+      "name": "Cavalier Medium Tank Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068422
     },
     {
       "name": "Cavalier Medium Tank Rapid Regeneration I",
@@ -4918,6 +5513,13 @@
       "id": 81064532
     },
     {
+      "name": "Cavalier Medium Tank Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068548
+    },
+    {
       "name": "Cavalier Medium Tank Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -4958,6 +5560,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064538
+    },
+    {
+      "name": "Centurion Siege Crawler EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068550
     },
     {
       "name": "Centurion Siege Crawler Expanded Transport I",
@@ -5028,6 +5637,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064547
+    },
+    {
+      "name": "Centurion Siege Crawler Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068551
     },
     {
       "name": "Centurion Siege Crawler Veteran Training I",
@@ -5107,6 +5723,13 @@
       "id": 81064558
     },
     {
+      "name": "Charon Tank EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068553
+    },
+    {
       "name": "Charon Tank Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -5163,6 +5786,13 @@
       "id": 81064565
     },
     {
+      "name": "Charon Tank Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068554
+    },
+    {
       "name": "Charon Tank Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -5203,6 +5833,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064571
+    },
+    {
+      "name": "Chitzkoi EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068556
     },
     {
       "name": "Chitzkoi Firepower I",
@@ -5261,6 +5898,13 @@
       "id": 81064578
     },
     {
+      "name": "Chitzkoi Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068557
+    },
+    {
       "name": "Chitzkoi Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -5294,6 +5938,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064583
+    },
+    {
+      "name": "Chrono Legionnaire EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068559
     },
     {
       "name": "Chrono Legionnaire Firepower I",
@@ -5359,6 +6010,20 @@
       "id": 81064591
     },
     {
+      "name": "Chrono Legionnaire Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068560
+    },
+    {
+      "name": "Chrono Legionnaire Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068561
+    },
+    {
       "name": "Chrono Legionnaire Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -5406,6 +6071,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064597
+    },
+    {
+      "name": "Chrono Prison EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068563
     },
     {
       "name": "Chrono Prison Logistics I",
@@ -5462,6 +6134,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064604
+    },
+    {
+      "name": "Chrono Prison Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068564
     },
     {
       "name": "Chrono Prison Weapon Tuning I",
@@ -5569,6 +6248,13 @@
       "id": 81064618
     },
     {
+      "name": "Clairvoyant EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068565
+    },
+    {
       "name": "Clairvoyant Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -5639,6 +6325,20 @@
       "id": 81064626
     },
     {
+      "name": "Clairvoyant Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068566
+    },
+    {
+      "name": "Clairvoyant Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068567
+    },
+    {
       "name": "Cloning Vats Access",
       "classification": "progression",
       "category": "unit_unlocks",
@@ -5693,6 +6393,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064633
+    },
+    {
+      "name": "Col. Krukov EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068568
     },
     {
       "name": "Col. Krukov Firepower I",
@@ -5751,6 +6458,20 @@
       "id": 81064640
     },
     {
+      "name": "Col. Krukov Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068569
+    },
+    {
+      "name": "Col. Krukov Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068570
+    },
+    {
       "name": "Col. Krukov Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -5791,6 +6512,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064646
+    },
+    {
+      "name": "Col. Reznov EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068572
     },
     {
       "name": "Col. Reznov Firepower I",
@@ -5849,6 +6577,20 @@
       "id": 81064653
     },
     {
+      "name": "Col. Reznov Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068573
+    },
+    {
+      "name": "Col. Reznov Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068574
+    },
+    {
       "name": "Col. Reznov Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -5889,6 +6631,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064659
+    },
+    {
+      "name": "Colossus EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068576
     },
     {
       "name": "Colossus Firepower I",
@@ -5954,6 +6703,13 @@
       "id": 81064667
     },
     {
+      "name": "Colossus Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068577
+    },
+    {
       "name": "Colossus Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -5994,6 +6750,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064673
+    },
+    {
+      "name": "Condor EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068579
     },
     {
       "name": "Condor Firepower I",
@@ -6052,6 +6815,13 @@
       "id": 81064680
     },
     {
+      "name": "Condor Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068580
+    },
+    {
       "name": "Condor Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -6099,6 +6869,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067790
+    },
+    {
+      "name": "Crazy Ivan EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068582
     },
     {
       "name": "Crazy Ivan Logistics I",
@@ -6157,6 +6934,20 @@
       "id": 81067797
     },
     {
+      "name": "Crazy Ivan Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068583
+    },
+    {
+      "name": "Crazy Ivan Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068584
+    },
+    {
       "name": "Crazy Ivan Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -6183,6 +6974,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064687
+    },
+    {
+      "name": "Cryocopter EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068585
     },
     {
       "name": "Cryocopter Logistics I",
@@ -6232,6 +7030,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064692
+    },
+    {
+      "name": "Cryocopter Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068586
     },
     {
       "name": "Cryocopter Weapon Tuning I",
@@ -6416,6 +7221,13 @@
       "id": 81067840
     },
     {
+      "name": "Cyborg Commando EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068587
+    },
+    {
       "name": "Cyborg Commando Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -6479,6 +7291,13 @@
       "id": 81067848
     },
     {
+      "name": "Cyborg Commando Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068588
+    },
+    {
       "name": "Cyborg Commando Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -6512,6 +7331,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064716
+    },
+    {
+      "name": "Cyborg Vanguard EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068590
     },
     {
       "name": "Cyborg Vanguard Firepower I",
@@ -6577,6 +7403,13 @@
       "id": 81064724
     },
     {
+      "name": "Cyborg Vanguard Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068591
+    },
+    {
       "name": "Cyborg Vanguard Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -6610,6 +7443,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064729
+    },
+    {
+      "name": "Cyclops Walker EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068593
     },
     {
       "name": "Cyclops Walker Firepower I",
@@ -6680,6 +7520,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064738
+    },
+    {
+      "name": "Cyclops Walker Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068594
     },
     {
       "name": "Cyclops Walker Veteran Training I",
@@ -6773,6 +7620,13 @@
       "id": 81064751
     },
     {
+      "name": "Demolition Truck EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068596
+    },
+    {
       "name": "Demolition Truck Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -6836,6 +7690,13 @@
       "id": 81064759
     },
     {
+      "name": "Demolition Truck Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068597
+    },
+    {
       "name": "Demolition Truck Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -6869,6 +7730,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064764
+    },
+    {
+      "name": "Desolator EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068599
     },
     {
       "name": "Desolator Firepower I",
@@ -6932,6 +7800,20 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064772
+    },
+    {
+      "name": "Desolator Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068600
+    },
+    {
+      "name": "Desolator Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068601
     },
     {
       "name": "Desolator Veteran Training I",
@@ -7088,6 +7970,13 @@
       "id": 81064783
     },
     {
+      "name": "Diverbee EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068603
+    },
+    {
       "name": "Diverbee Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -7128,6 +8017,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064789
+    },
+    {
+      "name": "Diverbee Prototype EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068604
     },
     {
       "name": "Diverbee Prototype Firepower I",
@@ -7193,6 +8089,13 @@
       "id": 81064797
     },
     {
+      "name": "Diverbee Prototype Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068605
+    },
+    {
       "name": "Diverbee Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -7233,6 +8136,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064802
+    },
+    {
+      "name": "Diverbee Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068606
     },
     {
       "name": "Dolphin Access",
@@ -7298,6 +8208,13 @@
       "id": 81064810
     },
     {
+      "name": "Dolphin Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068607
+    },
+    {
       "name": "Dolphin Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -7333,6 +8250,13 @@
       "id": 81064815
     },
     {
+      "name": "Draco Light Tank EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068609
+    },
+    {
       "name": "Draco Light Tank Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -7359,6 +8283,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064819
+    },
+    {
+      "name": "Draco Light Tank Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068423
     },
     {
       "name": "Draco Light Tank Rapid Regeneration I",
@@ -7403,6 +8334,13 @@
       "id": 81064824
     },
     {
+      "name": "Draco Light Tank Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068610
+    },
+    {
       "name": "Draco Light Tank Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -7436,6 +8374,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064829
+    },
+    {
+      "name": "Dragonfly EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068612
     },
     {
       "name": "Dragonfly Logistics I",
@@ -7487,6 +8432,13 @@
       "id": 81064835
     },
     {
+      "name": "Dragonfly Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068613
+    },
+    {
       "name": "Dragonfly Weapon Tuning I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -7520,6 +8472,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067733
+    },
+    {
+      "name": "Drakuv Prison Vehicle EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068614
     },
     {
       "name": "Drakuv Prison Vehicle Firepower I",
@@ -7613,6 +8572,13 @@
       "id": 81067742
     },
     {
+      "name": "Drakuv Prison Vehicle Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068616
+    },
+    {
       "name": "Drakuv Prison Vehicle Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -7646,6 +8612,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064842
+    },
+    {
+      "name": "Driller APC EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068618
     },
     {
       "name": "Driller APC Expanded Transport I",
@@ -7718,6 +8691,13 @@
       "id": 81064851
     },
     {
+      "name": "Driller APC Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068619
+    },
+    {
       "name": "Dunerider Access",
       "classification": "progression",
       "category": "unit_unlocks",
@@ -7737,6 +8717,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064854
+    },
+    {
+      "name": "Dunerider EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068620
     },
     {
       "name": "Dunerider Firepower I",
@@ -7795,6 +8782,20 @@
       "id": 81064861
     },
     {
+      "name": "Dunerider Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068621
+    },
+    {
+      "name": "Dunerider Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068622
+    },
+    {
       "name": "Dunerider Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -7835,6 +8836,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064867
+    },
+    {
+      "name": "Dustdevil EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068624
     },
     {
       "name": "Dustdevil Logistics I",
@@ -7886,6 +8894,13 @@
       "id": 81064873
     },
     {
+      "name": "Dustdevil Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068625
+    },
+    {
       "name": "Dybbuk-Attacker Access",
       "classification": "progression",
       "category": "unit_unlocks",
@@ -7912,6 +8927,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064877
+    },
+    {
+      "name": "Dybbuk-Attacker EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068626
     },
     {
       "name": "Dybbuk-Attacker Firepower I",
@@ -7970,6 +8992,13 @@
       "id": 81064884
     },
     {
+      "name": "Dybbuk-Attacker Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068627
+    },
+    {
       "name": "Dybbuk-Attacker Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -8003,6 +9032,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064889
+    },
+    {
+      "name": "Dybbuk-Evolver EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068629
     },
     {
       "name": "Dybbuk-Evolver Firepower I",
@@ -8054,6 +9090,13 @@
       "id": 81064895
     },
     {
+      "name": "Dybbuk-Evolver Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068630
+    },
+    {
       "name": "Dybbuk-Evolver Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -8094,6 +9137,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064900
+    },
+    {
+      "name": "Dybbuk-Seizer EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068632
     },
     {
       "name": "Dybbuk-Seizer Logistics I",
@@ -8143,6 +9193,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064907
+    },
+    {
+      "name": "Dybbuk-Seizer Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068634
     },
     {
       "name": "Dybbuk-Seizer Veteran Training I",
@@ -8327,6 +9384,13 @@
       "id": 81064933
     },
     {
+      "name": "Enterprise Aircraft Carrier EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068636
+    },
+    {
       "name": "Enterprise Aircraft Carrier Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -8383,6 +9447,13 @@
       "id": 81064940
     },
     {
+      "name": "Enterprise Aircraft Carrier Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068637
+    },
+    {
       "name": "Enterprise Aircraft Carrier Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -8423,6 +9494,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064945
+    },
+    {
+      "name": "Epsilon Adept EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068638
     },
     {
       "name": "Epsilon Adept Firepower I",
@@ -8486,6 +9564,20 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064953
+    },
+    {
+      "name": "Epsilon Adept Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068639
+    },
+    {
+      "name": "Epsilon Adept Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068640
     },
     {
       "name": "Epsilon Adept Veteran Training I",
@@ -8691,6 +9783,13 @@
       "id": 81064980
     },
     {
+      "name": "Epsilon Cosmonaut EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068642
+    },
+    {
       "name": "Epsilon Cosmonaut Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -8754,6 +9853,20 @@
       "id": 81064988
     },
     {
+      "name": "Epsilon Cosmonaut Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068643
+    },
+    {
+      "name": "Epsilon Cosmonaut Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068644
+    },
+    {
       "name": "Epsilon Cosmonaut Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -8794,6 +9907,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064993
+    },
+    {
+      "name": "Epsilon Elite EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068646
     },
     {
       "name": "Epsilon Elite Firepower I",
@@ -8857,6 +9977,20 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065001
+    },
+    {
+      "name": "Epsilon Elite Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068647
+    },
+    {
+      "name": "Epsilon Elite Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068648
     },
     {
       "name": "Epsilon Elite Veteran Training I",
@@ -9244,6 +10378,13 @@
       "id": 81065051
     },
     {
+      "name": "Epsilon Spook EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068650
+    },
+    {
       "name": "Epsilon Spook Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -9305,6 +10446,20 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065059
+    },
+    {
+      "name": "Epsilon Spook Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068651
+    },
+    {
+      "name": "Epsilon Spook Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068652
     },
     {
       "name": "Epsilon Spook Veteran Training I",
@@ -9496,6 +10651,13 @@
       "id": 81065083
     },
     {
+      "name": "Eradicator EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068654
+    },
+    {
       "name": "Eradicator Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -9559,6 +10721,20 @@
       "id": 81065091
     },
     {
+      "name": "Eradicator Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068655
+    },
+    {
+      "name": "Eradicator Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068656
+    },
+    {
       "name": "Eradicator Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -9606,6 +10782,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065098
+    },
+    {
+      "name": "Eureka EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068658
     },
     {
       "name": "Eureka Firepower I",
@@ -9664,6 +10847,13 @@
       "id": 81065105
     },
     {
+      "name": "Eureka Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068659
+    },
+    {
       "name": "Eureka Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -9704,6 +10894,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065111
+    },
+    {
+      "name": "Field Medic EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068661
     },
     {
       "name": "Field Medic Logistics I",
@@ -9762,6 +10959,20 @@
       "id": 81065118
     },
     {
+      "name": "Field Medic Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068662
+    },
+    {
+      "name": "Field Medic Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068663
+    },
+    {
       "name": "Field Medic Weapon Tuning I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -9802,6 +11013,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065124
+    },
+    {
+      "name": "Fin EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068664
     },
     {
       "name": "Fin Firepower I",
@@ -9860,6 +11078,20 @@
       "id": 81065131
     },
     {
+      "name": "Fin Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068665
+    },
+    {
+      "name": "Fin Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068666
+    },
+    {
       "name": "Fin Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -9888,6 +11120,13 @@
       "id": 81065135
     },
     {
+      "name": "Flak Trooper EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068668
+    },
+    {
       "name": "Flak Trooper Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -9914,6 +11153,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065139
+    },
+    {
+      "name": "Flak Trooper Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068424
     },
     {
       "name": "Flak Trooper Rapid Regeneration I",
@@ -9956,6 +11202,20 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065144
+    },
+    {
+      "name": "Flak Trooper Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068669
+    },
+    {
+      "name": "Flak Trooper Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068670
     },
     {
       "name": "Flak Trooper Veteran Training I",
@@ -10098,6 +11358,13 @@
       "id": 81068056
     },
     {
+      "name": "Flint Westwood EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068672
+    },
+    {
       "name": "Flint Westwood Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -10159,6 +11426,20 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81068064
+    },
+    {
+      "name": "Flint Westwood Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068673
+    },
+    {
+      "name": "Flint Westwood Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068674
     },
     {
       "name": "Flint Westwood Veteran Training I",
@@ -10854,6 +12135,13 @@
       "id": 81065237
     },
     {
+      "name": "Foxtrot EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068676
+    },
+    {
       "name": "Foxtrot Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -10903,6 +12191,13 @@
       "id": 81065243
     },
     {
+      "name": "Foxtrot Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068677
+    },
+    {
       "name": "Foxtrot Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -10929,6 +12224,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065247
+    },
+    {
+      "name": "Fury Drone EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068678
     },
     {
       "name": "Fury Drone Logistics I",
@@ -10987,6 +12289,13 @@
       "id": 81065254
     },
     {
+      "name": "Fury Drone Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068679
+    },
+    {
       "name": "Future Tank Alpha Access",
       "classification": "progression",
       "category": "special_unlocks",
@@ -11006,6 +12315,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065257
+    },
+    {
+      "name": "Future Tank Alpha EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068680
     },
     {
       "name": "Future Tank Alpha Firepower I",
@@ -11064,6 +12380,13 @@
       "id": 81065264
     },
     {
+      "name": "Future Tank Alpha Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068681
+    },
+    {
       "name": "Future Tank Alpha Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -11097,6 +12420,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065269
+    },
+    {
+      "name": "Future Tank X-0 EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068683
     },
     {
       "name": "Future Tank X-0 Firepower I",
@@ -11155,6 +12485,13 @@
       "id": 81065276
     },
     {
+      "name": "Future Tank X-0 Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068684
+    },
+    {
       "name": "Future Tank X-0 Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -11183,11 +12520,46 @@
       "id": 81065279
     },
     {
+      "name": "GI Armor Shredder I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068686
+    },
+    {
+      "name": "GI Cryogenic Ammunition I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068687
+    },
+    {
+      "name": "GI Cryogenic Ammunition Upgrade I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068688
+    },
+    {
       "name": "GI Drill I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065280
+    },
+    {
+      "name": "GI EMP Ammunition I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068689
+    },
+    {
+      "name": "GI EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068690
     },
     {
       "name": "GI Firepower I",
@@ -11211,11 +12583,25 @@
       "id": 81065283
     },
     {
+      "name": "GI Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069203
+    },
+    {
       "name": "GI Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065284
+    },
+    {
+      "name": "GI Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068425
     },
     {
       "name": "GI Rapid Regeneration I",
@@ -11260,6 +12646,27 @@
       "id": 81065289
     },
     {
+      "name": "GI Suppressive Fire I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068691
+    },
+    {
+      "name": "GI Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068692
+    },
+    {
+      "name": "GI Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068693
+    },
+    {
       "name": "GI Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -11300,6 +12707,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065295
+    },
+    {
+      "name": "Ganzir Defender EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068695
     },
     {
       "name": "Ganzir Defender Firepower I",
@@ -11365,6 +12779,13 @@
       "id": 81065303
     },
     {
+      "name": "Ganzir Defender Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068696
+    },
+    {
       "name": "Ganzir Defender Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -11393,6 +12814,13 @@
       "id": 81065307
     },
     {
+      "name": "Gatling Tank EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068698
+    },
+    {
       "name": "Gatling Tank Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -11419,6 +12847,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065311
+    },
+    {
+      "name": "Gatling Tank Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068426
     },
     {
       "name": "Gatling Tank Rapid Regeneration I",
@@ -11461,6 +12896,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065316
+    },
+    {
+      "name": "Gatling Tank Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068699
     },
     {
       "name": "Gatling Tank Veteran Training I",
@@ -11510,6 +12952,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067873
+    },
+    {
+      "name": "Gehenna Platform (Earthrise) EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068701
     },
     {
       "name": "Gehenna Platform (Earthrise) Firepower I",
@@ -11582,6 +13031,13 @@
       "id": 81067882
     },
     {
+      "name": "Gehenna Platform (Earthrise) Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068702
+    },
+    {
       "name": "Gehenna Platform (Earthrise) Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -11615,6 +13071,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065323
+    },
+    {
+      "name": "Gehenna Platform EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068704
     },
     {
       "name": "Gehenna Platform Logistics I",
@@ -11680,6 +13143,13 @@
       "id": 81065331
     },
     {
+      "name": "Gehenna Platform Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068705
+    },
+    {
       "name": "Gehenna Platform Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -11727,6 +13197,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067889
+    },
+    {
+      "name": "Gene Boss Brute EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068706
     },
     {
       "name": "Gene Boss Brute Firepower I",
@@ -11790,6 +13267,20 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067896
+    },
+    {
+      "name": "Gene Boss Brute Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068707
+    },
+    {
+      "name": "Gene Boss Brute Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068708
     },
     {
       "name": "Gene Boss Brute Veteran Training I",
@@ -11860,6 +13351,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067903
+    },
+    {
+      "name": "Genequad EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068709
     },
     {
       "name": "Genequad Firepower I",
@@ -11981,6 +13479,13 @@
       "id": 81065342
     },
     {
+      "name": "Gharial EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068710
+    },
+    {
       "name": "Gharial Expanded Transport I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12042,6 +13547,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065351
+    },
+    {
+      "name": "Gharial Prototype EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068711
     },
     {
       "name": "Gharial Prototype Expanded Transport I",
@@ -12121,6 +13633,13 @@
       "id": 81065361
     },
     {
+      "name": "Gharial Prototype Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068712
+    },
+    {
       "name": "Gharial Prototype Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12168,6 +13687,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065367
+    },
+    {
+      "name": "Gharial Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068714
     },
     {
       "name": "Gharial Veteran Training I",
@@ -12261,6 +13787,13 @@
       "id": 81065378
     },
     {
+      "name": "Giant Squid Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068716
+    },
+    {
       "name": "Giant Squid Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12294,6 +13827,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065383
+    },
+    {
+      "name": "Giantsbane EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068718
     },
     {
       "name": "Giantsbane Firepower I",
@@ -12357,6 +13897,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065391
+    },
+    {
+      "name": "Giantsbane Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068719
     },
     {
       "name": "Giantsbane Veteran Training I",
@@ -12429,6 +13976,13 @@
       "id": 81065401
     },
     {
+      "name": "Gravitron EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068721
+    },
+    {
       "name": "Gravitron Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12483,6 +14037,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065408
+    },
+    {
+      "name": "Gravitron Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068722
     },
     {
       "name": "Gravitron Veteran Training I",
@@ -12548,6 +14109,13 @@
       "id": 81065417
     },
     {
+      "name": "Grumble EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068724
+    },
+    {
       "name": "Grumble Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12611,6 +14179,13 @@
       "id": 81065425
     },
     {
+      "name": "Grumble Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068725
+    },
+    {
       "name": "Grumble Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12646,6 +14221,13 @@
       "id": 81065430
     },
     {
+      "name": "Guardian GI EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068726
+    },
+    {
       "name": "Guardian GI Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12672,6 +14254,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065434
+    },
+    {
+      "name": "Guardian GI Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068427
     },
     {
       "name": "Guardian GI Rapid Regeneration I",
@@ -12716,6 +14305,20 @@
       "id": 81065439
     },
     {
+      "name": "Guardian GI Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068727
+    },
+    {
+      "name": "Guardian GI Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068728
+    },
+    {
       "name": "Guardian GI Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12749,6 +14352,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065444
+    },
+    {
+      "name": "Gyrocopter EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068730
     },
     {
       "name": "Gyrocopter Firepower I",
@@ -12814,6 +14424,20 @@
       "id": 81065452
     },
     {
+      "name": "Gyrocopter Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068731
+    },
+    {
+      "name": "Gyrocopter Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068732
+    },
+    {
       "name": "Gyrocopter Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12847,6 +14471,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065457
+    },
+    {
+      "name": "Hailstorm EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068734
     },
     {
       "name": "Hailstorm Logistics I",
@@ -12905,6 +14536,13 @@
       "id": 81065464
     },
     {
+      "name": "Hailstorm Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068735
+    },
+    {
       "name": "Hailstorm Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12938,6 +14576,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065469
+    },
+    {
+      "name": "Halftrack EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068736
     },
     {
       "name": "Halftrack Expanded Transport I",
@@ -12982,6 +14627,13 @@
       "id": 81065475
     },
     {
+      "name": "Halftrack Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068428
+    },
+    {
       "name": "Halftrack Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -13024,6 +14676,13 @@
       "id": 81065480
     },
     {
+      "name": "Halftrack Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068737
+    },
+    {
       "name": "Halftrack Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -13064,6 +14723,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065486
+    },
+    {
+      "name": "Hands of Ereshkigal EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068739
     },
     {
       "name": "Hands of Ereshkigal Firepower I",
@@ -13129,6 +14795,13 @@
       "id": 81065494
     },
     {
+      "name": "Hands of Ereshkigal Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068740
+    },
+    {
       "name": "Hands of Ereshkigal Weapon Tuning I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -13192,6 +14865,13 @@
       "id": 81065503
     },
     {
+      "name": "Harrier EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068741
+    },
+    {
       "name": "Harrier Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -13248,6 +14928,13 @@
       "id": 81065510
     },
     {
+      "name": "Harrier Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068742
+    },
+    {
       "name": "Harrier Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -13274,6 +14961,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065514
+    },
+    {
+      "name": "Hazequad EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068744
     },
     {
       "name": "Hazequad Logistics I",
@@ -13325,6 +15019,13 @@
       "id": 81065520
     },
     {
+      "name": "Hazequad Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068745
+    },
+    {
       "name": "Heavy Trooper Access",
       "classification": "progression",
       "category": "special_unlocks",
@@ -13344,6 +15045,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81068078
+    },
+    {
+      "name": "Heavy Trooper EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068746
     },
     {
       "name": "Heavy Trooper Firepower I",
@@ -13416,6 +15124,20 @@
       "id": 81068087
     },
     {
+      "name": "Heavy Trooper Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068747
+    },
+    {
+      "name": "Heavy Trooper Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068748
+    },
+    {
       "name": "Heavy Trooper Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -13442,6 +15164,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065522
+    },
+    {
+      "name": "Hijacker EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068749
     },
     {
       "name": "Hijacker Logistics I",
@@ -13500,6 +15229,20 @@
       "id": 81065529
     },
     {
+      "name": "Hijacker Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068750
+    },
+    {
+      "name": "Hijacker Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068751
+    },
+    {
       "name": "Hijackers Power",
       "classification": "progression",
       "category": "power_unlocks",
@@ -13547,6 +15290,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065536
+    },
+    {
+      "name": "Horizon Destroyer EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068752
     },
     {
       "name": "Horizon Destroyer Firepower I",
@@ -13612,6 +15362,13 @@
       "id": 81065544
     },
     {
+      "name": "Horizon Destroyer Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068753
+    },
+    {
       "name": "Horizon Destroyer Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -13645,6 +15402,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065549
+    },
+    {
+      "name": "Hovracoon EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068755
     },
     {
       "name": "Hovracoon Logistics I",
@@ -13710,6 +15474,13 @@
       "id": 81065557
     },
     {
+      "name": "Hovracoon Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068756
+    },
+    {
       "name": "Hummingbird Access",
       "classification": "progression",
       "category": "unit_unlocks",
@@ -13736,6 +15507,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065561
+    },
+    {
+      "name": "Hummingbird EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068757
     },
     {
       "name": "Hummingbird Logistics I",
@@ -13780,6 +15558,13 @@
       "id": 81065566
     },
     {
+      "name": "Hummingbird Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068758
+    },
+    {
       "name": "Hunter-Seeker Power",
       "classification": "progression",
       "category": "power_unlocks",
@@ -13815,6 +15600,13 @@
       "id": 81065571
     },
     {
+      "name": "Huntress EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068759
+    },
+    {
       "name": "Huntress Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -13841,6 +15633,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065575
+    },
+    {
+      "name": "Huntress Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068429
     },
     {
       "name": "Huntress Rapid Regeneration I",
@@ -13876,6 +15675,20 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065579
+    },
+    {
+      "name": "Huntress Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068760
+    },
+    {
+      "name": "Huntress Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068761
     },
     {
       "name": "Huntress Veteran Training I",
@@ -14137,6 +15950,13 @@
       "id": 81065599
     },
     {
+      "name": "Infector Tank EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068763
+    },
+    {
       "name": "Infector Tank Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -14193,6 +16013,13 @@
       "id": 81065606
     },
     {
+      "name": "Infector Tank Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068764
+    },
+    {
       "name": "Infiltrator Access",
       "classification": "progression",
       "category": "unit_unlocks",
@@ -14212,6 +16039,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065609
+    },
+    {
+      "name": "Infiltrator EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068765
     },
     {
       "name": "Infiltrator Logistics I",
@@ -14270,6 +16104,20 @@
       "id": 81065616
     },
     {
+      "name": "Infiltrator Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068766
+    },
+    {
+      "name": "Infiltrator Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068767
+    },
+    {
       "name": "Initiate Access",
       "classification": "progression",
       "category": "unit_unlocks",
@@ -14289,6 +16137,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065619
+    },
+    {
+      "name": "Initiate EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068768
     },
     {
       "name": "Initiate Firepower I",
@@ -14317,6 +16172,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065623
+    },
+    {
+      "name": "Initiate Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068430
     },
     {
       "name": "Initiate Rapid Regeneration I",
@@ -14359,6 +16221,20 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065628
+    },
+    {
+      "name": "Initiate Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068769
+    },
+    {
+      "name": "Initiate Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068770
     },
     {
       "name": "Initiate Veteran Training I",
@@ -14417,6 +16293,13 @@
       "id": 81065636
     },
     {
+      "name": "Invader EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068772
+    },
+    {
       "name": "Invader Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -14471,6 +16354,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065643
+    },
+    {
+      "name": "Invader Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068773
     },
     {
       "name": "Invader Veteran Training I",
@@ -14536,6 +16426,13 @@
       "id": 81065652
     },
     {
+      "name": "Iron Dragon EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068775
+    },
+    {
       "name": "Iron Dragon Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -14597,6 +16494,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065660
+    },
+    {
+      "name": "Iron Dragon Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068776
     },
     {
       "name": "Iron Dragon Veteran Training I",
@@ -14711,6 +16615,13 @@
       "id": 81065676
     },
     {
+      "name": "Irritator EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068778
+    },
+    {
       "name": "Irritator Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -14774,6 +16685,13 @@
       "id": 81065684
     },
     {
+      "name": "Irritator Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068779
+    },
+    {
       "name": "Irritator Weapon Tuning I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -14800,6 +16718,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067935
+    },
+    {
+      "name": "Ivan Biker EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068780
     },
     {
       "name": "Ivan Biker Firepower I",
@@ -14858,6 +16783,20 @@
       "id": 81067943
     },
     {
+      "name": "Ivan Biker Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068781
+    },
+    {
+      "name": "Ivan Biker Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068782
+    },
+    {
       "name": "Ivan Biker Weapon Tuning I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -14884,6 +16823,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067947
+    },
+    {
+      "name": "Ivan Cadet EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068783
     },
     {
       "name": "Ivan Cadet Firepower I",
@@ -14942,6 +16888,20 @@
       "id": 81067955
     },
     {
+      "name": "Ivan Cadet Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068784
+    },
+    {
+      "name": "Ivan Cadet Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068785
+    },
+    {
       "name": "Ivan Cadet Weapon Tuning I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -14968,6 +16928,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065688
+    },
+    {
+      "name": "Jackal Racer EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068786
     },
     {
       "name": "Jackal Racer Expanded Transport I",
@@ -15017,6 +16984,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065695
+    },
+    {
+      "name": "Jackal Racer Prototype EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068787
     },
     {
       "name": "Jackal Racer Prototype Expanded Transport I",
@@ -15089,6 +17063,13 @@
       "id": 81065704
     },
     {
+      "name": "Jackal Racer Prototype Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068788
+    },
+    {
       "name": "Jackal Racer Prototype Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -15145,6 +17126,13 @@
       "id": 81065711
     },
     {
+      "name": "Jackal Racer Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068790
+    },
+    {
       "name": "Jackal Racer Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -15178,6 +17166,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065716
+    },
+    {
+      "name": "Jaguar Battle Tank EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068792
     },
     {
       "name": "Jaguar Battle Tank Firepower I",
@@ -15250,6 +17245,13 @@
       "id": 81065725
     },
     {
+      "name": "Jaguar Battle Tank Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068793
+    },
+    {
       "name": "Jaguar Battle Tank Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -15283,6 +17285,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065730
+    },
+    {
+      "name": "Kappa Hover Tank EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068795
     },
     {
       "name": "Kappa Hover Tank Firepower I",
@@ -15353,6 +17362,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065739
+    },
+    {
+      "name": "Kappa Hover Tank Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068796
     },
     {
       "name": "Kappa Hover Tank Veteran Training I",
@@ -15460,6 +17476,13 @@
       "id": 81065754
     },
     {
+      "name": "Kirov Airship EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068798
+    },
+    {
       "name": "Kirov Airship Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -15516,6 +17539,13 @@
       "id": 81065762
     },
     {
+      "name": "Kirov Airship Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068799
+    },
+    {
       "name": "Kirov Airship Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -15556,6 +17586,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065768
+    },
+    {
+      "name": "Kirov Command Airship EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068801
     },
     {
       "name": "Kirov Command Airship Firepower I",
@@ -15614,6 +17651,13 @@
       "id": 81065776
     },
     {
+      "name": "Kirov Command Airship Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068802
+    },
+    {
       "name": "Kirov Command Airship Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -15670,6 +17714,13 @@
       "id": 81065784
     },
     {
+      "name": "Knightframe EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068804
+    },
+    {
       "name": "Knightframe Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -15696,6 +17747,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065788
+    },
+    {
+      "name": "Knightframe Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068431
     },
     {
       "name": "Knightframe Rapid Regeneration I",
@@ -15740,6 +17798,20 @@
       "id": 81065793
     },
     {
+      "name": "Knightframe Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068805
+    },
+    {
+      "name": "Knightframe Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068806
+    },
+    {
       "name": "Knightframe Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -15773,6 +17845,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065798
+    },
+    {
+      "name": "Kuznetsov Dreadnought EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068808
     },
     {
       "name": "Kuznetsov Dreadnought Logistics I",
@@ -15824,6 +17903,13 @@
       "id": 81065804
     },
     {
+      "name": "Kuznetsov Dreadnought Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068809
+    },
+    {
       "name": "Kuznetsov Dreadnought Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -15857,6 +17943,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065809
+    },
+    {
+      "name": "Lancer EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068810
     },
     {
       "name": "Lancer Firepower I",
@@ -15929,6 +18022,20 @@
       "id": 81065818
     },
     {
+      "name": "Lancer Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068811
+    },
+    {
+      "name": "Lancer Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068812
+    },
+    {
       "name": "Lancer Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -15971,6 +18078,13 @@
       "id": 81065824
     },
     {
+      "name": "Lasher Light Tank EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068814
+    },
+    {
       "name": "Lasher Light Tank Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -15997,6 +18111,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065828
+    },
+    {
+      "name": "Lasher Light Tank Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068432
     },
     {
       "name": "Lasher Light Tank Rapid Regeneration I",
@@ -16041,6 +18162,13 @@
       "id": 81065833
     },
     {
+      "name": "Lasher Light Tank Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068815
+    },
+    {
       "name": "Lasher Light Tank Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -16074,6 +18202,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065838
+    },
+    {
+      "name": "Leviathan Helicarrier EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068817
     },
     {
       "name": "Leviathan Helicarrier Logistics I",
@@ -16130,6 +18265,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065845
+    },
+    {
+      "name": "Leviathan Helicarrier Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068818
     },
     {
       "name": "Leviathan Helicarrier Veteran Training I",
@@ -16209,6 +18351,13 @@
       "id": 81065856
     },
     {
+      "name": "Libra EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068819
+    },
+    {
       "name": "Libra Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -16256,6 +18405,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065862
+    },
+    {
+      "name": "Libra Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068820
     },
     {
       "name": "Libra Veteran Training I",
@@ -16349,6 +18505,13 @@
       "id": 81065875
     },
     {
+      "name": "Lionheart Bomber EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068822
+    },
+    {
       "name": "Lionheart Bomber Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -16410,6 +18573,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065883
+    },
+    {
+      "name": "Lionheart Bomber Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068823
     },
     {
       "name": "Lionheart Bomber Veteran Training I",
@@ -16524,6 +18694,13 @@
       "id": 81065899
     },
     {
+      "name": "M.A.D.M.A.N. EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068825
+    },
+    {
       "name": "M.A.D.M.A.N. Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -16573,6 +18750,13 @@
       "id": 81065905
     },
     {
+      "name": "M.A.D.M.A.N. Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068826
+    },
+    {
       "name": "Magnetic Beam Power",
       "classification": "progression",
       "category": "power_unlocks",
@@ -16613,6 +18797,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065911
+    },
+    {
+      "name": "Magnetron EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068827
     },
     {
       "name": "Magnetron Firepower I",
@@ -16685,6 +18876,13 @@
       "id": 81065920
     },
     {
+      "name": "Magnetron Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068828
+    },
+    {
       "name": "Magnetron Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -16755,6 +18953,13 @@
       "id": 81065930
     },
     {
+      "name": "Malver EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068830
+    },
+    {
       "name": "Malver Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -16804,6 +19009,20 @@
       "id": 81065936
     },
     {
+      "name": "Malver Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068831
+    },
+    {
+      "name": "Malver Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068832
+    },
+    {
       "name": "Malver Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -16830,6 +19049,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065940
+    },
+    {
+      "name": "Mandjet Transport EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068834
     },
     {
       "name": "Mandjet Transport Expanded Transport I",
@@ -16902,6 +19128,13 @@
       "id": 81065949
     },
     {
+      "name": "Mandjet Transport Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068835
+    },
+    {
       "name": "Mantis Scrap Tank Access",
       "classification": "progression",
       "category": "unit_unlocks",
@@ -16921,6 +19154,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065952
+    },
+    {
+      "name": "Mantis Scrap Tank EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068836
     },
     {
       "name": "Mantis Scrap Tank Firepower I",
@@ -16993,6 +19233,13 @@
       "id": 81065961
     },
     {
+      "name": "Mantis Scrap Tank Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068837
+    },
+    {
       "name": "Mantis Scrap Tank Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -17026,6 +19273,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065966
+    },
+    {
+      "name": "Marauder EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068839
     },
     {
       "name": "Marauder Firepower I",
@@ -17098,6 +19352,13 @@
       "id": 81065975
     },
     {
+      "name": "Marauder Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068840
+    },
+    {
       "name": "Marauder Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -17138,6 +19399,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065980
+    },
+    {
+      "name": "Mastermind EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068842
     },
     {
       "name": "Mastermind Logistics I",
@@ -17196,6 +19464,13 @@
       "id": 81065987
     },
     {
+      "name": "Mastermind Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068843
+    },
+    {
       "name": "Mastermind Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -17229,6 +19504,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065993
+    },
+    {
+      "name": "Mastodon EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068844
     },
     {
       "name": "Mastodon Firepower I",
@@ -17278,6 +19560,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065999
+    },
+    {
+      "name": "Mastodon Prototype EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068845
     },
     {
       "name": "Mastodon Prototype Firepower I",
@@ -17343,6 +19632,13 @@
       "id": 81066007
     },
     {
+      "name": "Mastodon Prototype Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068846
+    },
+    {
       "name": "Mastodon Prototype Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -17390,6 +19686,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066013
+    },
+    {
+      "name": "Mastodon Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068848
     },
     {
       "name": "Mastodon Veteran Training I",
@@ -17462,6 +19765,13 @@
       "id": 81066021
     },
     {
+      "name": "Megalodon EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068850
+    },
+    {
       "name": "Megalodon Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -17523,6 +19833,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066029
+    },
+    {
+      "name": "Megalodon Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068851
     },
     {
       "name": "Megalodon Veteran Training I",
@@ -17602,6 +19919,13 @@
       "id": 81066037
     },
     {
+      "name": "Mirage Tank EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068853
+    },
+    {
       "name": "Mirage Tank Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -17672,6 +19996,13 @@
       "id": 81066046
     },
     {
+      "name": "Mirage Tank Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068854
+    },
+    {
       "name": "Mirage Tank Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -17726,6 +20057,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067962
+    },
+    {
+      "name": "Mobile Grinder EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068856
     },
     {
       "name": "Mobile Grinder Logistics I",
@@ -17784,6 +20122,13 @@
       "id": 81067969
     },
     {
+      "name": "Mobile Grinder Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068857
+    },
+    {
       "name": "Moon Reinforcements Power",
       "classification": "progression",
       "category": "power_unlocks",
@@ -17838,6 +20183,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066059
+    },
+    {
+      "name": "Morales EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068858
     },
     {
       "name": "Morales Firepower I",
@@ -17896,6 +20248,20 @@
       "id": 81066066
     },
     {
+      "name": "Morales Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068859
+    },
+    {
+      "name": "Morales Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068860
+    },
+    {
       "name": "Morales Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -17929,6 +20295,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066071
+    },
+    {
+      "name": "Mortar Quad EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068862
     },
     {
       "name": "Mortar Quad Firepower I",
@@ -17994,6 +20367,20 @@
       "id": 81066079
     },
     {
+      "name": "Mortar Quad Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068863
+    },
+    {
+      "name": "Mortar Quad Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068864
+    },
+    {
       "name": "Mortar Quad Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -18027,6 +20414,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066084
+    },
+    {
+      "name": "Mosquito Demoboat EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068866
     },
     {
       "name": "Mosquito Demoboat Logistics I",
@@ -18083,6 +20477,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066091
+    },
+    {
+      "name": "Mosquito Demoboat Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068867
     },
     {
       "name": "Mosquito Demoboat Veteran Training I",
@@ -18190,6 +20591,13 @@
       "id": 81066105
     },
     {
+      "name": "Nautilus Magnetic Sub EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068868
+    },
+    {
       "name": "Nautilus Magnetic Sub Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -18237,6 +20645,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066111
+    },
+    {
+      "name": "Nautilus Magnetic Sub Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068869
     },
     {
       "name": "Nautilus Magnetic Sub Veteran Training I",
@@ -18302,6 +20717,13 @@
       "id": 81066120
     },
     {
+      "name": "Navy SEAL EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068871
+    },
+    {
       "name": "Navy SEAL Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -18365,6 +20787,20 @@
       "id": 81066128
     },
     {
+      "name": "Navy SEAL Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068872
+    },
+    {
+      "name": "Navy SEAL Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068873
+    },
+    {
       "name": "Navy SEAL Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -18405,6 +20841,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066134
+    },
+    {
+      "name": "Neonwasp EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068875
     },
     {
       "name": "Neonwasp Firepower I",
@@ -18463,6 +20906,20 @@
       "id": 81066141
     },
     {
+      "name": "Neonwasp Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068876
+    },
+    {
+      "name": "Neonwasp Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068877
+    },
+    {
       "name": "Neonwasp Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -18496,6 +20953,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066146
+    },
+    {
+      "name": "Norio EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068879
     },
     {
       "name": "Norio Firepower I",
@@ -18552,6 +21016,20 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066153
+    },
+    {
+      "name": "Norio Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068880
+    },
+    {
+      "name": "Norio Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068881
     },
     {
       "name": "Norio Veteran Training I",
@@ -18638,6 +21116,13 @@
       "id": 81066165
     },
     {
+      "name": "Nuwa Cannon EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068883
+    },
+    {
       "name": "Nuwa Cannon Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -18701,6 +21186,13 @@
       "id": 81066173
     },
     {
+      "name": "Nuwa Cannon Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068884
+    },
+    {
       "name": "Nuwa Cannon Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -18734,6 +21226,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066178
+    },
+    {
+      "name": "Old Artillery EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068886
     },
     {
       "name": "Old Artillery Firepower I",
@@ -18806,6 +21305,13 @@
       "id": 81066187
     },
     {
+      "name": "Old Artillery Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068887
+    },
+    {
       "name": "Old Artillery Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -18839,6 +21345,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066192
+    },
+    {
+      "name": "Old Demo Truck EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068889
     },
     {
       "name": "Old Demo Truck Firepower I",
@@ -18904,6 +21417,13 @@
       "id": 81066201
     },
     {
+      "name": "Old Demo Truck Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068890
+    },
+    {
       "name": "Old Demo Truck Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -18937,6 +21457,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066206
+    },
+    {
+      "name": "Old Heavy Tank EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068892
     },
     {
       "name": "Old Heavy Tank Firepower I",
@@ -19009,6 +21536,13 @@
       "id": 81066215
     },
     {
+      "name": "Old Heavy Tank Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068893
+    },
+    {
       "name": "Old Heavy Tank Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -19049,6 +21583,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066221
+    },
+    {
+      "name": "Old Longbow EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068895
     },
     {
       "name": "Old Longbow Firepower I",
@@ -19107,6 +21648,13 @@
       "id": 81066228
     },
     {
+      "name": "Old Longbow Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068896
+    },
+    {
       "name": "Old Longbow Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -19140,6 +21688,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066233
+    },
+    {
+      "name": "Old M.A.D. Tank EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068898
     },
     {
       "name": "Old M.A.D. Tank Firepower I",
@@ -19212,6 +21767,13 @@
       "id": 81066242
     },
     {
+      "name": "Old M.A.D. Tank Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068899
+    },
+    {
       "name": "Old M.A.D. Tank Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -19238,6 +21800,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066247
+    },
+    {
+      "name": "Old Mammoth Tank EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068901
     },
     {
       "name": "Old Mammoth Tank Firepower I",
@@ -19303,6 +21872,13 @@
       "id": 81066255
     },
     {
+      "name": "Old Mammoth Tank Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068902
+    },
+    {
       "name": "Old Mammoth Tank Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -19336,6 +21912,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066260
+    },
+    {
+      "name": "Old Ranger EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068904
     },
     {
       "name": "Old Ranger Firepower I",
@@ -19408,6 +21991,13 @@
       "id": 81066269
     },
     {
+      "name": "Old Ranger Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068905
+    },
+    {
       "name": "Old Ranger Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -19441,6 +22031,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066274
+    },
+    {
+      "name": "Old V2 Launcher EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068907
     },
     {
       "name": "Old V2 Launcher Logistics I",
@@ -19499,6 +22096,13 @@
       "id": 81066281
     },
     {
+      "name": "Old V2 Launcher Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068908
+    },
+    {
       "name": "Old V2 Launcher Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -19525,6 +22129,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066285
+    },
+    {
+      "name": "Opus Custom Tank EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068909
     },
     {
       "name": "Opus Custom Tank Firepower I",
@@ -19604,6 +22215,13 @@
       "id": 81066292
     },
     {
+      "name": "Opus Custom Tank Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068910
+    },
+    {
       "name": "Opus Custom Tank Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -19637,6 +22255,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066296
+    },
+    {
+      "name": "Orcinus Waveshaper EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068912
     },
     {
       "name": "Orcinus Waveshaper Logistics I",
@@ -19693,6 +22318,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066303
+    },
+    {
+      "name": "Orcinus Waveshaper Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068913
     },
     {
       "name": "Ore Purifier Access",
@@ -19779,6 +22411,13 @@
       "id": 81066313
     },
     {
+      "name": "Oxidizer EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068914
+    },
+    {
       "name": "Oxidizer Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -19840,6 +22479,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066321
+    },
+    {
+      "name": "Oxidizer Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068915
     },
     {
       "name": "Pack Attack Power",
@@ -19919,6 +22565,13 @@
       "id": 81066332
     },
     {
+      "name": "Paladin Tank Hunter EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068916
+    },
+    {
       "name": "Paladin Tank Hunter Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -19982,6 +22635,13 @@
       "id": 81066340
     },
     {
+      "name": "Paladin Tank Hunter Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068917
+    },
+    {
       "name": "Paladin Tank Hunter Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -20022,6 +22682,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066346
+    },
+    {
+      "name": "Paradox Engine EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068919
     },
     {
       "name": "Paradox Engine Firepower I",
@@ -20087,6 +22754,13 @@
       "id": 81066354
     },
     {
+      "name": "Paradox Engine Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068920
+    },
+    {
       "name": "Paradox Engine Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -20127,6 +22801,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066360
+    },
+    {
+      "name": "Perun Flagship EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068922
     },
     {
       "name": "Perun Flagship Firepower I",
@@ -20185,6 +22866,13 @@
       "id": 81066367
     },
     {
+      "name": "Perun Flagship Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068923
+    },
+    {
       "name": "Perun Flagship Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -20225,6 +22913,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066373
+    },
+    {
+      "name": "Phantasm MLRS EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068925
     },
     {
       "name": "Phantasm MLRS Firepower I",
@@ -20290,6 +22985,13 @@
       "id": 81066381
     },
     {
+      "name": "Phantasm MLRS Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068926
+    },
+    {
       "name": "Phantasm MLRS Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -20323,6 +23025,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066386
+    },
+    {
+      "name": "Piranha Minisub EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068928
     },
     {
       "name": "Piranha Minisub Firepower I",
@@ -20381,6 +23090,13 @@
       "id": 81066393
     },
     {
+      "name": "Piranha Minisub Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068929
+    },
+    {
       "name": "Piranha Minisub Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -20414,6 +23130,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066398
+    },
+    {
+      "name": "Plague Splatter EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068931
     },
     {
       "name": "Plague Splatter Firepower I",
@@ -20484,6 +23207,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066405
+    },
+    {
+      "name": "Plague Splatter Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068932
     },
     {
       "name": "Plague Splatter Veteran Training I",
@@ -20619,6 +23349,13 @@
       "id": 81066419
     },
     {
+      "name": "Prism Tank EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068934
+    },
+    {
       "name": "Prism Tank Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -20687,6 +23424,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066426
+    },
+    {
+      "name": "Prism Tank Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068935
     },
     {
       "name": "Prism Tank Veteran Training I",
@@ -20822,6 +23566,13 @@
       "id": 81067976
     },
     {
+      "name": "Psychic Boss Brute EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068937
+    },
+    {
       "name": "Psychic Boss Brute Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -20876,6 +23627,20 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067982
+    },
+    {
+      "name": "Psychic Boss Brute Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068938
+    },
+    {
+      "name": "Psychic Boss Brute Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068939
     },
     {
       "name": "Psychic Boss Brute Veteran Training I",
@@ -21032,6 +23797,13 @@
       "id": 81066456
     },
     {
+      "name": "Pteranodon EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068940
+    },
+    {
       "name": "Pteranodon Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -21088,6 +23860,13 @@
       "id": 81066463
     },
     {
+      "name": "Pteranodon Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068941
+    },
+    {
       "name": "Pteranodon Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -21121,6 +23900,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066468
+    },
+    {
+      "name": "Pyro EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068943
     },
     {
       "name": "Pyro Firepower I",
@@ -21193,6 +23979,20 @@
       "id": 81066477
     },
     {
+      "name": "Pyro Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068944
+    },
+    {
+      "name": "Pyro Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068945
+    },
+    {
       "name": "Pyro Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -21226,6 +24026,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066482
+    },
+    {
+      "name": "Qilin Assault Tank EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068947
     },
     {
       "name": "Qilin Assault Tank Firepower I",
@@ -21298,6 +24105,13 @@
       "id": 81066491
     },
     {
+      "name": "Qilin Assault Tank Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068948
+    },
+    {
       "name": "Qilin Assault Tank Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -21331,6 +24145,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066496
+    },
+    {
+      "name": "Quetzal EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068950
     },
     {
       "name": "Quetzal Logistics I",
@@ -21380,6 +24201,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066502
+    },
+    {
+      "name": "Quetzal Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068951
     },
     {
       "name": "Quetzal Veteran Training I",
@@ -21436,6 +24264,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066510
+    },
+    {
+      "name": "Quickshifter EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068952
     },
     {
       "name": "Quickshifter Expanded Transport I",
@@ -21515,6 +24350,13 @@
       "id": 81066520
     },
     {
+      "name": "Quickshifter Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068953
+    },
+    {
       "name": "Quickshifter Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -21548,6 +24390,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066525
+    },
+    {
+      "name": "Raccoon EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068955
     },
     {
       "name": "Raccoon Logistics I",
@@ -21611,6 +24460,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066533
+    },
+    {
+      "name": "Raccoon Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068956
     },
     {
       "name": "Rad Attack Power",
@@ -21697,6 +24553,13 @@
       "id": 81066545
     },
     {
+      "name": "Rahn EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068957
+    },
+    {
       "name": "Rahn Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -21753,6 +24616,20 @@
       "id": 81066552
     },
     {
+      "name": "Rahn Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068958
+    },
+    {
+      "name": "Rahn Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068959
+    },
+    {
       "name": "Rahn Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -21793,6 +24670,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066558
+    },
+    {
+      "name": "Ramwagon EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068961
     },
     {
       "name": "Ramwagon Firepower I",
@@ -21858,6 +24742,13 @@
       "id": 81066566
     },
     {
+      "name": "Ramwagon Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068962
+    },
+    {
       "name": "Ramwagon Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -21891,6 +24782,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066571
+    },
+    {
+      "name": "Rashidi EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068964
     },
     {
       "name": "Rashidi Firepower I",
@@ -21956,6 +24854,20 @@
       "id": 81066579
     },
     {
+      "name": "Rashidi Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068965
+    },
+    {
+      "name": "Rashidi Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068966
+    },
+    {
       "name": "Rashidi Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -21989,6 +24901,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066584
+    },
+    {
+      "name": "Reaper Corvette EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068968
     },
     {
       "name": "Reaper Corvette Firepower I",
@@ -22059,6 +24978,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066593
+    },
+    {
+      "name": "Reaper Corvette Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068969
     },
     {
       "name": "Reaper Corvette Veteran Training I",
@@ -22152,6 +25078,13 @@
       "id": 81066607
     },
     {
+      "name": "Rejuvenator EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068971
+    },
+    {
       "name": "Rejuvenator Healing Output I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -22206,6 +25139,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066613
+    },
+    {
+      "name": "Rejuvenator Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068972
     },
     {
       "name": "Rejuvenator Weapon Tuning I",
@@ -22320,6 +25260,13 @@
       "id": 81066628
     },
     {
+      "name": "Repulsor EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068973
+    },
+    {
       "name": "Repulsor Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -22383,6 +25330,20 @@
       "id": 81066636
     },
     {
+      "name": "Repulsor Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068974
+    },
+    {
+      "name": "Repulsor Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068975
+    },
+    {
       "name": "Repulsor Weapon Tuning I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -22409,6 +25370,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066640
+    },
+    {
+      "name": "Resheph Ballistic Sub EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068976
     },
     {
       "name": "Resheph Ballistic Sub Logistics I",
@@ -22453,6 +25421,13 @@
       "id": 81066645
     },
     {
+      "name": "Resheph Ballistic Sub Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068977
+    },
+    {
       "name": "Resheph Ballistic Sub Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -22488,6 +25463,13 @@
       "id": 81066650
     },
     {
+      "name": "Rhino Heavy Tank EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068978
+    },
+    {
       "name": "Rhino Heavy Tank Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -22514,6 +25496,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066654
+    },
+    {
+      "name": "Rhino Heavy Tank Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068433
     },
     {
       "name": "Rhino Heavy Tank Rapid Regeneration I",
@@ -22558,6 +25547,13 @@
       "id": 81066659
     },
     {
+      "name": "Rhino Heavy Tank Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068979
+    },
+    {
       "name": "Rhino Heavy Tank Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -22591,6 +25587,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066664
+    },
+    {
+      "name": "Riot Trooper EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068981
     },
     {
       "name": "Riot Trooper Firepower I",
@@ -22654,6 +25657,20 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066672
+    },
+    {
+      "name": "Riot Trooper Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068982
+    },
+    {
+      "name": "Riot Trooper Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068983
     },
     {
       "name": "Riot Trooper Veteran Training I",
@@ -22789,6 +25806,13 @@
       "id": 81066680
     },
     {
+      "name": "Roadrunner EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068985
+    },
+    {
       "name": "Roadrunner Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -22859,6 +25883,13 @@
       "id": 81066689
     },
     {
+      "name": "Roadrunner Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068986
+    },
+    {
       "name": "Roadrunner Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -22885,6 +25916,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066693
+    },
+    {
+      "name": "Robo Tengu EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068988
     },
     {
       "name": "Robo Tengu Firepower I",
@@ -22943,6 +25981,13 @@
       "id": 81066700
     },
     {
+      "name": "Robo Tengu Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068989
+    },
+    {
       "name": "Robo Tengu Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -22976,6 +26021,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066705
+    },
+    {
+      "name": "Robot Tank EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068991
     },
     {
       "name": "Robot Tank Firepower I",
@@ -23041,6 +26093,13 @@
       "id": 81066713
     },
     {
+      "name": "Robot Tank Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068992
+    },
+    {
       "name": "Robot Tank Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -23074,6 +26133,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066718
+    },
+    {
+      "name": "Rocketeer EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068994
     },
     {
       "name": "Rocketeer Firepower I",
@@ -23139,6 +26205,20 @@
       "id": 81066726
     },
     {
+      "name": "Rocketeer Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068995
+    },
+    {
+      "name": "Rocketeer Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068996
+    },
+    {
       "name": "Rocketeer Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -23202,6 +26282,13 @@
       "id": 81066735
     },
     {
+      "name": "SODAR Array EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068998
+    },
+    {
       "name": "SODAR Array Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -23251,6 +26338,13 @@
       "id": 81066741
     },
     {
+      "name": "SODAR Array Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068999
+    },
+    {
       "name": "Saboteur Access",
       "classification": "progression",
       "category": "unit_unlocks",
@@ -23270,6 +26364,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066744
+    },
+    {
+      "name": "Saboteur EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069000
     },
     {
       "name": "Saboteur Logistics I",
@@ -23328,6 +26429,20 @@
       "id": 81066751
     },
     {
+      "name": "Saboteur Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069001
+    },
+    {
+      "name": "Saboteur Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069002
+    },
+    {
       "name": "Salamander Access",
       "classification": "progression",
       "category": "special_unlocks",
@@ -23347,6 +26462,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066754
+    },
+    {
+      "name": "Salamander EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069003
     },
     {
       "name": "Salamander Firepower I",
@@ -23412,6 +26534,13 @@
       "id": 81066762
     },
     {
+      "name": "Salamander Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069004
+    },
+    {
       "name": "Salamander Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -23452,6 +26581,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067998
+    },
+    {
+      "name": "Sammy Stallion EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069006
     },
     {
       "name": "Sammy Stallion Firepower I",
@@ -23517,6 +26653,20 @@
       "id": 81068006
     },
     {
+      "name": "Sammy Stallion Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069007
+    },
+    {
+      "name": "Sammy Stallion Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069008
+    },
+    {
       "name": "Sammy Stallion Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -23571,6 +26721,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066770
+    },
+    {
+      "name": "Scavenger EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069010
     },
     {
       "name": "Scavenger Firepower I",
@@ -23636,6 +26793,13 @@
       "id": 81066778
     },
     {
+      "name": "Scavenger Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069011
+    },
+    {
       "name": "Scavenger Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -23676,6 +26840,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066784
+    },
+    {
+      "name": "Scourge EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069013
     },
     {
       "name": "Scourge Firepower I",
@@ -23734,6 +26905,13 @@
       "id": 81066791
     },
     {
+      "name": "Scourge Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069014
+    },
+    {
       "name": "Scourge Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -23781,6 +26959,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066798
+    },
+    {
+      "name": "Scud Launcher EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069016
     },
     {
       "name": "Scud Launcher Logistics I",
@@ -23846,6 +27031,13 @@
       "id": 81066806
     },
     {
+      "name": "Scud Launcher Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069017
+    },
+    {
       "name": "Scud Launcher Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -23879,6 +27071,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066811
+    },
+    {
+      "name": "Seawolf Gunboat EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069018
     },
     {
       "name": "Seawolf Gunboat Firepower I",
@@ -23951,6 +27150,13 @@
       "id": 81066820
     },
     {
+      "name": "Seawolf Gunboat Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069019
+    },
+    {
       "name": "Seawolf Gunboat Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -23991,6 +27197,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066826
+    },
+    {
+      "name": "Seitaad Ballista EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069021
     },
     {
       "name": "Seitaad Ballista Logistics I",
@@ -24049,6 +27262,13 @@
       "id": 81066833
     },
     {
+      "name": "Seitaad Ballista Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069022
+    },
+    {
       "name": "Seitaad Ballista Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -24089,6 +27309,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066839
+    },
+    {
+      "name": "Sentinel EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069023
     },
     {
       "name": "Sentinel Firepower I",
@@ -24161,6 +27388,13 @@
       "id": 81066848
     },
     {
+      "name": "Sentinel Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069024
+    },
+    {
       "name": "Sentinel Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -24231,6 +27465,13 @@
       "id": 81066858
     },
     {
+      "name": "Shadow Tank EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069026
+    },
+    {
       "name": "Shadow Tank Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -24287,6 +27528,13 @@
       "id": 81066865
     },
     {
+      "name": "Shadow Tank Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069027
+    },
+    {
       "name": "Shadow Tank Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -24320,6 +27568,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066870
+    },
+    {
+      "name": "Shadray Torch Tank EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069029
     },
     {
       "name": "Shadray Torch Tank Firepower I",
@@ -24392,6 +27647,13 @@
       "id": 81066879
     },
     {
+      "name": "Shadray Torch Tank Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069030
+    },
+    {
       "name": "Shadray Torch Tank Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -24432,6 +27694,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066885
+    },
+    {
+      "name": "Shin Tsurugi Decimator EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069032
     },
     {
       "name": "Shin Tsurugi Decimator Expanded Transport I",
@@ -24497,6 +27766,13 @@
       "id": 81066893
     },
     {
+      "name": "Shin Tsurugi Decimator Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069033
+    },
+    {
       "name": "Shin Tsurugi Decimator Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -24530,6 +27806,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066898
+    },
+    {
+      "name": "Shock Trooper EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069035
     },
     {
       "name": "Shock Trooper Firepower I",
@@ -24595,6 +27878,20 @@
       "id": 81066906
     },
     {
+      "name": "Shock Trooper Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069036
+    },
+    {
+      "name": "Shock Trooper Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069037
+    },
+    {
       "name": "Shock Trooper Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -24628,6 +27925,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066911
+    },
+    {
+      "name": "Siege Cadre EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069039
     },
     {
       "name": "Siege Cadre Firepower I",
@@ -24700,6 +28004,20 @@
       "id": 81066920
     },
     {
+      "name": "Siege Cadre Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069040
+    },
+    {
+      "name": "Siege Cadre Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069041
+    },
+    {
       "name": "Siege Cadre Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -24747,6 +28065,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066927
+    },
+    {
+      "name": "Siegfried EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069043
     },
     {
       "name": "Siegfried Firepower I",
@@ -24805,6 +28130,13 @@
       "id": 81066934
     },
     {
+      "name": "Siegfried Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069044
+    },
+    {
       "name": "Siegfried Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -24852,6 +28184,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066941
+    },
+    {
+      "name": "Siren Frigate EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069046
     },
     {
       "name": "Siren Frigate Firepower I",
@@ -24922,6 +28261,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066950
+    },
+    {
+      "name": "Siren Frigate Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069047
     },
     {
       "name": "Siren Frigate Veteran Training I",
@@ -25057,6 +28403,13 @@
       "id": 81066968
     },
     {
+      "name": "Sniper EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069049
+    },
+    {
       "name": "Sniper Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -25127,6 +28480,20 @@
       "id": 81066977
     },
     {
+      "name": "Sniper Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069050
+    },
+    {
+      "name": "Sniper Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069051
+    },
+    {
       "name": "Sniper Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -25181,6 +28548,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066985
+    },
+    {
+      "name": "Soviet Attack Dog EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069053
     },
     {
       "name": "Soviet Attack Dog Firepower I",
@@ -25244,6 +28618,20 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066993
+    },
+    {
+      "name": "Soviet Attack Dog Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069054
+    },
+    {
+      "name": "Soviet Attack Dog Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069055
     },
     {
       "name": "Soviet Attack Dog Veteran Training I",
@@ -25365,11 +28753,46 @@
       "id": 81067007
     },
     {
+      "name": "Soviet Conscript Armor Shredder I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069057
+    },
+    {
+      "name": "Soviet Conscript Cryogenic Ammunition I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069058
+    },
+    {
+      "name": "Soviet Conscript Cryogenic Ammunition Upgrade I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069059
+    },
+    {
       "name": "Soviet Conscript Drill I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067008
+    },
+    {
+      "name": "Soviet Conscript EMP Ammunition I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069060
+    },
+    {
+      "name": "Soviet Conscript EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069061
     },
     {
       "name": "Soviet Conscript Firepower I",
@@ -25393,11 +28816,25 @@
       "id": 81067011
     },
     {
+      "name": "Soviet Conscript Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069204
+    },
+    {
       "name": "Soviet Conscript Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067012
+    },
+    {
+      "name": "Soviet Conscript Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81068434
     },
     {
       "name": "Soviet Conscript Rapid Regeneration I",
@@ -25442,6 +28879,27 @@
       "id": 81067017
     },
     {
+      "name": "Soviet Conscript Suppressive Fire I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069062
+    },
+    {
+      "name": "Soviet Conscript Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069063
+    },
+    {
+      "name": "Soviet Conscript Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069064
+    },
+    {
       "name": "Soviet Conscript Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -25475,6 +28933,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067022
+    },
+    {
+      "name": "Soviet Cosmonaut EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069066
     },
     {
       "name": "Soviet Cosmonaut Firepower I",
@@ -25538,6 +29003,20 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067030
+    },
+    {
+      "name": "Soviet Cosmonaut Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069067
+    },
+    {
+      "name": "Soviet Cosmonaut Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069068
     },
     {
       "name": "Soviet Cosmonaut Veteran Training I",
@@ -26198,6 +29677,13 @@
       "id": 81067115
     },
     {
+      "name": "Space Commando EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069070
+    },
+    {
       "name": "Space Commando Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -26254,6 +29740,13 @@
       "id": 81067122
     },
     {
+      "name": "Space Commando Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069071
+    },
+    {
       "name": "Space Commando Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -26287,6 +29780,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067127
+    },
+    {
+      "name": "Speeder Trike EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069073
     },
     {
       "name": "Speeder Trike Firepower I",
@@ -26359,6 +29859,13 @@
       "id": 81067136
     },
     {
+      "name": "Speeder Trike Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069074
+    },
+    {
       "name": "Speeder Trike Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -26413,6 +29920,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067144
+    },
+    {
+      "name": "Spy EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069076
     },
     {
       "name": "Spy Logistics I",
@@ -26492,6 +30006,20 @@
       "id": 81067154
     },
     {
+      "name": "Spy Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069077
+    },
+    {
+      "name": "Spy Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069078
+    },
+    {
       "name": "Stalin's Fist Access",
       "classification": "progression",
       "category": "unit_unlocks",
@@ -26511,6 +30039,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067157
+    },
+    {
+      "name": "Stalin's Fist EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069079
     },
     {
       "name": "Stalin's Fist Logistics I",
@@ -26562,6 +30097,13 @@
       "id": 81067163
     },
     {
+      "name": "Stalin's Fist Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069080
+    },
+    {
       "name": "Stalker Access",
       "classification": "progression",
       "category": "unit_unlocks",
@@ -26581,6 +30123,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067166
+    },
+    {
+      "name": "Stalker EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069081
     },
     {
       "name": "Stalker Firepower I",
@@ -26646,6 +30195,13 @@
       "id": 81067174
     },
     {
+      "name": "Stalker Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069082
+    },
+    {
       "name": "Stalker Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -26679,6 +30235,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067179
+    },
+    {
+      "name": "Stallion Transport EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069084
     },
     {
       "name": "Stallion Transport Expanded Transport I",
@@ -26737,6 +30300,13 @@
       "id": 81067186
     },
     {
+      "name": "Stallion Transport Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069085
+    },
+    {
       "name": "Starting Credits +1,000",
       "classification": "useful",
       "category": "production",
@@ -26777,6 +30347,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067191
+    },
+    {
+      "name": "Stinger EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069086
     },
     {
       "name": "Stinger Firepower I",
@@ -26842,6 +30419,13 @@
       "id": 81067199
     },
     {
+      "name": "Stinger Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069087
+    },
+    {
       "name": "Stinger Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -26882,6 +30466,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067205
+    },
+    {
+      "name": "Stormchild EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069089
     },
     {
       "name": "Stormchild Firepower I",
@@ -26931,6 +30522,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067211
+    },
+    {
+      "name": "Stormchild Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069090
     },
     {
       "name": "Stormchild Veteran Training I",
@@ -26987,6 +30585,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067219
+    },
+    {
+      "name": "Stryker IFV EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069092
     },
     {
       "name": "Stryker IFV Firepower I",
@@ -27059,6 +30664,13 @@
       "id": 81067228
     },
     {
+      "name": "Stryker IFV Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069093
+    },
+    {
       "name": "Stryker IFV Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -27092,6 +30704,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067233
+    },
+    {
+      "name": "Super Thor Gunship EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069095
     },
     {
       "name": "Super Thor Gunship Firepower I",
@@ -27150,6 +30769,13 @@
       "id": 81067240
     },
     {
+      "name": "Super Thor Gunship Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069096
+    },
+    {
       "name": "Super Thor Gunship Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -27183,6 +30809,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067245
+    },
+    {
+      "name": "Suppressor EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069097
     },
     {
       "name": "Suppressor Logistics I",
@@ -27241,6 +30874,13 @@
       "id": 81067252
     },
     {
+      "name": "Suppressor Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069098
+    },
+    {
       "name": "Suppressor Weapon Tuning I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -27295,6 +30935,13 @@
       "category": "power_buffs",
       "repeatable": true,
       "id": 81067260
+    },
+    {
+      "name": "Sweeper EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069099
     },
     {
       "name": "Sweeper Firepower I",
@@ -27367,6 +31014,13 @@
       "id": 81067267
     },
     {
+      "name": "Sweeper Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069100
+    },
+    {
       "name": "Sweeper Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -27400,6 +31054,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067271
+    },
+    {
+      "name": "Swordfish EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069101
     },
     {
       "name": "Swordfish Firepower I",
@@ -27465,6 +31126,13 @@
       "id": 81067279
     },
     {
+      "name": "Swordfish Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069102
+    },
+    {
       "name": "Swordfish Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -27498,6 +31166,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067284
+    },
+    {
+      "name": "Syckle EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069104
     },
     {
       "name": "Syckle Firepower I",
@@ -27556,6 +31231,13 @@
       "id": 81067291
     },
     {
+      "name": "Syckle Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069105
+    },
+    {
       "name": "Syckle Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -27589,6 +31271,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067296
+    },
+    {
+      "name": "Syncronin EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069107
     },
     {
       "name": "Syncronin Logistics I",
@@ -27645,6 +31334,20 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067303
+    },
+    {
+      "name": "Syncronin Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069108
+    },
+    {
+      "name": "Syncronin Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069109
     },
     {
       "name": "Tank Drop Power",
@@ -27794,6 +31497,13 @@
       "id": 81067311
     },
     {
+      "name": "Tanya EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069110
+    },
+    {
       "name": "Tanya Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -27843,6 +31553,20 @@
       "id": 81067317
     },
     {
+      "name": "Tanya Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069111
+    },
+    {
+      "name": "Tanya Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069112
+    },
+    {
       "name": "Tanya Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -27883,6 +31607,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067323
+    },
+    {
+      "name": "Tarchia Cannon EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069114
     },
     {
       "name": "Tarchia Cannon Logistics I",
@@ -27941,6 +31672,13 @@
       "id": 81067330
     },
     {
+      "name": "Tarchia Cannon Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069115
+    },
+    {
       "name": "Tarchia Cannon Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -27974,6 +31712,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067335
+    },
+    {
+      "name": "Tarchia Prototype EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069117
     },
     {
       "name": "Tarchia Prototype Firepower I",
@@ -28046,6 +31791,13 @@
       "id": 81067344
     },
     {
+      "name": "Tarchia Prototype Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069118
+    },
+    {
       "name": "Tarchia Prototype Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -28114,6 +31866,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067353
+    },
+    {
+      "name": "Teratorn EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069120
     },
     {
       "name": "Teratorn Firepower I",
@@ -28186,6 +31945,13 @@
       "id": 81067362
     },
     {
+      "name": "Teratorn Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069121
+    },
+    {
       "name": "Teratorn Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -28219,6 +31985,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067367
+    },
+    {
+      "name": "Terror Drone EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069123
     },
     {
       "name": "Terror Drone Firepower I",
@@ -28291,6 +32064,13 @@
       "id": 81067376
     },
     {
+      "name": "Terror Drone Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069124
+    },
+    {
       "name": "Terror Drone Weapon Tuning I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -28352,6 +32132,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067385
+    },
+    {
+      "name": "Tesla Cruiser EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069125
     },
     {
       "name": "Tesla Cruiser Firepower I",
@@ -28417,6 +32204,13 @@
       "id": 81067393
     },
     {
+      "name": "Tesla Cruiser Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069126
+    },
+    {
       "name": "Tesla Cruiser Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -28450,6 +32244,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067398
+    },
+    {
+      "name": "Tesla Trooper EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069128
     },
     {
       "name": "Tesla Trooper Firepower I",
@@ -28515,6 +32316,20 @@
       "id": 81067406
     },
     {
+      "name": "Tesla Trooper Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069129
+    },
+    {
+      "name": "Tesla Trooper Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069130
+    },
+    {
       "name": "Tesla Trooper Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -28548,6 +32363,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067412
+    },
+    {
+      "name": "Thor Gunship EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069132
     },
     {
       "name": "Thor Gunship Firepower I",
@@ -28606,6 +32428,13 @@
       "id": 81067419
     },
     {
+      "name": "Thor Gunship Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069133
+    },
+    {
       "name": "Thor Gunship Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -28639,6 +32468,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067424
+    },
+    {
+      "name": "Tigr APC EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069135
     },
     {
       "name": "Tigr APC Expanded Transport I",
@@ -28725,6 +32561,13 @@
       "id": 81067435
     },
     {
+      "name": "Tigr APC Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069136
+    },
+    {
       "name": "Tigr APC Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -28781,6 +32624,13 @@
       "id": 81067443
     },
     {
+      "name": "Topol-M EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069138
+    },
+    {
       "name": "Topol-M Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -28835,6 +32685,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067450
+    },
+    {
+      "name": "Topol-M Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069139
     },
     {
       "name": "Toxic Strike Power",
@@ -28907,6 +32764,13 @@
       "id": 81067458
     },
     {
+      "name": "Trident Battleship EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069140
+    },
+    {
       "name": "Trident Battleship Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -28970,6 +32834,13 @@
       "id": 81067466
     },
     {
+      "name": "Trident Battleship Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069141
+    },
+    {
       "name": "Trident Battleship Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -29003,6 +32874,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067471
+    },
+    {
+      "name": "Tsurugi Powersuit EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069143
     },
     {
       "name": "Tsurugi Powersuit Firepower I",
@@ -29075,6 +32953,13 @@
       "id": 81067480
     },
     {
+      "name": "Tsurugi Powersuit Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069144
+    },
+    {
       "name": "Tsurugi Powersuit Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -29108,6 +32993,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067485
+    },
+    {
+      "name": "Typhoon Attack Sub EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069146
     },
     {
       "name": "Typhoon Attack Sub Firepower I",
@@ -29166,6 +33058,13 @@
       "id": 81067492
     },
     {
+      "name": "Typhoon Attack Sub Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069147
+    },
+    {
       "name": "Typhoon Attack Sub Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -29206,6 +33105,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81068027
+    },
+    {
+      "name": "Tyrant EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069149
     },
     {
       "name": "Tyrant Firepower I",
@@ -29269,6 +33175,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81068035
+    },
+    {
+      "name": "Tyrant Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069150
     },
     {
       "name": "Tyrant Veteran Training I",
@@ -29418,6 +33331,13 @@
       "id": 81067511
     },
     {
+      "name": "Uragan EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069152
+    },
+    {
       "name": "Uragan Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -29472,6 +33392,20 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067518
+    },
+    {
+      "name": "Uragan Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069153
+    },
+    {
+      "name": "Uragan Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069154
     },
     {
       "name": "Uragan Veteran Training I",
@@ -29544,6 +33478,13 @@
       "id": 81068042
     },
     {
+      "name": "Virus Boss Brute EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069156
+    },
+    {
       "name": "Virus Boss Brute Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -29607,6 +33548,20 @@
       "id": 81068049
     },
     {
+      "name": "Virus Boss Brute Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069157
+    },
+    {
+      "name": "Virus Boss Brute Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069158
+    },
+    {
       "name": "Virus Boss Brute Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -29626,6 +33581,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067524
+    },
+    {
+      "name": "Virus EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069159
     },
     {
       "name": "Virus Firepower I",
@@ -29698,6 +33660,20 @@
       "id": 81067533
     },
     {
+      "name": "Virus Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069160
+    },
+    {
+      "name": "Virus Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069161
+    },
+    {
       "name": "Virus Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -29752,6 +33728,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067541
+    },
+    {
+      "name": "Volkov EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069163
     },
     {
       "name": "Volkov Firepower I",
@@ -29810,6 +33793,13 @@
       "id": 81067548
     },
     {
+      "name": "Volkov Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069164
+    },
+    {
       "name": "Volkov Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -29836,6 +33826,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067552
+    },
+    {
+      "name": "Voyager Transport EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069166
     },
     {
       "name": "Voyager Transport Expanded Transport I",
@@ -29922,6 +33919,13 @@
       "id": 81067563
     },
     {
+      "name": "Voyager Transport Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069167
+    },
+    {
       "name": "Voyager Transport Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -29962,6 +33966,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067569
+    },
+    {
+      "name": "Vulture EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069169
     },
     {
       "name": "Vulture Firepower I",
@@ -30018,6 +34029,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067576
+    },
+    {
+      "name": "Vulture Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069170
     },
     {
       "name": "Vulture Veteran Training I",
@@ -30097,6 +34115,13 @@
       "id": 81067586
     },
     {
+      "name": "Warhawk EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069172
+    },
+    {
       "name": "Warhawk Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -30153,6 +34178,13 @@
       "id": 81067593
     },
     {
+      "name": "Warhawk Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069173
+    },
+    {
       "name": "Warhawk Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -30179,6 +34211,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067597
+    },
+    {
+      "name": "Watercat Transport EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069175
     },
     {
       "name": "Watercat Transport Expanded Transport I",
@@ -30251,6 +34290,13 @@
       "id": 81067606
     },
     {
+      "name": "Watercat Transport Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069176
+    },
+    {
       "name": "Whipray Access",
       "classification": "progression",
       "category": "unit_unlocks",
@@ -30270,6 +34316,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067609
+    },
+    {
+      "name": "Whipray EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069177
     },
     {
       "name": "Whipray Firepower I",
@@ -30342,6 +34395,13 @@
       "id": 81067618
     },
     {
+      "name": "Whipray Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069178
+    },
+    {
       "name": "Whipray Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -30382,6 +34442,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067624
+    },
+    {
+      "name": "Wolfhound EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069180
     },
     {
       "name": "Wolfhound Firepower I",
@@ -30438,6 +34505,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067631
+    },
+    {
+      "name": "Wolfhound Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069181
     },
     {
       "name": "Wolfhound Veteran Training I",
@@ -30517,6 +34591,13 @@
       "id": 81067642
     },
     {
+      "name": "Wormqueen EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069183
+    },
+    {
       "name": "Wormqueen Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -30580,6 +34661,13 @@
       "id": 81067650
     },
     {
+      "name": "Wormqueen Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069184
+    },
+    {
       "name": "Wormqueen Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -30620,6 +34708,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067656
+    },
+    {
+      "name": "Yunru EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069186
     },
     {
       "name": "Yunru Firepower I",
@@ -30678,6 +34773,20 @@
       "id": 81067663
     },
     {
+      "name": "Yunru Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069187
+    },
+    {
+      "name": "Yunru Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069188
+    },
+    {
       "name": "Yunru Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -30718,6 +34827,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067718
+    },
+    {
+      "name": "Yuri EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069190
     },
     {
       "name": "Yuri Firepower I",
@@ -30783,6 +34899,20 @@
       "id": 81067727
     },
     {
+      "name": "Yuri Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069191
+    },
+    {
+      "name": "Yuri Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069192
+    },
+    {
       "name": "Yuri Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -30816,6 +34946,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067668
+    },
+    {
+      "name": "Zephyr Artillery EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069194
     },
     {
       "name": "Zephyr Artillery Firepower I",
@@ -30888,6 +35025,13 @@
       "id": 81067677
     },
     {
+      "name": "Zephyr Artillery Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069195
+    },
+    {
       "name": "Zephyr Artillery Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -30942,6 +35086,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067685
+    },
+    {
+      "name": "Zorbtrotter EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069197
     },
     {
       "name": "Zorbtrotter Firepower I",
@@ -31014,6 +35165,20 @@
       "id": 81067694
     },
     {
+      "name": "Zorbtrotter Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069198
+    },
+    {
+      "name": "Zorbtrotter Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069199
+    },
+    {
       "name": "Zorbtrotter Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -31040,6 +35205,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067698
+    },
+    {
+      "name": "Zubr Transport EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069201
     },
     {
       "name": "Zubr Transport Expanded Transport I",
@@ -31124,6 +35296,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067709
+    },
+    {
+      "name": "Zubr Transport Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069202
     },
     {
       "name": "Zubr Transport Veteran Training I",
@@ -34414,7 +38593,7 @@
       ]
     }
   ],
-  "catalogue_checksum": "2fbf526b2ac1eeeeacc0518919b6aa219418d3e4f820c5877e9513bc001dee28",
+  "catalogue_checksum": "3aca299cd835bf95234b9afd0861e8f81d8bdb0cf13edbf863c81e0cedac3797",
   "locations": [
     {
       "name": "Allied 01: RED DAWN RISING - Objective 1 - Reward 1",

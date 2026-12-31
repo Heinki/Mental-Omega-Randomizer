@@ -7,7 +7,7 @@ from .model import (
     ShopModeConfig,
     ShopRewardType,
 )
-from .modifiers import modifier_difficulty, modifier_effects
+from .modifiers import modifier_difficulty, modifier_effects, shop_modifier_discount
 
 
 def _bounded_upgrade_level(config, upgrade_id, level):
@@ -24,6 +24,7 @@ def mission_reward(
     *,
     victory_coin_bonus_level=0,
     modifiers=(),
+    run=None,
     successful=True,
     mission_modifier=None,
     challenge_hunter_level=0,
@@ -90,6 +91,13 @@ def mission_reward(
         hunter_level // interval
         if getattr(mission_modifier, 'challenge', False) else 0
     )
+    if getattr(mission_modifier, 'challenge', False):
+        base_run_coins += effects['risk_challenge_ore']
+    if run is not None and effects['loan_repayment_ore']:
+        repayment = effects['loan_repayment_ore']
+        advance = max(0, int(run.reward_settings.get('shop_emergency_loan_ore', 0)))
+        outstanding = max(0, advance - (run.stage - 1) * repayment)
+        base_run_coins = max(0, base_run_coins - min(repayment, outstanding))
     return CurrencyReward(
         run_coins=(
             base_run_coins + victory_bonus + mission_bonus_run
@@ -270,6 +278,7 @@ def run_reward_price(
     current_stacks=0,
     shop_discount_level=0,
     modifiers=(),
+    run=None,
     specialization='',
     specialization_level=0,
     coupon_discount_ore=0,
@@ -296,6 +305,7 @@ def run_reward_price(
         raise ValueError(
             f'Invalid Shop Mode buff stack count: {current_stacks!r}'
         ) from exc
+    extra_ore += shop_modifier_discount(entry, run, current_stacks, config)
     stack_surcharge = 0
     if entry.reward_type is ShopRewardType.UNIT_ACCESS:
         base_price = _unit_target_price(

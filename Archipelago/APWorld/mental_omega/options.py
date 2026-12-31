@@ -519,7 +519,11 @@ class EnabledBuffTypes(OptionSet):
         "production", "cost", "speed", "armor", "health", "damage", "reload",
         "range", "sight", "ammo", "storage", "passenger_capacity", "open_topped",
         "self_healing", "cloak", "sensors", "veteran", "build_limit",
-        "building_limit", "income",
+        "building_limit", "income", "psychic_resistance",
+        "armor_shredder", "cryogenic_ammunition", "cryogenic_ammunition_upgrade",
+        "emp_ammunition", "emp_shielding",
+        "suppressive_fire", "toxic_adaptation", "unstoppable_infantry",
+        "necromancy",
     })
 
 
@@ -559,7 +563,11 @@ class UnitBuffWeights(OptionCounter):
         "production", "self_healing", "self_healing_cap", "self_healing_rate",
         "sight", "ammo", "storage",
         "passenger_capacity", "open_topped", "cloak", "sensors", "veteran",
-        "build_limit", "building_limit", "income", "other",
+        "build_limit", "building_limit", "income", "psychic_resistance", "other",
+        "armor_shredder", "cryogenic_ammunition", "cryogenic_ammunition_upgrade",
+        "emp_ammunition", "emp_shielding",
+        "suppressive_fire", "toxic_adaptation", "unstoppable_infantry",
+        "necromancy",
     })
     min = 0
     max = 100

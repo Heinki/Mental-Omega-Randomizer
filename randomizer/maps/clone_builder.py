@@ -58,6 +58,15 @@ from .base import (
     format_multiplier,
     parse_float,
 )
+from .weapon_buffs import (
+    apply_reviewed_weapon_rate_floor,
+    apply_reviewed_weapon_warhead_effects,
+    reviewed_weapon_effects,
+    SPECIAL_WEAPON_EFFECT_BUFF_TYPES,
+    SPECIAL_WEAPON_EFFECT_WEAPON_IDS,
+)
+from randomizer.rewards.on_kill import ON_KILL_BUFF_TYPES
+from .on_kill import OnKillRules
 
 LINKED_CLONE_REFERENCE_KEYS = {
     'convert.deploy',
@@ -100,6 +109,7 @@ class PlayerCloneContext:
     native_map_name_by_lower: dict[str, str]
     native_map_sections: dict[str, dict[str, Any]]
     native_trigger_reference_ids: set[str]
+    owner_family: str
     objective_clone_source_ids: set[str]
     owned_clone_ids: dict[str, str]
     owned_clone_rule_overlays: dict[str, dict[str, Any]]
@@ -198,6 +208,13 @@ def build_player_clone_sections(
     usage_index = context.usage_index
 
     section_rules = {}
+    on_kill = OnKillRules(
+        lines, installed_sections, section_rules, reserved_ids,
+        lambda category, type_id: _register_map_type(
+            section_rules, lines, installed_sections, category, type_id
+        ),
+        owner_family=context.owner_family,
+    )
     replacements = {}
     direct_replacements = {}
     clone_id_by_source = {}
@@ -1103,12 +1120,23 @@ def build_player_clone_sections(
             or installed_payload_buildable
         )
         forced_isolated_clone = (
-            unit_id in unlimited_limit_ids
+            bool(ON_KILL_BUFF_TYPES.intersection(weapon_buff_types))
+            or unit_id in unlimited_limit_ids
             or bool({
                 'build_limit', 'building_limit', 'storage', 'income',
             }.intersection(direct_types))
             or 'speed' in direct_types
             or (unit_id == 'BRUTE' and 'range' in weapon_buff_types)
+            or (
+                bool(weapon_buff_types.intersection(
+                    SPECIAL_WEAPON_EFFECT_BUFF_TYPES
+                ))
+                and any(
+                    weapon.upper() in SPECIAL_WEAPON_EFFECT_WEAPON_IDS
+                    and direct_weapon_keys.get(weapon.upper())
+                    for weapon in weapon_targets
+                )
+            )
         )
         variant_has_effect = bool(direct_types) or any(
             direct_weapon_keys.get(weapon.upper())
@@ -1201,6 +1229,8 @@ def build_player_clone_sections(
         handled_weapon_ids = set()
         handled_weapon_types = set()
         weapon_clone_ids = {}
+        weapon_source_warheads = {}
+        weapon_effects_by_id = {}
         clone_base_values = dict(clone_values)
         for list_name, templates in STANDALONE_UNIT_RULE_TEMPLATES.get(
             unit_id, {}
@@ -1219,7 +1249,8 @@ def build_player_clone_sections(
             'passenger_capacity', 'initial_passenger',
             'open_topped', 'self_healing', 'self_healing_cap',
             'self_healing_rate', 'cloak', 'sensors', 'production',
-            'cost', 'speed',
+            'cost', 'speed', 'psychic_resistance', 'emp_shielding',
+            'unstoppable_infantry', 'toxic_adaptation',
         ):
             if buff_type in direct_types and apply_unit_buff_value(
                 clone_values, effective_target, buff_type, counts[buff_type]
@@ -1285,6 +1316,58 @@ def build_player_clone_sections(
                     if applied_type:
                         handled_weapon_types.add(buff_type)
                         applied_weapon = True
+            source_warhead = str(
+                _value_case_insensitive(weapon_values, 'Warhead', '') or ''
+            ).strip()
+            on_kill_buff = on_kill.apply(
+                unit_id, weapon, weapon_values, weapon_buff_types,
+                f'{clone_id}{weapon}',
+            )
+            if on_kill_buff:
+                handled_weapon_types.add(on_kill_buff)
+                applied_weapon = True
+            applied_effects = reviewed_weapon_effects(weapon, counts)
+            if applied_effects and on_kill_buff:
+                private_warhead = _value_case_insensitive(weapon_values, 'Warhead')
+                apply_reviewed_weapon_warhead_effects(
+                    section_rules[private_warhead], applied_effects,
+                )
+            elif applied_effects:
+                installed_warhead = installed_name_by_lower.get(
+                    source_warhead.lower()
+                )
+                map_warhead = map_name_by_lower.get(source_warhead.lower())
+                warhead_values = _standalone_clone_values(
+                    lines,
+                    installed_sections,
+                    installed_warhead,
+                    map_warhead,
+                )
+                if not source_warhead or not warhead_values:
+                    continue
+                apply_reviewed_weapon_warhead_effects(
+                    warhead_values, applied_effects,
+                )
+                warhead_clone = _collision_safe_type_id(
+                    f'MORH{unit_id}{weapon.upper()}{source_warhead}',
+                    f'player-warhead:{unit_id}:{weapon}:{source_warhead}',
+                    reserved_ids,
+                )
+                _register_map_type(
+                    section_rules, lines, installed_sections,
+                    'Warheads', warhead_clone,
+                )
+                section_rules[warhead_clone] = warhead_values
+                _remove_case_insensitive(weapon_values, 'Warhead')
+                weapon_values['Warhead'] = warhead_clone
+            if applied_effects:
+                apply_reviewed_weapon_rate_floor(
+                    weapon_values, applied_effects,
+                )
+                weapon_source_warheads[weapon.upper()] = source_warhead
+                weapon_effects_by_id[weapon.upper()] = applied_effects
+                handled_weapon_types.update(applied_effects)
+                applied_weapon = True
             if standalone_weapon_values and not applied_weapon:
                 _register_map_type(
                     section_rules, lines, installed_sections, 'WeaponTypes', weapon
@@ -1725,6 +1808,8 @@ def build_player_clone_sections(
             'clone_weapon_buff_types': handled_weapon_types,
             'weapon_ids': native_handled_weapon_ids,
             'weapon_clone_ids': weapon_clone_ids,
+            'weapon_source_warheads': weapon_source_warheads,
+            'weapon_effects_by_id': weapon_effects_by_id,
             'clone_base_values': clone_base_values,
             'clone_id': clone_id,
             'selection_group': selection_group,

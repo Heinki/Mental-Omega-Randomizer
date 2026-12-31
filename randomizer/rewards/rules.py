@@ -1,5 +1,7 @@
 """Translate serialized rewards into launch-time technology/buff scope."""
 
+from randomizer.rewards.on_kill import ON_KILL_BUFF_TYPES
+
 from randomizer.rewards.catalogue import (
     canonical_reward,
     canonical_rewards,
@@ -54,6 +56,7 @@ def buffs_with_unlocked_access(
         equivalents = unit_role_equivalents(unit_id)
         equivalent_is_buff_eligible = (
             share_basic_equivalent_buffs
+            and reward.get('buff_type') not in ON_KILL_BUFF_TYPES
             and len(equivalents) > 1
             and bool(unlocked.intersection(equivalents))
         )
@@ -86,7 +89,8 @@ def expand_equivalent_role_buffs(rewards, enabled=False, allowed_unit_ids=None):
     expanded = []
     for reward in rewards:
         expanded.append(reward)
-        if reward.get('kind') != 'buff' or reward.get('mission_assistance'):
+        if (reward.get('kind') != 'buff' or reward.get('mission_assistance')
+                or reward.get('buff_type') in ON_KILL_BUFF_TYPES):
             continue
         for unit_id in sorted(unit_role_equivalents(reward.get('unit'))):
             if unit_id == reward.get('unit'):

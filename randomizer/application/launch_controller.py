@@ -1211,6 +1211,7 @@ class LaunchController:
                 except Exception as exc:
                     map_text = read_text(hook['root_map']).lower()
                     requires_tempest_art = '[mortempestanimations]' in map_text
+                    requires_necromancy_art = '[moronkillanimations]' in map_text
                     if '[mornanofiberanimations]' in map_text:
                         failure = traceback.format_exc()
                         suppress_nanofiber_clone_mutations(hook['root_map'])
@@ -1246,6 +1247,10 @@ class LaunchController:
                                     + '.'
                                 )
                         except Exception as retry_exc:
+                            if requires_necromancy_art:
+                                raise RuntimeError(
+                                    'Could not prepare required Necromancy artwork.'
+                                ) from retry_exc
                             if requires_tempest_art:
                                 raise RuntimeError(
                                     'Could not prepare required Great Tempest '
@@ -1260,6 +1265,10 @@ class LaunchController:
                                 traceback.format_exc(), error=True
                             )
                     else:
+                        if requires_necromancy_art:
+                            raise RuntimeError(
+                                'Could not prepare required Necromancy artwork.'
+                            ) from exc
                         if requires_tempest_art:
                             raise RuntimeError(
                                 'Could not prepare required Great Tempest '

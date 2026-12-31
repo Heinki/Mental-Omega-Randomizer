@@ -4,7 +4,13 @@ from randomizer.rewards.healing import self_healing_metadata
 from randomizer.maps.buff_values import (
     _active_direct_buff_counts, unit_reload_timing_values,
 )
+from randomizer.maps.weapon_buffs import (
+    SPECIAL_WEAPON_EFFECT_BUFF_TYPES,
+    reviewed_weapon_effect_is_effective,
+)
 from randomizer.maps.ini import all_section_value_maps
+from randomizer.maps.on_kill import on_kill_weapon_is_effective
+from randomizer.rewards.on_kill import ON_KILL_BUFF_TYPES
 from randomizer.rewards.catalogue import (
     BUFF_TARGETS,
     canonical_rewards,
@@ -28,6 +34,10 @@ _UNIT_BUFF_FIELDS = {
     'self_healing_rate': ('SelfHealing.Rate',),
     'cloak': ('Cloakable', 'Cloakable.Stages', 'CloakingSpeed'),
     'sensors': ('Sensors', 'SensorsSight'),
+    'psychic_resistance': ('ImmuneToPsionics',),
+    'emp_shielding': ('ImmuneToEMP',),
+    'toxic_adaptation': ('ImmuneToRadiation',),
+    'unstoppable_infantry': ('Crushable', 'OmniCrushResistant'),
     'production': ('BuildTimeMultiplier',),
     'cost': ('Cost',),
     'speed': ('Speed',),
@@ -113,6 +123,34 @@ def _unit_fields_are_effective(
             str(lowered['initialpayload.nums']) == '1'
             and str(lowered.get('passengers', '')) == '1'
             and lowered['initialpayload.types'] != base_values.get('initialpayload.types')
+        )
+    if buff_type == 'psychic_resistance':
+        base_immunity = str(base_values.get('immunetopsionics', 'no')).strip().lower()
+        return (
+            str(lowered['immunetopsionics']).strip().lower() == 'yes'
+            and base_immunity not in {'yes', 'true', '1'}
+        )
+    if buff_type in {'emp_shielding', 'toxic_adaptation'}:
+        key = required[0].lower()
+        return (
+            str(lowered[key]).strip().lower() == 'yes'
+            and str(base_values.get(key, 'no')).strip().lower() not in {'yes', 'true', '1'}
+        )
+    if buff_type == 'unstoppable_infantry':
+        crushable = required[0].lower()
+        omni = required[1].lower()
+        base_uncrushable = (
+            str(base_values.get(crushable, 'yes')).strip().casefold()
+            in {'no', 'false', '0'}
+            and str(base_values.get(omni, 'no')).strip().casefold()
+            in {'yes', 'true', '1'}
+        )
+        return (
+            target.get('category') == 'infantry'
+            and str(lowered[crushable]).strip().casefold()
+            in {'no', 'false', '0'}
+            and str(lowered[omni]).strip().casefold() in {'yes', 'true', '1'}
+            and (allow_existing or not base_uncrushable)
         )
     if buff_type in {'open_topped', 'cloak', 'sensors'}:
         base_enabled = (
@@ -261,16 +299,72 @@ def validate_generated_unit_buff_changes(
     for unit_id in excluded:
         counts_by_unit.pop(unit_id, None)
 
+    registered_weapon_ids = {
+        str(value).upper()
+        for section_name, values in sections.items()
+        if str(section_name).casefold() == 'weapontypes'
+        for value in values.values()
+    }
+    registered_warhead_ids = {
+        str(value).upper()
+        for section_name, values in sections.items()
+        if str(section_name).casefold() == 'warheads'
+        for value in values.values()
+    }
+
     applied = []
     skipped = []
     for unit_id, counts in sorted(counts_by_unit.items()):
         target = BUFF_TARGETS.get(unit_id, {})
         peers = linked_buff_variant_ids(unit_id) or {unit_id}
         for buff_type, count in sorted(counts.items()):
-            if buff_type in _WEAPON_BUFF_FIELDS:
+            if buff_type in ON_KILL_BUFF_TYPES:
+                details = clone_handled.get(unit_id, {})
+                valid = (
+                    buff_type in details.get('clone_weapon_buff_types', ())
+                    and on_kill_weapon_is_effective(sections, details)
+                )
+            elif (
+                buff_type in _WEAPON_BUFF_FIELDS
+                or buff_type in SPECIAL_WEAPON_EFFECT_BUFF_TYPES
+            ):
                 valid = False
                 for peer_id in peers:
                     details = clone_handled.get(peer_id, {})
+                    if buff_type in SPECIAL_WEAPON_EFFECT_BUFF_TYPES:
+                        for source_weapon, clone_weapon in (
+                            details.get('weapon_clone_ids', {}) or {}
+                        ).items():
+                            source_weapon = str(source_weapon).upper()
+                            effect_types = (
+                                details.get('weapon_effects_by_id', {}) or {}
+                            ).get(source_weapon, ())
+                            source_warhead = (
+                                details.get('weapon_source_warheads', {}) or {}
+                            ).get(source_weapon, '')
+                            clone_weapon_values = sections.get(
+                                str(clone_weapon), {}
+                            )
+                            clone_warhead = str(
+                                _lower_values(clone_weapon_values).get(
+                                    'warhead', ''
+                                ) or ''
+                            ).strip()
+                            if reviewed_weapon_effect_is_effective(
+                                buff_type,
+                                clone_weapon_values,
+                                sections.get(clone_warhead, {}),
+                                effect_types,
+                                source_warhead,
+                                clone_weapon,
+                                registered_weapon_ids,
+                                registered_warhead_ids,
+                            ):
+                                valid = True
+                                break
+                        if valid:
+                            break
+                        continue
                     timing_applied = False
                     if buff_type == 'reload':
                         timings = unit_reload_timing_values(
@@ -330,7 +424,7 @@ def validate_generated_unit_buff_changes(
                     'no effective private weapon or ammo recharge change'
                     if buff_type == 'reload'
                     else 'no changed private weapon field'
-                    if buff_type in _WEAPON_BUFF_FIELDS
+                    if buff_type in (_WEAPON_BUFF_FIELDS.keys() | ON_KILL_BUFF_TYPES)
                     else 'no changed player-clone field'
                 )
                 skipped.append(entry)

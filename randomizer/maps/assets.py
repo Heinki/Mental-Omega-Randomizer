@@ -786,6 +786,14 @@ def generated_unit_art_aliases(map_path, art_text, include_nanofiber=True):
     if include_nanofiber and 'MORNANOFIBERANIMATIONS' in map_by_upper:
         mutation_art = _art_cameo_sections(art_text, preserve_keys=True)
         aliases.update(nanofiber_art_aliases(map_by_upper, mutation_art))
+    from randomizer.maps.on_kill import (
+        ANIMATION_REGISTRY, on_kill_art_aliases, validate_on_kill_engine,
+    )
+    if ANIMATION_REGISTRY.upper() in map_by_upper:
+        validate_on_kill_engine()
+        aliases.update(on_kill_art_aliases(
+            map_by_upper, _art_cameo_sections(art_text, preserve_keys=True)
+        ))
     tempest_animations = map_by_upper.get('MORTEMPESTANIMATIONS', {})
     tempest_art = (
         _art_cameo_sections(art_text, preserve_keys=True)

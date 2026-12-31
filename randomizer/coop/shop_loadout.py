@@ -204,7 +204,7 @@ def shop_unit_loadout(run, profile=None, *, state=None, mission=None) -> dict:
         * int(challenge_definition.effects['slots_per_level'])
         if profile else 0
     )
-    mission_modifier = active_mission_modifier(run, challenge_slots=challenge_slots)
+    mission_modifier = active_mission_modifier(run, challenge_slots=challenge_slots, mission=mission)
     if mission_modifier:
         rewards.extend(
             canonical_reward_for_id(reward_id)

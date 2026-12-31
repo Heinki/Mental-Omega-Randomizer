@@ -297,6 +297,7 @@ class ShopProgressionService:
             current_stacks=stacks,
             shop_discount_level=profile.upgrade_level('shop_discount'),
             modifiers=run.modifiers,
+            run=run,
             specialization_level=profile.upgrade_level(
                 'discount_specialization'
             ),
@@ -513,12 +514,12 @@ class ShopProgressionService:
             self.repository.save_profile(outcome.profile)
         return outcome
 
-    def record_victory(self, mission_code, *, next_offers=(), record_coop_result=False):
+    def record_victory(self, mission_code, *, next_offers=(), record_coop_result=False, mission=None):
         profile, run = self.repository.load()
         if run is None:
             raise ShopTransitionError('No Shop run exists')
         transition = apply_mission_victory(
-            profile, run, mission_code, next_offers=next_offers
+            profile, run, mission_code, next_offers=next_offers, mission=mission,
         )
         if transition.changed:
             if record_coop_result:

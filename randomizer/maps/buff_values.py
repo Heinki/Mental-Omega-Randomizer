@@ -2,6 +2,8 @@
 
 from math import isfinite
 
+from randomizer.rewards.on_kill import ON_KILL_BUFF_TYPES, on_kill_variant
+
 from ._shared import (
     BUFF_EFFECTS,
     BUFF_TARGETS,
@@ -262,6 +264,22 @@ def apply_unit_buff_value(values, target, buff_type, count):
         values['SensorsSight'] = str(int(round(
             target.get('sight', 5) + float(BUFF_EFFECTS['sensor_sight_bonus'])
         )))
+    elif buff_type == 'psychic_resistance':
+        if not target.get('psychic_resistance_eligible'):
+            return False
+        _remove_case_insensitive(values, 'ImmuneToPsionics')
+        values['ImmuneToPsionics'] = 'yes'
+    elif buff_type in {'emp_shielding', 'toxic_adaptation'}:
+        field = 'ImmuneToEMP' if buff_type == 'emp_shielding' else 'ImmuneToRadiation'
+        _remove_case_insensitive(values, field)
+        values[field] = 'yes'
+    elif buff_type == 'unstoppable_infantry':
+        if target.get('category') != 'infantry':
+            return False
+        _remove_case_insensitive(values, 'Crushable')
+        values['Crushable'] = 'no'
+        _remove_case_insensitive(values, 'OmniCrushResistant')
+        values['OmniCrushResistant'] = 'yes'
     elif buff_type == 'cost':
         values['Cost'] = str(stacked_cost(target['cost'], count))
     elif buff_type == 'production':
@@ -384,7 +402,8 @@ def _active_direct_buff_counts(
     identity_rewards = []
     for reward in role_rewards:
         identity_rewards.append(reward)
-        if reward.get('kind') != 'buff':
+        if (reward.get('kind') != 'buff'
+                or reward.get('buff_type') in ON_KILL_BUFF_TYPES):
             continue
         source_id = str(reward.get('unit') or '').upper()
         for variant_id in sorted(linked_buff_variant_ids(source_id) - {source_id}):
@@ -407,6 +426,15 @@ def _active_direct_buff_counts(
         unit_id = str(reward.get('unit') or '').upper()
         target = BUFF_TARGETS.get(unit_id, {})
         if not unit_id or not target:
+            continue
+        if buff_type in ON_KILL_BUFF_TYPES and not on_kill_variant(
+            buff_type, unit_id
+        ):
+            continue
+        if (
+            buff_type == 'psychic_resistance'
+            and not target.get('psychic_resistance_eligible')
+        ):
             continue
         if buff_type == 'production' and target.get('global_production'):
             global_production_count += 1

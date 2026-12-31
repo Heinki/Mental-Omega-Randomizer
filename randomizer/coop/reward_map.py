@@ -9,7 +9,10 @@ from randomizer.maps.buff_values import (
     apply_unit_buff_value, apply_weapon_buff_value, configure_engineer_cloak,
     unit_reload_timing_values,
 )
-from randomizer.maps.base import cloned_superweapon_plan, _remove_case_insensitive
+from randomizer.maps.base import (
+    cloned_superweapon_plan, _remove_case_insensitive,
+    _value_case_insensitive,
+)
 from randomizer.maps.power_buffs import apply_power_buffs_to_unlock_rewards
 from randomizer.maps._shared import (
     STANDALONE_UNIT_RULE_TEMPLATES, STANDALONE_WEAPON_TEMPLATES,
@@ -17,6 +20,14 @@ from randomizer.maps._shared import (
 )
 from randomizer.maps.clone_references import _target_with_effective_unit_stats
 from randomizer.maps.base import parse_float
+from randomizer.maps.weapon_buffs import (
+    apply_reviewed_weapon_rate_floor,
+    apply_reviewed_weapon_warhead_effects,
+    reviewed_weapon_effects,
+    SPECIAL_WEAPON_EFFECT_BUFF_TYPES,
+)
+from randomizer.maps.on_kill import OnKillRules
+from randomizer.rewards.on_kill import ON_KILL_BUFF_TYPES
 from randomizer.maps.ini import (
     all_section_value_maps_preserve, merge_ini_section_values,
     section_value_map_preserve,
@@ -53,12 +64,16 @@ _FACTORY_CATEGORY = {
     'infantry': 'infantry', 'vehicles': 'vehicles',
     'naval': 'naval', 'aircraft': 'air',
 }
-_WEAPON_BUFFS = {'damage', 'range', 'reload', 'mind_control'}
+_WEAPON_BUFFS = {
+    'damage', 'range', 'reload', 'mind_control',
+    *SPECIAL_WEAPON_EFFECT_BUFF_TYPES,
+} | ON_KILL_BUFF_TYPES
 _BUFF_ORDER = (
     'health', 'armor', 'sight', 'ammo', 'storage', 'income',
     'passenger_capacity', 'initial_passenger', 'open_topped', 'self_healing',
     'self_healing_cap', 'self_healing_rate', 'cloak',
-    'sensors', 'production', 'cost', 'speed',
+    'sensors', 'production', 'cost', 'speed', 'psychic_resistance',
+    'emp_shielding', 'unstoppable_infantry', 'toxic_adaptation',
 )
 
 
@@ -152,6 +167,13 @@ def apply_coop_rewards(lines: list[str], manifest: dict, family: str, *,
         registered[type_list].add(type_id.upper())
         next_key[type_list] += 1
 
+    on_kill = OnKillRules(
+        lines, installed, changes,
+        {str(name).lower() for name in (*installed, *map_sections)},
+        register,
+        owner_family=family,
+        scope=clone_scope,
+    )
     veteran = {'Infantry': [], 'Units': [], 'Aircraft': []}
     handled = {}
     source_rules = {}
@@ -250,6 +272,11 @@ def apply_coop_rewards(lines: list[str], manifest: dict, family: str, *,
         for buff_type in _BUFF_ORDER:
             if buff_type not in unit_counts:
                 continue
+            if (
+                buff_type == 'psychic_resistance'
+                and not effective_target.get('psychic_resistance_eligible')
+            ):
+                continue
             amount = unit_counts[buff_type]
             if not apply_unit_buff_value(values, effective_target, buff_type, amount):
                 raise ValueError(f'Cannot apply {buff_type} to {source_id}')
@@ -317,6 +344,8 @@ def apply_coop_rewards(lines: list[str], manifest: dict, family: str, *,
                     }
                     changed = False
                     for buff_type, amount in sorted(weapon_counts.items()):
+                        if buff_type in ON_KILL_BUFF_TYPES:
+                            continue
                         mind_control = weapon_key in target.get('mind_control_weapons', {})
                         if ((buff_type == 'mind_control' and not mind_control)
                                 or (buff_type == 'damage' and mind_control)):
@@ -324,6 +353,54 @@ def apply_coop_rewards(lines: list[str], manifest: dict, family: str, *,
                         changed |= apply_weapon_buff_value(
                             weapon_values, base_stats, buff_type, amount,
                         )
+                    on_kill_buff = on_kill.apply(
+                        source_id, weapon_key, weapon_values, weapon_counts,
+                        f'{clone_scope}|{source_id}|{weapon_key}',
+                    )
+                    if on_kill_buff:
+                        changed = True
+                    effect_types = reviewed_weapon_effects(
+                        weapon_key, unit_counts,
+                    )
+                    if effect_types and on_kill_buff:
+                        private_warhead = _value_case_insensitive(weapon_values, 'Warhead')
+                        apply_reviewed_weapon_warhead_effects(
+                            changes[private_warhead], effect_types,
+                        )
+                    elif effect_types:
+                        source_warhead = str(
+                            _value_case_insensitive(
+                                weapon_values, 'Warhead', '',
+                            ) or ''
+                        ).strip()
+                        warhead_values = _lookup(installed, source_warhead)
+                        warhead_values.update(
+                            _lookup(map_sections, source_warhead)
+                        )
+                        if not source_warhead or not warhead_values:
+                            raise ValueError(
+                                f'Missing warhead {source_warhead!r} for {source_id}'
+                            )
+                        apply_reviewed_weapon_warhead_effects(
+                            warhead_values, effect_types,
+                        )
+                        warhead_identity = (
+                            f'{clone_scope}|{source_id}|{weapon_key}|'
+                            f'{source_warhead}'
+                        )
+                        warhead_suffix = hashlib.sha1(
+                            warhead_identity.encode('ascii')
+                        ).hexdigest()[:12].upper()
+                        new_warhead = f'MOR{clone_scope}CH{warhead_suffix}'
+                        changes[new_warhead] = warhead_values
+                        register('Warheads', new_warhead)
+                        _remove_case_insensitive(weapon_values, 'Warhead')
+                        weapon_values['Warhead'] = new_warhead
+                    if effect_types:
+                        apply_reviewed_weapon_rate_floor(
+                            weapon_values, effect_types,
+                        )
+                        changed = True
                     if changed:
                         identity = (f'{clone_scope}|{source_id}|{weapon_key}'
                                     if clone_scope else f'{source_id}|{weapon_key}')

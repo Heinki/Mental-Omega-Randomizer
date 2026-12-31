@@ -2,6 +2,8 @@
 
 from math import isfinite
 
+from randomizer.rewards.on_kill import on_kill_buff_definitions
+
 
 DEFAULT_REWARD_WEIGHT = 100
 MAX_REWARD_WEIGHT = 100
@@ -59,11 +61,23 @@ UNIT_BUFF_WEIGHT_TYPES = (
     ('open_topped', 'Passenger firing'),
     ('cloak', 'Cloaking'),
     ('sensors', 'Sensors'),
+    ('psychic_resistance', 'Psychic Resistance'),
+    ('emp_shielding', 'EMP Shielding'),
+    ('unstoppable_infantry', 'Unstoppable Infantry'),
+    ('toxic_adaptation', 'Toxic Adaptation'),
+    ('suppressive_fire', 'Suppressive Fire'),
+    ('armor_shredder', 'Armor Shredder'),
+    ('emp_ammunition', 'EMP Ammunition'),
+    ('cryogenic_ammunition', 'Cryogenic Ammunition'),
+    ('cryogenic_ammunition_upgrade', 'Cryogenic Ammunition Upgrade'),
     ('veteran', 'Veterancy'),
     ('build_limit', 'Unique / hero unit limit'),
     ('building_limit', 'Special building limit'),
     ('income', 'Special building income'),
     ('other', 'Other existing buffs'),
+) + tuple(
+    (item['id'], item['setting_label'])
+    for item in on_kill_buff_definitions()
 )
 
 POWER_BUFF_WEIGHT_TYPES = (

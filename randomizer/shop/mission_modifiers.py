@@ -1,7 +1,7 @@
 """Deterministic one-mission boons and high-risk challenge effects."""
 
 from collections import Counter
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from hashlib import sha256
 
 from randomizer.config.static import load_static_config
@@ -27,10 +27,11 @@ class ShopMissionModifier:
     enemy_reward_id: str = ''
     buffs_allied_helpers: bool = False
     exclusive_reward_ids: tuple[str, ...] = ()
+    extra_challenge: 'ShopMissionModifier | None' = None
 
     @property
     def challenge(self):
-        return bool(self.enemy_reward_id)
+        return bool(self.enemy_reward_id or self.extra_challenge)
 
     @property
     def reward_text(self):
@@ -161,7 +162,53 @@ def _unused_modifier(raw_modifier, used_ids, owned_reward_ids):
     )
 
 
-def mission_modifier_for_run_offer(run, offer, *, challenge_slots=0):
+def _with_black_market_challenge(modifier, challenge):
+    if challenge is None:
+        return modifier
+    label = f'Black Market: {challenge.title}'
+    if modifier is None:
+        return ShopMissionModifier(
+            id='', title=label, description=challenge.description,
+            bonus_run_coins=challenge.bonus_run_coins,
+            bonus_meta_coins=challenge.bonus_meta_coins,
+            extra_challenge=challenge,
+        )
+    return replace(
+        modifier,
+        title=f'{modifier.title} + {label}',
+        description=f'{modifier.description} {challenge.description}',
+        bonus_run_coins=modifier.bonus_run_coins + challenge.bonus_run_coins,
+        bonus_meta_coins=modifier.bonus_meta_coins + challenge.bonus_meta_coins,
+        extra_challenge=challenge,
+    )
+
+
+def _black_market_challenge(run, offer, original, mission):
+    if (
+        run.selected_mission_code != offer.mission_code
+        or not modifier_effects(run.modifiers)['black_market_challenge']
+    ):
+        return None
+    mission = mission or {}
+    if shop_enemy_buff_block_reason(mission, offer.mission_code):
+        return None
+    already_used = original.enemy_reward_id if original else ''
+    choices = []
+    for challenge in CHALLENGE_MODIFIERS:
+        if challenge.enemy_reward_id == already_used:
+            continue
+        reward = canonical_reward_for_id(challenge.enemy_reward_id)
+        if not reward.get('enemy_reward') or not _shop_enemy_maximum(run, reward):
+            continue
+        choices.append(challenge)
+    if not choices:
+        return None
+    stream = f'black_market:{run.seed}:{run.stage}:{offer.mission_code}'
+    index = int.from_bytes(sha256(stream.encode('utf-8')).digest()[:4], 'big')
+    return choices[index % len(choices)]
+
+
+def mission_modifier_for_run_offer(run, offer, *, challenge_slots=0, mission=None):
     """Resolve stable offer modifiers without duplicate visible choices."""
     if run is None or offer is None:
         return None
@@ -190,10 +237,11 @@ def mission_modifier_for_run_offer(run, offer, *, challenge_slots=0):
         resolved = _unused_modifier(raw_modifier, used_ids, owned_reward_ids)
         if resolved is not None:
             used_ids.add(resolved.id)
-    return resolved
+    extra = _black_market_challenge(run, offer, resolved, mission)
+    return _with_black_market_challenge(resolved, extra)
 
 
-def active_mission_modifier(run, *, challenge_slots=0):
+def active_mission_modifier(run, *, challenge_slots=0, mission=None):
     if run is None or not run.selected_mission_code:
         return None
     offer = next((
@@ -201,7 +249,7 @@ def active_mission_modifier(run, *, challenge_slots=0):
         if item.mission_code == run.selected_mission_code
     ), None)
     return mission_modifier_for_run_offer(
-        run, offer, challenge_slots=challenge_slots
+        run, offer, challenge_slots=challenge_slots, mission=mission,
     )
 
 
@@ -274,14 +322,22 @@ def shop_enemy_scaling_entries(
         ))
 
     mission_modifier = mission_modifier_for_run_offer(
-        run, offer, challenge_slots=challenge_slots
+        run, offer, challenge_slots=challenge_slots, mission=mission,
     )
-    if mission_modifier is not None and mission_modifier.enemy_reward_id:
-        candidates.append((
-            mission_modifier.enemy_reward_id,
-            'Shop mission challenge',
-            mission_modifier.title,
-        ))
+    if mission_modifier is not None:
+        if mission_modifier.enemy_reward_id:
+            candidates.append((
+                mission_modifier.enemy_reward_id,
+                'Shop mission challenge',
+                mission_modifier.title,
+            ))
+        extra = mission_modifier.extra_challenge
+        if extra is not None:
+            candidates.append((
+                extra.enemy_reward_id,
+                'Shop mission challenge',
+                f'Black Market: {extra.title}',
+            ))
 
     first_scaling_stage = 5
     maximum_progress_buffs = 9

@@ -16,6 +16,29 @@
       "storage": {"amount_per_stack": 4, "stack_limit": 5},
       "income": {"amount_per_stack": 5, "stack_limit": 4},
       "sensor_sight_bonus": 2,
+      "weapon_effects": {
+        "minimum_rof": 45,
+        "suppressive_fire": {
+          "duration": 24,
+          "firepower_multiplier": 0.8
+        },
+        "armor_shredder": {
+          "duration": 24,
+          "armor_multiplier": 0.85
+        },
+        "emp_ammunition": {
+          "duration": 8,
+          "cap": 16
+        },
+        "cryogenic_ammunition": {
+          "duration": 12,
+          "speed_multiplier": 0.8
+        },
+        "cryogenic_ammunition_upgrade": {
+          "duration": 12,
+          "speed_multiplier": 0.6
+        }
+      },
       "defense_self_heal_fraction": 0.01,
       "maximum_self_heal_fraction": 0.5,
       "self_heal_rate": {"minutes_at_15_fps": 0.03, "factor_per_stack": 0.9, "minimum_minutes": 0.0011111111111111111, "stack_limit": 40},
