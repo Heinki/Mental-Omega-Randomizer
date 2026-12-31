@@ -7802,13 +7802,6 @@
       "id": 81064772
     },
     {
-      "name": "Desolator Toxic Adaptation I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81068600
-    },
-    {
       "name": "Desolator Unstoppable Infantry I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -10719,13 +10712,6 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065091
-    },
-    {
-      "name": "Eradicator Toxic Adaptation I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81068655
     },
     {
       "name": "Eradicator Unstoppable Infantry I",
@@ -19007,13 +18993,6 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065936
-    },
-    {
-      "name": "Malver Toxic Adaptation I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81068831
     },
     {
       "name": "Malver Unstoppable Infantry I",
@@ -34773,13 +34752,6 @@
       "id": 81067663
     },
     {
-      "name": "Yunru Toxic Adaptation I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069187
-    },
-    {
       "name": "Yunru Unstoppable Infantry I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -38593,7 +38565,7 @@
       ]
     }
   ],
-  "catalogue_checksum": "3aca299cd835bf95234b9afd0861e8f81d8bdb0cf13edbf863c81e0cedac3797",
+  "catalogue_checksum": "87388f5641e8b75b7cde9dde74090a14e30af7e3a476bfeaa58097eb808c0936",
   "locations": [
     {
       "name": "Allied 01: RED DAWN RISING - Objective 1 - Reward 1",

@@ -337,6 +337,13 @@ def validate_shop_mode_config(sections, path, invalid):
         'exclude_power_offers',
         'cross_faction_power_offers',
         'enemy_armor_stacks',
+        'mystery_box',
+        'faction_loyalty_discount_ore',
+        'specialization_bonus_ore',
+        'flash_sale_ore',
+        'risk_challenge_ore',
+        'loan_repayment_ore',
+        'black_market_challenge',
         'force_hardest_difficulty',
         'force_enemy_challenge',
         'rotate_shop_faction',
@@ -349,6 +356,12 @@ def validate_shop_mode_config(sections, path, invalid):
         'run_reward_percent': 'run_reward_flat',
         'meta_reward_percent': 'meta_reward_flat',
         'shop_price_percent': 'shop_price_flat',
+    }
+    benefit_only_modifiers = {
+        'mystery_box',
+        'faction_loyalty',
+        'specialization_bonus',
+        'flash_sale',
     }
     for modifier_id, definition in sections['modifiers'].items():
         effects = definition.get('effects') if isinstance(definition, dict) else None
@@ -368,6 +381,11 @@ def validate_shop_mode_config(sections, path, invalid):
             or effects.get('starter_veteran', 0) > 0
             or effects.get('support_recharge_percent', 100) < 100
             or effects.get('challenge_meta_reward_percent', 100) > 100
+            or effects.get('mystery_box', 0) > 0
+            or effects.get('faction_loyalty_discount_ore', 0) > 0
+            or effects.get('specialization_bonus_ore', 0) > 0
+            or effects.get('flash_sale_ore', 0) > 0
+            or effects.get('risk_challenge_ore', 0) > 0
             or effects.get('force_enemy_challenge', 0) > 0
             or effects.get('rotate_shop_faction', 0) > 0
             or effects.get('demolition_charges', 0) > 0
@@ -400,6 +418,8 @@ def validate_shop_mode_config(sections, path, invalid):
             or effects.get('exclude_special_offers', 0) > 0
             or effects.get('exclude_power_offers', 0) > 0
             or effects.get('enemy_armor_stacks', 0) > 0
+            or effects.get('loan_repayment_ore', 0) > 0
+            or effects.get('black_market_challenge', 0) > 0
             or effects.get('force_hardest_difficulty', 0) > 0
             or effects.get('force_enemy_challenge', 0) > 0
             or effects.get('rotate_shop_faction', 0) > 0
@@ -433,7 +453,7 @@ def validate_shop_mode_config(sections, path, invalid):
                 'mission_offer_count', 0
             )
             or not has_benefit
-            or not has_penalty
+            or (not has_penalty and modifier_id not in benefit_only_modifiers)
             or mixes_percent_and_flat
         ):
             invalid(f'Invalid Shop Mode modifier {modifier_id!r}', path)

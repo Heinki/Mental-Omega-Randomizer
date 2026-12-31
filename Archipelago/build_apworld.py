@@ -135,14 +135,8 @@ def verify_checked_in(rebuilt: Path) -> None:
             if Path(name).suffix in {'.json', '.md', '.py'}:
                 old = old.replace(b'\r\n', b'\n')
                 new = new.replace(b'\r\n', b'\n')
-            if old == new:
-                continue
-            if "/_vendor/" in name and name.endswith(".py"):
-                # Vendored code can use different formatting while still
-                # matching the exact syntax tree produced by the build.
-                if ast.dump(ast.parse(old)) == ast.dump(ast.parse(new)):
-                    continue
-            raise ValueError(f'{checked_in.name} is stale: {name}')
+            if old != new:
+                raise ValueError(f'{checked_in.name} is stale: {name}')
     print(f'{checked_in.name} matches the source build.')
 
 
