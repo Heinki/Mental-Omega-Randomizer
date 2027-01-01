@@ -209,7 +209,7 @@ class UnlockViewController:
             and selected_keys.issubset(cards)
         ):
             # Completion changes statuses and tooltips, not catalogue layout.
-            # Updating four canvas rectangles is dramatically cheaper than
+            # Updating canvas overlays and badges is cheaper than
             # destroying/recreating hundreds of widgets and reloading cameos.
             for entry in selected_entries:
                 record = cards[entry['key']]
@@ -236,6 +236,10 @@ class UnlockViewController:
                 )
                 card.itemconfigure(
                     record['locked_badge_text'], state=badge_state
+                )
+                card.itemconfigure(
+                    'veteran_badge',
+                    state='normal' if entry.get('starts_veteran') else 'hidden',
                 )
             signatures[selected_faction] = signature
             return
@@ -397,6 +401,18 @@ class UnlockViewController:
                             if entry['status'] == 'locked'
                             else 'hidden'
                         ),
+                    )
+                    veteran_badge_state = (
+                        'normal' if entry.get('starts_veteran') else 'hidden'
+                    )
+                    card.create_rectangle(
+                        53, 2, 80, 15, fill='#4a3211', outline='#ffda79',
+                        tags=('veteran_badge',), state=veteran_badge_state,
+                    )
+                    card.create_text(
+                        66, 8, text='VET', fill='#ffda79',
+                        font=('Segoe UI', 7, 'bold'),
+                        tags=('veteran_badge',), state=veteran_badge_state,
                     )
                     card.unlock_entry = entry
                     card.bind(

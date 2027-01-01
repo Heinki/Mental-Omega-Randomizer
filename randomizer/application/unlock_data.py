@@ -1,10 +1,13 @@
 """Unlock display models, labels, sources, and tooltips."""
 
-from randomizer.rewards.display import inherited_unit_buff_rewards
 from randomizer.config.tuning import mission_assistance_stack_count
+from randomizer.core.collections import comma_items
+from randomizer.maps.assistance import stacked_house_buff_values
+from randomizer.rewards.display import inherited_unit_buff_rewards
 from randomizer.rewards.power_buff_definitions import (
     power_payload_buff_unit_ids,
 )
+from randomizer.rewards.rules import expand_equivalent_role_buffs
 
 from ._dependencies import (
     ARSENAL_MODE,
@@ -956,12 +959,63 @@ class UnlockDataController:
         for entry in entries:
             if entry['key'] in starting_unlock_source_by_key:
                 entry['condition'] = starting_unlock_source_by_key[entry['key']]
+        veteran_ids = self.unlock_dashboard_veteran_ids(entries, selected_mission)
         for entry in entries:
             if entry.get('kind') == 'unit' and entry.get('status') == 'unlocked':
+                entry['starts_veteran'] = entry['id'] in veteran_ids
                 entry['inherited_buffs'] = inherited_unit_buff_rewards(
                     earned_rewards, entry['id'],
                 )
         return entries
+
+    def unlock_dashboard_veteran_ids(self, entries, selected_mission):
+        """Resolve active Veteran Training for the roster shown on the cards."""
+        unlocked_ids = {
+            entry['id'] for entry in entries
+            if entry['kind'] == 'unit' and entry['status'] == 'unlocked'
+        }
+        if not unlocked_ids:
+            return set()
+
+        shop_run = self._shop_context_run()
+        if self._shop_mode_context_selected():
+            if shop_run is None:
+                return set()
+            rewards = [
+                *self.canonical_earned_rewards(),
+                *self.shop_veteran_training_rewards(shop_run),
+            ]
+            campaign = shop_run.campaign_filter
+        else:
+            rewards = (
+                self.launch_rewards_for_mission(selected_mission['code'])
+                if selected_mission else self.active_launch_rewards()
+            )
+            campaign = self.active_launch_campaign_filter()
+        veteran_rewards = [
+            reward for reward in rewards if reward.get('buff_type') == 'veteran'
+        ]
+        if not veteran_rewards:
+            return set()
+
+        share_roles = self.share_chaos_role_buffs_enabled() or (
+            campaign in {'Allies', 'Soviets', 'Epsilon', 'Foehn'}
+            and self.active_reward_mode() not in {'Chaos', ARSENAL_MODE}
+        )
+        veteran_rewards = expand_equivalent_role_buffs(
+            veteran_rewards, enabled=share_roles, allowed_unit_ids=unlocked_ids,
+        )
+        veteran_fields = stacked_house_buff_values(
+            veteran_rewards,
+            require_unlocked_access=self.randomize_unit_access_enabled(),
+            additional_unlocked_tech_ids=unlocked_ids,
+            max_veteran_value_length=None,
+        )
+        return {
+            unit_id.upper()
+            for value in veteran_fields.values()
+            for unit_id in comma_items(value)
+        }
 
     def unlock_dashboard_tooltip(self, entry, *, for_summary=False):
         archipelago_active = bool(
@@ -1082,7 +1136,7 @@ class UnlockDataController:
             ):
                 active_effect_rewards = ()
             for reward in active_effect_rewards:
-                if reward.get('kind') == 'buff':
+                if reward.get('kind') == 'buff' and reward.get('buff_type') != 'veteran':
                     key = _display_buff_key(reward)
                     display_reward = _display_buff_reward(reward, entry)
                     buffs.setdefault(
@@ -1119,6 +1173,8 @@ class UnlockDataController:
             and entry['reward'].get('access_category') != 'special_building'
         ):
             effect_lines.extend(reward_rule_summary(entry['reward']))
+        if entry.get('starts_veteran'):
+            effect_lines.append('Starts at Veteran rank when trained or built.')
         if effect_lines:
             lines = [
                 *lines[:2], 'Current effects:',

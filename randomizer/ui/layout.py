@@ -846,7 +846,10 @@ def _build_info_tabs(self, info_tabs):
 
     self.unlock_legend_label = ttk.Label(
         unlocks_frame,
-        text='Normal: unlocked   Green: playable reward   Gray: locked   Black: unavailable',
+        text=(
+            'Normal: unlocked   Green: playable reward   Gray: locked   Black: unavailable\n'
+            'VET: starts at Veteran rank when trained or built'
+        ),
         style='Muted.TLabel',
         wraplength=330,
         justify='left',

@@ -543,6 +543,28 @@ class ShopController(ShopPolishController):
             return settings
         return super().active_reward_settings()
 
+    def shop_veteran_training_rewards(self, run):
+        targets = set()
+        if self.shop_profile.upgrade_level('veteran_academy'):
+            for reward_id in run.selected_permanent_units:
+                entry = self._shop_entry_by_reward_id.get(reward_id)
+                if entry is not None and entry.target_id:
+                    targets.add(entry.target_id.upper())
+        if modifier_effects(run.modifiers)['starter_veteran']:
+            targets.update(active_shop_starter_unit_ids(run))
+
+        rewards = []
+        for target_id in sorted(targets):
+            target = BUFF_TARGETS.get(target_id, {})
+            reward_name = f'{target.get("label", target_id)} Veteran Training I'
+            try:
+                reward = dict(canonical_reward_for_id(reward_name))
+            except KeyError:
+                continue
+            if reward.get('buff_type') == 'veteran':
+                rewards.append(reward)
+        return rewards
+
     def active_launch_rewards(self):
         if self.shop_launch_active():
             run = self._shop_launch_run
@@ -565,23 +587,7 @@ class ShopController(ShopPolishController):
                         reward['superweapon_ignore_foreign_tech_gate'] = True
                         reward['_runtime_canonical'] = True
                     rewards.append(reward)
-            veteran_targets = set()
-            if self.shop_profile.upgrade_level('veteran_academy'):
-                for reward_id in run.selected_permanent_units:
-                    entry = self._shop_entry_by_reward_id.get(reward_id)
-                    if entry is not None and entry.target_id:
-                        veteran_targets.add(entry.target_id.upper())
-            if effects['starter_veteran']:
-                veteran_targets.update(active_shop_starter_unit_ids(run))
-            for target_id in sorted(veteran_targets):
-                target = BUFF_TARGETS.get(target_id, {})
-                reward_name = f'{target.get("label", target_id)} Veteran Training I'
-                try:
-                    reward = dict(canonical_reward_for_id(reward_name))
-                except KeyError:
-                    continue
-                if reward.get('buff_type') == 'veteran':
-                    rewards.append(reward)
+            rewards.extend(self.shop_veteran_training_rewards(run))
             if effects['player_armor_percent'] != 1:
                 armor_seeds, _damage_seeds = (
                     self._shop_modifier_clone_seed_plan(run)
