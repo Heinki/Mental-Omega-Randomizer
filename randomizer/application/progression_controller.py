@@ -183,7 +183,7 @@ class ProgressionController(GridAccessController):
         search_codes = self.mission_search_codes()
         canvas_color = self.ui_palette()['canvas']
         hide_locked = self.grid_mission_names_hidden()
-        goals = set(required_goals(grid)) if states else set()
+        goals = set(required_goals(grid))
         hover_codes = getattr(self, 'unlock_hover_grid_codes', set())
         codes = list(mission_codes) if mission_codes is not None else list(self.grid_tile_widgets)
         for code in codes:
@@ -205,6 +205,7 @@ class ProgressionController(GridAccessController):
                 background, foreground = '#3f454b', '#d4d8dc'
                 for widget in widgets.values():
                     widget.configure(cursor='arrow')
+                    widget.mission_tooltip.hide()
                     widget.mission_tooltip.text = ''
                 widgets['tile'].configure(
                     background=background,
@@ -221,6 +222,7 @@ class ProgressionController(GridAccessController):
                     foreground=foreground,
                 )
                 continue
+            is_goal = code in goals
             faction = challenge_group or normalize_faction(mission.get('side', ''))
             faction_color = FACTION_TILE_COLORS.get(
                 faction, '#4c4176' if challenge_group == 'Mixed' else '#315b82',
@@ -232,7 +234,6 @@ class ProgressionController(GridAccessController):
                 if started and self.failure_assistance_enabled()
                 else 0
             )
-            is_goal = code in goals and (not hide_locked or state == GRID_COMPLETED)
             hover_highlight = code in hover_codes
             signature = (
                 state, started, counts, assistance_stacks,

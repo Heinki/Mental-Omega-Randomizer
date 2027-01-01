@@ -488,6 +488,19 @@ def randomizer_clone_type_id(source_type):
     )
     return f'{RANDOMIZER_SUPERWEAPON_PREFIX}{short_source[:stem_length]}{digest}'
 
+def _is_direct_weapon_reference_key(key: object) -> bool:
+    """Return whether a TechnoType key directly names one of its weapons."""
+    lowered = str(key).lower()
+    return (
+        lowered in {
+            'primary', 'secondary', 'eliteprimary', 'elitesecondary',
+            'prismforwarding.supportweapon',
+            'prismforwarding.elitesupportweapon',
+        }
+        or re.fullmatch(r'(?:elite)?weapon\d+', lowered) is not None
+    )
+
+
 def _collision_safe_type_id(
     preferred,
     identity,

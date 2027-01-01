@@ -2,7 +2,7 @@
 
 from math import isfinite
 
-from randomizer.rewards.on_kill import ON_KILL_BUFF_TYPES, on_kill_variant
+from randomizer.rewards.on_kill import ON_KILL_BUFF_TYPES, ON_KILL_VARIANTS
 
 from ._shared import (
     BUFF_EFFECTS,
@@ -402,14 +402,14 @@ def _active_direct_buff_counts(
     identity_rewards = []
     for reward in role_rewards:
         identity_rewards.append(reward)
-        if (reward.get('kind') != 'buff'
-                or reward.get('buff_type') in ON_KILL_BUFF_TYPES):
+        if reward.get('kind') != 'buff':
             continue
         source_id = str(reward.get('unit') or '').upper()
         for variant_id in sorted(linked_buff_variant_ids(source_id) - {source_id}):
             variant_target = BUFF_TARGETS.get(variant_id, {})
             allowed = variant_target.get('allowed_buff_types')
-            if allowed and reward.get('buff_type') not in allowed:
+            if (allowed and reward.get('buff_type') not in allowed
+                    and reward.get('buff_type') not in ON_KILL_BUFF_TYPES):
                 continue
             if (
                 variant_target.get('linked_buff_weapon_only')
@@ -427,9 +427,7 @@ def _active_direct_buff_counts(
         target = BUFF_TARGETS.get(unit_id, {})
         if not unit_id or not target:
             continue
-        if buff_type in ON_KILL_BUFF_TYPES and not on_kill_variant(
-            buff_type, unit_id
-        ):
+        if buff_type in ON_KILL_BUFF_TYPES and not ON_KILL_VARIANTS[buff_type]['enabled']:
             continue
         if (
             buff_type == 'psychic_resistance'

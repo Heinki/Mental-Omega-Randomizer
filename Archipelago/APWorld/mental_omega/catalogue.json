@@ -403,6 +403,13 @@
       "id": 81063952
     },
     {
+      "name": "Abrams Tank Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069205
+    },
+    {
       "name": "Abrams Tank Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -513,6 +520,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81063964
+    },
+    {
+      "name": "Aegis Cruiser Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069206
     },
     {
       "name": "Aegis Cruiser Optics I",
@@ -641,6 +655,13 @@
       "id": 81063977
     },
     {
+      "name": "Aerial Fortress Irkalla Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069207
+    },
+    {
       "name": "Aerial Fortress Irkalla Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -744,6 +765,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81063989
+    },
+    {
+      "name": "Aeroblaze Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069208
     },
     {
       "name": "Aeroblaze Optics I",
@@ -877,6 +905,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064005
+    },
+    {
+      "name": "Airborne Humvee Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069209
     },
     {
       "name": "Airborne Humvee Optics I",
@@ -1117,6 +1152,13 @@
       "id": 81064033
     },
     {
+      "name": "Alanqa Skystation Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069211
+    },
+    {
       "name": "Alanqa Skystation Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -1243,6 +1285,13 @@
       "id": 81064048
     },
     {
+      "name": "Alize Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069212
+    },
+    {
       "name": "Alize Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -1346,6 +1395,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064059
+    },
+    {
+      "name": "Allied Attack Dog Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069213
     },
     {
       "name": "Allied Attack Dog Optics I",
@@ -1474,6 +1530,13 @@
       "id": 81064074
     },
     {
+      "name": "Allied Grand Cannon Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069420
+    },
+    {
       "name": "Allied Grand Cannon Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -1570,6 +1633,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064087
+    },
+    {
+      "name": "Allied Gun Turret Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069421
     },
     {
       "name": "Allied Gun Turret Optics I",
@@ -1677,6 +1747,13 @@
       "id": 81064100
     },
     {
+      "name": "Allied Patriot Missiles Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069422
+    },
+    {
       "name": "Allied Patriot Missiles Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -1775,6 +1852,13 @@
       "id": 81064113
     },
     {
+      "name": "Allied Pillbox Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069423
+    },
+    {
       "name": "Allied Pillbox Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -1871,6 +1955,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064126
+    },
+    {
+      "name": "Allied Prism Tower Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069424
     },
     {
       "name": "Allied Prism Tower Optics I",
@@ -2062,6 +2153,13 @@
       "id": 81064149
     },
     {
+      "name": "Angelshark Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069214
+    },
+    {
       "name": "Angelshark Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -2165,6 +2263,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067811
+    },
+    {
+      "name": "Apocalypse Prototype Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069215
     },
     {
       "name": "Apocalypse Prototype Optics I",
@@ -2279,6 +2384,13 @@
       "id": 81064161
     },
     {
+      "name": "Apocalypse Tank Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069216
+    },
+    {
       "name": "Apocalypse Tank Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -2391,6 +2503,13 @@
       "id": 81064174
     },
     {
+      "name": "Archelon Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069217
+    },
+    {
       "name": "Archelon Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -2487,6 +2606,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064185
+    },
+    {
+      "name": "Archer Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069218
     },
     {
       "name": "Archer Optics I",
@@ -2622,6 +2748,13 @@
       "id": 81064199
     },
     {
+      "name": "Archon AMC Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069219
+    },
+    {
       "name": "Archon AMC Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -2755,6 +2888,13 @@
       "id": 81064215
     },
     {
+      "name": "Armadillo Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069220
+    },
+    {
       "name": "Armadillo Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -2872,6 +3012,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067825
+    },
+    {
+      "name": "Arnie Frankfurter Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069221
     },
     {
       "name": "Arnie Frankfurter Optics I",
@@ -3119,6 +3266,13 @@
       "id": 81064242
     },
     {
+      "name": "Athena Cannon Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069222
+    },
+    {
       "name": "Athena Cannon Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -3266,6 +3420,13 @@
       "id": 81064260
     },
     {
+      "name": "Barracuda Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069223
+    },
+    {
       "name": "Barracuda Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -3355,6 +3516,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064270
+    },
+    {
+      "name": "Basilisk Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069224
     },
     {
       "name": "Basilisk Optics I",
@@ -3476,6 +3644,13 @@
       "id": 81064284
     },
     {
+      "name": "Battle Tortoise Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069225
+    },
+    {
       "name": "Battle Tortoise Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -3586,6 +3761,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064297
+    },
+    {
+      "name": "Bison Combat Tank Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069226
     },
     {
       "name": "Bison Combat Tank Optics I",
@@ -3714,6 +3896,13 @@
       "id": 81064311
     },
     {
+      "name": "Bison Prototype Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069227
+    },
+    {
       "name": "Bison Prototype Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -3838,6 +4027,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064326
+    },
+    {
+      "name": "Black Eagle Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069228
     },
     {
       "name": "Black Eagle Optics I",
@@ -4015,6 +4211,13 @@
       "id": 81064348
     },
     {
+      "name": "Blizzard Tank Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069229
+    },
+    {
       "name": "Blizzard Tank Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -4125,6 +4328,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064361
+    },
+    {
+      "name": "Bloatick Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069230
     },
     {
       "name": "Bloatick Rapid Regeneration I",
@@ -4407,6 +4617,13 @@
       "id": 81064391
     },
     {
+      "name": "Bomb Buggy Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069231
+    },
+    {
       "name": "Bomb Buggy Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -4524,6 +4741,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064418
+    },
+    {
+      "name": "Borillo Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069232
     },
     {
       "name": "Borillo Optics I",
@@ -4645,6 +4869,13 @@
       "id": 81064432
     },
     {
+      "name": "Boris Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069233
+    },
+    {
       "name": "Boris Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -4755,6 +4986,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064444
+    },
+    {
+      "name": "Brute Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069234
     },
     {
       "name": "Brute Optics I",
@@ -4881,6 +5119,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064458
+    },
+    {
+      "name": "Bulldog Light Tank Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069235
     },
     {
       "name": "Bulldog Light Tank Optics I",
@@ -5016,6 +5261,13 @@
       "id": 81064473
     },
     {
+      "name": "Buratino Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069236
+    },
+    {
       "name": "Buratino Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -5135,6 +5387,13 @@
       "id": 81064487
     },
     {
+      "name": "Buzzard Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069237
+    },
+    {
       "name": "Buzzard Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -5231,6 +5490,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064499
+    },
+    {
+      "name": "Camo Pillbox Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069425
     },
     {
       "name": "Camo Pillbox Optics I",
@@ -5345,6 +5611,13 @@
       "id": 81064513
     },
     {
+      "name": "Catastrophe Tank Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069238
+    },
+    {
       "name": "Catastrophe Tank Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -5455,6 +5728,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064526
+    },
+    {
+      "name": "Cavalier Medium Tank Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069239
     },
     {
       "name": "Cavalier Medium Tank Optics I",
@@ -5595,6 +5875,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064542
+    },
+    {
+      "name": "Centurion Siege Crawler Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069240
     },
     {
       "name": "Centurion Siege Crawler Optics I",
@@ -5744,6 +6031,13 @@
       "id": 81064560
     },
     {
+      "name": "Charon Tank Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069241
+    },
+    {
       "name": "Charon Tank Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -5856,6 +6150,13 @@
       "id": 81064573
     },
     {
+      "name": "Chitzkoi Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069242
+    },
+    {
       "name": "Chitzkoi Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -5959,6 +6260,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064585
+    },
+    {
+      "name": "Chrono Legionnaire Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069243
     },
     {
       "name": "Chrono Legionnaire Optics I",
@@ -6276,6 +6584,13 @@
       "id": 81064620
     },
     {
+      "name": "Clairvoyant Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069244
+    },
+    {
       "name": "Clairvoyant Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -6423,6 +6738,13 @@
       "id": 81064636
     },
     {
+      "name": "Col. Krukov Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069245
+    },
+    {
       "name": "Col. Krukov Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -6540,6 +6862,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064649
+    },
+    {
+      "name": "Col. Reznov Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069246
     },
     {
       "name": "Col. Reznov Optics I",
@@ -6661,6 +6990,13 @@
       "id": 81064662
     },
     {
+      "name": "Colossus Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069247
+    },
+    {
       "name": "Colossus Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -6771,6 +7107,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064675
+    },
+    {
+      "name": "Condor Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069248
     },
     {
       "name": "Condor Optics I",
@@ -7102,6 +7445,13 @@
       "id": 81064700
     },
     {
+      "name": "Cryomines Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069426
+    },
+    {
       "name": "Cryomines Recon Package I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -7249,6 +7599,13 @@
       "id": 81067843
     },
     {
+      "name": "Cyborg Commando Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069249
+    },
+    {
       "name": "Cyborg Commando Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -7361,6 +7718,13 @@
       "id": 81064719
     },
     {
+      "name": "Cyborg Vanguard Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069250
+    },
+    {
       "name": "Cyborg Vanguard Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -7471,6 +7835,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064732
+    },
+    {
+      "name": "Cyclops Walker Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069251
     },
     {
       "name": "Cyclops Walker Optics I",
@@ -7648,6 +8019,13 @@
       "id": 81064754
     },
     {
+      "name": "Demolition Truck Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069252
+    },
+    {
       "name": "Demolition Truck Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -7758,6 +8136,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064767
+    },
+    {
+      "name": "Desolator Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069253
     },
     {
       "name": "Desolator Optics I",
@@ -7984,6 +8369,13 @@
       "id": 81064785
     },
     {
+      "name": "Diverbee Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069254
+    },
+    {
       "name": "Diverbee Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -8031,6 +8423,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064791
+    },
+    {
+      "name": "Diverbee Prototype Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069255
     },
     {
       "name": "Diverbee Prototype Optics I",
@@ -8173,6 +8572,13 @@
       "id": 81064807
     },
     {
+      "name": "Dolphin Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069256
+    },
+    {
       "name": "Dolphin Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -8269,6 +8675,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064818
+    },
+    {
+      "name": "Draco Light Tank Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069257
     },
     {
       "name": "Draco Light Tank Optics I",
@@ -8493,6 +8906,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067736
+    },
+    {
+      "name": "Drakuv Prison Vehicle Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069258
     },
     {
       "name": "Drakuv Prison Vehicle Optics I",
@@ -8733,6 +9153,13 @@
       "id": 81064856
     },
     {
+      "name": "Dunerider Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069259
+    },
+    {
       "name": "Dunerider Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -8950,6 +9377,13 @@
       "id": 81064880
     },
     {
+      "name": "Dybbuk-Attacker Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069260
+    },
+    {
       "name": "Dybbuk-Attacker Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -9053,6 +9487,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064892
+    },
+    {
+      "name": "Dybbuk-Evolver Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069261
     },
     {
       "name": "Dybbuk-Evolver Rapid Regeneration I",
@@ -9286,6 +9727,13 @@
       "id": 81064920
     },
     {
+      "name": "EMP Mines Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069427
+    },
+    {
       "name": "EMP Mines Recon Package I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -9396,6 +9844,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064935
+    },
+    {
+      "name": "Enterprise Aircraft Carrier Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069263
     },
     {
       "name": "Enterprise Aircraft Carrier Optics I",
@@ -9517,6 +9972,13 @@
       "id": 81064948
     },
     {
+      "name": "Epsilon Adept Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069264
+    },
+    {
       "name": "Epsilon Adept Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -9620,6 +10082,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064960
+    },
+    {
+      "name": "Epsilon Antares Battery Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069428
     },
     {
       "name": "Epsilon Antares Battery Optics I",
@@ -9797,6 +10266,13 @@
       "id": 81064982
     },
     {
+      "name": "Epsilon Cosmonaut Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069265
+    },
+    {
       "name": "Epsilon Cosmonaut Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -9930,6 +10406,13 @@
       "id": 81064996
     },
     {
+      "name": "Epsilon Elite Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069266
+    },
+    {
       "name": "Epsilon Elite Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -10042,6 +10525,13 @@
       "id": 81065009
     },
     {
+      "name": "Epsilon Gatling Cannon Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069429
+    },
+    {
       "name": "Epsilon Gatling Cannon Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -10140,6 +10630,13 @@
       "id": 81065022
     },
     {
+      "name": "Epsilon Genomines Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069430
+    },
+    {
       "name": "Epsilon Genomines Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -10208,6 +10705,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065031
+    },
+    {
+      "name": "Epsilon Inferno Tower Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069431
     },
     {
       "name": "Epsilon Inferno Tower Optics I",
@@ -10390,6 +10894,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065053
+    },
+    {
+      "name": "Epsilon Spook Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069267
     },
     {
       "name": "Epsilon Spook Optics I",
@@ -10672,6 +11183,13 @@
       "id": 81065086
     },
     {
+      "name": "Eradicator Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069268
+    },
+    {
       "name": "Eradicator Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -10796,6 +11314,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065101
+    },
+    {
+      "name": "Eureka Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069269
     },
     {
       "name": "Eureka Optics I",
@@ -11029,6 +11554,13 @@
       "id": 81065127
     },
     {
+      "name": "Fin Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069270
+    },
+    {
       "name": "Fin Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -11134,6 +11666,13 @@
       "id": 81065138
     },
     {
+      "name": "Flak Trooper Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069271
+    },
+    {
       "name": "Flak Trooper Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -11230,6 +11769,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067862
+    },
+    {
+      "name": "Flame Tower Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069432
     },
     {
       "name": "Flame Tower Optics I",
@@ -11370,6 +11916,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81068059
+    },
+    {
+      "name": "Flint Westwood Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069272
     },
     {
       "name": "Flint Westwood Optics I",
@@ -11568,6 +12121,13 @@
       "id": 81065165
     },
     {
+      "name": "Foehn Neutralizer Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069433
+    },
+    {
       "name": "Foehn Neutralizer Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -11657,6 +12217,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065177
+    },
+    {
+      "name": "Foehn Railgun Tower Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069434
     },
     {
       "name": "Foehn Railgun Tower Optics I",
@@ -11918,6 +12485,13 @@
       "id": 81065209
     },
     {
+      "name": "Foehn Sonic Emitter Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069435
+    },
+    {
       "name": "Foehn Sonic Emitter Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12142,6 +12716,13 @@
       "id": 81065239
     },
     {
+      "name": "Foxtrot Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069273
+    },
+    {
       "name": "Foxtrot Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12331,6 +12912,13 @@
       "id": 81065260
     },
     {
+      "name": "Future Tank Alpha Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069274
+    },
+    {
       "name": "Future Tank Alpha Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12434,6 +13022,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065272
+    },
+    {
+      "name": "Future Tank X-0 Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069275
     },
     {
       "name": "Future Tank X-0 Optics I",
@@ -12723,6 +13318,13 @@
       "id": 81065298
     },
     {
+      "name": "Ganzir Defender Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069276
+    },
+    {
       "name": "Ganzir Defender Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12826,6 +13428,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065310
+    },
+    {
+      "name": "Gatling Tank Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069277
     },
     {
       "name": "Gatling Tank Optics I",
@@ -12968,6 +13577,13 @@
       "id": 81067876
     },
     {
+      "name": "Gehenna Platform (Earthrise) Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069278
+    },
+    {
       "name": "Gehenna Platform (Earthrise) Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -13078,6 +13694,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065325
+    },
+    {
+      "name": "Gehenna Platform Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069279
     },
     {
       "name": "Gehenna Platform Optics I",
@@ -13211,6 +13834,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067891
+    },
+    {
+      "name": "Gene Boss Brute Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069280
     },
     {
       "name": "Gene Boss Brute Optics I",
@@ -13367,6 +13997,13 @@
       "id": 81067906
     },
     {
+      "name": "Genequad Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069281
+    },
+    {
       "name": "Genequad Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -13507,6 +14144,13 @@
       "id": 81065347
     },
     {
+      "name": "Gharial Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069282
+    },
+    {
       "name": "Gharial Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -13575,6 +14219,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065356
+    },
+    {
+      "name": "Gharial Prototype Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069283
     },
     {
       "name": "Gharial Prototype Optics I",
@@ -13745,6 +14396,13 @@
       "id": 81065375
     },
     {
+      "name": "Giant Squid Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069284
+    },
+    {
       "name": "Giant Squid Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -13841,6 +14499,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065386
+    },
+    {
+      "name": "Giantsbane Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069285
     },
     {
       "name": "Giantsbane Optics I",
@@ -13983,6 +14648,13 @@
       "id": 81065403
     },
     {
+      "name": "Gravitron Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069286
+    },
+    {
       "name": "Gravitron Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -14123,6 +14795,13 @@
       "id": 81065420
     },
     {
+      "name": "Grumble Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069287
+    },
+    {
       "name": "Grumble Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -14233,6 +14912,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065433
+    },
+    {
+      "name": "Guardian GI Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069288
     },
     {
       "name": "Guardian GI Optics I",
@@ -14361,6 +15047,13 @@
       "id": 81065446
     },
     {
+      "name": "Gyrocopter Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069289
+    },
+    {
       "name": "Gyrocopter Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -14478,6 +15171,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065459
+    },
+    {
+      "name": "Hailstorm Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069290
     },
     {
       "name": "Hailstorm Optics I",
@@ -14604,6 +15304,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065474
+    },
+    {
+      "name": "Halftrack Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069291
     },
     {
       "name": "Halftrack Optics I",
@@ -14737,6 +15444,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065489
+    },
+    {
+      "name": "Hands of Ereshkigal Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069292
     },
     {
       "name": "Hands of Ereshkigal Optics I",
@@ -14877,6 +15591,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065506
+    },
+    {
+      "name": "Harrier Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069293
     },
     {
       "name": "Harrier Optics I",
@@ -15059,6 +15780,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81068081
+    },
+    {
+      "name": "Heavy Trooper Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069294
     },
     {
       "name": "Heavy Trooper Optics I",
@@ -15304,6 +16032,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065539
+    },
+    {
+      "name": "Horizon Destroyer Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069295
     },
     {
       "name": "Horizon Destroyer Optics I",
@@ -15614,6 +16349,13 @@
       "id": 81065574
     },
     {
+      "name": "Huntress Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069296
+    },
+    {
       "name": "Huntress Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -15726,6 +16468,13 @@
       "id": 81067918
     },
     {
+      "name": "Hydra Cannon Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069436
+    },
+    {
       "name": "Hydra Cannon Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -15822,6 +16571,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065586
+    },
+    {
+      "name": "Hyperion Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069437
     },
     {
       "name": "Hyperion Optics I",
@@ -16153,6 +16909,13 @@
       "id": 81065622
     },
     {
+      "name": "Initiate Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069297
+    },
+    {
       "name": "Initiate Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -16300,6 +17063,13 @@
       "id": 81065638
     },
     {
+      "name": "Invader Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069298
+    },
+    {
       "name": "Invader Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -16438,6 +17208,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065655
+    },
+    {
+      "name": "Iron Dragon Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069299
     },
     {
       "name": "Iron Dragon Optics I",
@@ -16622,6 +17399,13 @@
       "id": 81065678
     },
     {
+      "name": "Irritator Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069300
+    },
+    {
       "name": "Irritator Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -16727,6 +17511,13 @@
       "id": 81067937
     },
     {
+      "name": "Ivan Biker Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069301
+    },
+    {
       "name": "Ivan Biker Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -16830,6 +17621,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067949
+    },
+    {
+      "name": "Ivan Cadet Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069302
     },
     {
       "name": "Ivan Cadet Rapid Regeneration I",
@@ -16944,6 +17742,13 @@
       "id": 81065691
     },
     {
+      "name": "Jackal Racer Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069303
+    },
+    {
       "name": "Jackal Racer Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -16998,6 +17803,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065698
+    },
+    {
+      "name": "Jackal Racer Prototype Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069304
     },
     {
       "name": "Jackal Racer Prototype Optics I",
@@ -17182,6 +17994,13 @@
       "id": 81065719
     },
     {
+      "name": "Jaguar Battle Tank Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069305
+    },
+    {
       "name": "Jaguar Battle Tank Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -17299,6 +18118,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065733
+    },
+    {
+      "name": "Kappa Hover Tank Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069306
     },
     {
       "name": "Kappa Hover Tank Optics I",
@@ -17490,6 +18316,13 @@
       "id": 81065757
     },
     {
+      "name": "Kirov Airship Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069307
+    },
+    {
       "name": "Kirov Airship Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -17600,6 +18433,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065771
+    },
+    {
+      "name": "Kirov Command Airship Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069308
     },
     {
       "name": "Kirov Command Airship Rapid Regeneration I",
@@ -17726,6 +18566,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065787
+    },
+    {
+      "name": "Knightframe Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069309
     },
     {
       "name": "Knightframe Optics I",
@@ -17959,6 +18806,13 @@
       "id": 81065812
     },
     {
+      "name": "Lancer Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069311
+    },
+    {
       "name": "Lancer Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -18092,6 +18946,13 @@
       "id": 81065827
     },
     {
+      "name": "Lasher Light Tank Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069312
+    },
+    {
       "name": "Lasher Light Tank Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -18209,6 +19070,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065840
+    },
+    {
+      "name": "Leviathan Helicarrier Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069313
     },
     {
       "name": "Leviathan Helicarrier Optics I",
@@ -18356,6 +19224,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065858
+    },
+    {
+      "name": "Libra Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069314
     },
     {
       "name": "Libra Optics I",
@@ -18517,6 +19392,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065878
+    },
+    {
+      "name": "Lionheart Bomber Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069315
     },
     {
       "name": "Lionheart Bomber Optics I",
@@ -18701,6 +19583,13 @@
       "id": 81065901
     },
     {
+      "name": "M.A.D.M.A.N. Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069316
+    },
+    {
       "name": "M.A.D.M.A.N. Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -18811,6 +19700,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065914
+    },
+    {
+      "name": "Magnetron Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069317
     },
     {
       "name": "Magnetron Optics I",
@@ -18965,6 +19861,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065933
+    },
+    {
+      "name": "Malver Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069318
     },
     {
       "name": "Malver Optics I",
@@ -19163,6 +20066,13 @@
       "id": 81065955
     },
     {
+      "name": "Mantis Scrap Tank Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069319
+    },
+    {
       "name": "Mantis Scrap Tank Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -19280,6 +20190,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065969
+    },
+    {
+      "name": "Marauder Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069320
     },
     {
       "name": "Marauder Optics I",
@@ -19513,6 +20430,13 @@
       "id": 81065995
     },
     {
+      "name": "Mastodon Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069322
+    },
+    {
       "name": "Mastodon Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -19567,6 +20491,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066002
+    },
+    {
+      "name": "Mastodon Prototype Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069323
     },
     {
       "name": "Mastodon Prototype Optics I",
@@ -19772,6 +20703,13 @@
       "id": 81066024
     },
     {
+      "name": "Megalodon Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069324
+    },
+    {
       "name": "Megalodon Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -19924,6 +20862,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066040
+    },
+    {
+      "name": "Mirage Tank Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069325
     },
     {
       "name": "Mirage Tank Optics I",
@@ -20192,6 +21137,13 @@
       "id": 81066062
     },
     {
+      "name": "Morales Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069326
+    },
+    {
       "name": "Morales Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -20295,6 +21247,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066073
+    },
+    {
+      "name": "Mortar Quad Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069327
     },
     {
       "name": "Mortar Quad Optics I",
@@ -20414,6 +21373,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066086
+    },
+    {
+      "name": "Mosquito Demoboat Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069328
     },
     {
       "name": "Mosquito Demoboat Rapid Regeneration I",
@@ -20598,6 +21564,13 @@
       "id": 81066108
     },
     {
+      "name": "Nautilus Magnetic Sub Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069329
+    },
+    {
       "name": "Nautilus Magnetic Sub Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -20724,6 +21697,13 @@
       "id": 81066123
     },
     {
+      "name": "Navy SEAL Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069330
+    },
+    {
       "name": "Navy SEAL Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -20843,6 +21823,13 @@
       "id": 81066136
     },
     {
+      "name": "Neonwasp Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069331
+    },
+    {
       "name": "Neonwasp Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -20953,6 +21940,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066148
+    },
+    {
+      "name": "Norio Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069332
     },
     {
       "name": "Norio Optics I",
@@ -21123,6 +22117,13 @@
       "id": 81066168
     },
     {
+      "name": "Nuwa Cannon Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069333
+    },
+    {
       "name": "Nuwa Cannon Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -21233,6 +22234,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066181
+    },
+    {
+      "name": "Old Artillery Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069334
     },
     {
       "name": "Old Artillery Optics I",
@@ -21354,6 +22362,13 @@
       "id": 81066195
     },
     {
+      "name": "Old Demo Truck Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069335
+    },
+    {
       "name": "Old Demo Truck Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -21464,6 +22479,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066209
+    },
+    {
+      "name": "Old Heavy Tank Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069336
     },
     {
       "name": "Old Heavy Tank Optics I",
@@ -21585,6 +22607,13 @@
       "id": 81066223
     },
     {
+      "name": "Old Longbow Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069337
+    },
+    {
       "name": "Old Longbow Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -21695,6 +22724,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066236
+    },
+    {
+      "name": "Old M.A.D. Tank Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069338
     },
     {
       "name": "Old M.A.D. Tank Optics I",
@@ -21809,6 +22845,13 @@
       "id": 81066250
     },
     {
+      "name": "Old Mammoth Tank Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069339
+    },
+    {
       "name": "Old Mammoth Tank Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -21919,6 +22962,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066263
+    },
+    {
+      "name": "Old Ranger Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069340
     },
     {
       "name": "Old Ranger Optics I",
@@ -22143,6 +23193,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066287
+    },
+    {
+      "name": "Opus Custom Tank Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069341
     },
     {
       "name": "Opus Custom Tank Optics I",
@@ -22572,6 +23629,13 @@
       "id": 81066335
     },
     {
+      "name": "Paladin Tank Hunter Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069342
+    },
+    {
       "name": "Paladin Tank Hunter Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -22691,6 +23755,13 @@
       "id": 81066349
     },
     {
+      "name": "Paradox Engine Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069343
+    },
+    {
       "name": "Paradox Engine Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -22801,6 +23872,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066362
+    },
+    {
+      "name": "Perun Flagship Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069344
     },
     {
       "name": "Perun Flagship Optics I",
@@ -22922,6 +24000,13 @@
       "id": 81066376
     },
     {
+      "name": "Phantasm MLRS Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069345
+    },
+    {
       "name": "Phantasm MLRS Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -23034,6 +24119,13 @@
       "id": 81066389
     },
     {
+      "name": "Piranha Minisub Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069346
+    },
+    {
       "name": "Piranha Minisub Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -23139,6 +24231,13 @@
       "id": 81066400
     },
     {
+      "name": "Plague Splatter Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069347
+    },
+    {
       "name": "Plague Splatter Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -23242,6 +24341,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066410
+    },
+    {
+      "name": "Plasmerizer Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069438
     },
     {
       "name": "Plasmerizer Optics I",
@@ -23354,6 +24460,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066421
+    },
+    {
+      "name": "Prism Tank Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069348
     },
     {
       "name": "Prism Tank Optics I",
@@ -23571,6 +24684,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067978
+    },
+    {
+      "name": "Psychic Boss Brute Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069349
     },
     {
       "name": "Psychic Boss Brute Optics I",
@@ -23797,6 +24917,13 @@
       "id": 81066458
     },
     {
+      "name": "Pteranodon Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069350
+    },
+    {
       "name": "Pteranodon Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -23907,6 +25034,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066471
+    },
+    {
+      "name": "Pyro Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069351
     },
     {
       "name": "Pyro Optics I",
@@ -24035,6 +25169,13 @@
       "id": 81066485
     },
     {
+      "name": "Qilin Assault Tank Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069352
+    },
+    {
       "name": "Qilin Assault Tank Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -24138,6 +25279,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066497
+    },
+    {
+      "name": "Quetzal Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069353
     },
     {
       "name": "Quetzal Optics I",
@@ -24285,6 +25433,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066515
+    },
+    {
+      "name": "Quickshifter Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069354
     },
     {
       "name": "Quickshifter Optics I",
@@ -24560,6 +25715,13 @@
       "id": 81066548
     },
     {
+      "name": "Rahn Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069355
+    },
+    {
       "name": "Rahn Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -24679,6 +25841,13 @@
       "id": 81066561
     },
     {
+      "name": "Ramwagon Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069356
+    },
+    {
       "name": "Ramwagon Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -24789,6 +25958,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066574
+    },
+    {
+      "name": "Rashidi Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069357
     },
     {
       "name": "Rashidi Optics I",
@@ -24908,6 +26084,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066587
+    },
+    {
+      "name": "Reaper Corvette Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069358
     },
     {
       "name": "Reaper Corvette Optics I",
@@ -25470,6 +26653,13 @@
       "id": 81066653
     },
     {
+      "name": "Rhino Heavy Tank Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069359
+    },
+    {
       "name": "Rhino Heavy Tank Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -25596,6 +26786,13 @@
       "id": 81066667
     },
     {
+      "name": "Riot Trooper Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069360
+    },
+    {
       "name": "Riot Trooper Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -25678,6 +26875,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067986
+    },
+    {
+      "name": "Risen Monolith Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069439
     },
     {
       "name": "Risen Monolith Optics I",
@@ -25813,6 +27017,13 @@
       "id": 81066683
     },
     {
+      "name": "Roadrunner Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069361
+    },
+    {
       "name": "Roadrunner Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -25916,6 +27127,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066695
+    },
+    {
+      "name": "Robo Tengu Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069362
     },
     {
       "name": "Robo Tengu Optics I",
@@ -26030,6 +27248,13 @@
       "id": 81066708
     },
     {
+      "name": "Robot Tank Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069363
+    },
+    {
       "name": "Robot Tank Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -26133,6 +27358,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066720
+    },
+    {
+      "name": "Rocketeer Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069364
     },
     {
       "name": "Rocketeer Optics I",
@@ -26471,6 +27703,13 @@
       "id": 81066757
     },
     {
+      "name": "Salamander Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069365
+    },
+    {
       "name": "Salamander Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -26588,6 +27827,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81068001
+    },
+    {
+      "name": "Sammy Stallion Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069366
     },
     {
       "name": "Sammy Stallion Optics I",
@@ -26730,6 +27976,13 @@
       "id": 81066773
     },
     {
+      "name": "Scavenger Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069367
+    },
+    {
       "name": "Scavenger Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -26840,6 +28093,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066786
+    },
+    {
+      "name": "Scourge Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069368
     },
     {
       "name": "Scourge Optics I",
@@ -27080,6 +28340,13 @@
       "id": 81066814
     },
     {
+      "name": "Seawolf Gunboat Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069370
+    },
+    {
       "name": "Seawolf Gunboat Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -27199,6 +28466,13 @@
       "id": 81066828
     },
     {
+      "name": "Seitaad Ballista Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069371
+    },
+    {
       "name": "Seitaad Ballista Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -27316,6 +28590,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066842
+    },
+    {
+      "name": "Sentinel Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069372
     },
     {
       "name": "Sentinel Optics I",
@@ -27472,6 +28753,13 @@
       "id": 81066861
     },
     {
+      "name": "Shadow Tank Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069373
+    },
+    {
       "name": "Shadow Tank Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -27575,6 +28863,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066873
+    },
+    {
+      "name": "Shadray Torch Tank Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069374
     },
     {
       "name": "Shadray Torch Tank Optics I",
@@ -27710,6 +29005,13 @@
       "id": 81066889
     },
     {
+      "name": "Shin Tsurugi Decimator Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069375
+    },
+    {
       "name": "Shin Tsurugi Decimator Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -27813,6 +29115,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066901
+    },
+    {
+      "name": "Shock Trooper Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069376
     },
     {
       "name": "Shock Trooper Optics I",
@@ -27932,6 +29241,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066914
+    },
+    {
+      "name": "Siege Cadre Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069377
     },
     {
       "name": "Siege Cadre Optics I",
@@ -28074,6 +29390,13 @@
       "id": 81066930
     },
     {
+      "name": "Siegfried Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069378
+    },
+    {
       "name": "Siegfried Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -28191,6 +29514,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066944
+    },
+    {
+      "name": "Siren Frigate Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069379
     },
     {
       "name": "Siren Frigate Optics I",
@@ -28410,6 +29740,13 @@
       "id": 81066971
     },
     {
+      "name": "Sniper Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069380
+    },
+    {
       "name": "Sniper Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -28548,6 +29885,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066987
+    },
+    {
+      "name": "Soviet Attack Dog Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069381
     },
     {
       "name": "Soviet Attack Dog Optics I",
@@ -28935,6 +30279,13 @@
       "id": 81067024
     },
     {
+      "name": "Soviet Cosmonaut Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069382
+    },
+    {
       "name": "Soviet Cosmonaut Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -29054,6 +30405,13 @@
       "id": 81067038
     },
     {
+      "name": "Soviet Flak Cannon Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069440
+    },
+    {
       "name": "Soviet Flak Cannon Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -29150,6 +30508,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067051
+    },
+    {
+      "name": "Soviet Hammer Defense Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069441
     },
     {
       "name": "Soviet Hammer Defense Optics I",
@@ -29460,6 +30825,13 @@
       "id": 81067089
     },
     {
+      "name": "Soviet Sentry Gun Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069442
+    },
+    {
       "name": "Soviet Sentry Gun Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -29556,6 +30928,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067102
+    },
+    {
+      "name": "Soviet Tesla Coil Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069443
     },
     {
       "name": "Soviet Tesla Coil Optics I",
@@ -29684,6 +31063,13 @@
       "id": 81067118
     },
     {
+      "name": "Space Commando Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069383
+    },
+    {
       "name": "Space Commando Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -29787,6 +31173,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067130
+    },
+    {
+      "name": "Speeder Trike Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069384
     },
     {
       "name": "Speeder Trike Optics I",
@@ -30132,6 +31525,13 @@
       "id": 81067169
     },
     {
+      "name": "Stalker Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069385
+    },
+    {
       "name": "Stalker Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -30356,6 +31756,13 @@
       "id": 81067194
     },
     {
+      "name": "Stinger Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069386
+    },
+    {
       "name": "Stinger Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -30466,6 +31873,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067207
+    },
+    {
+      "name": "Stormchild Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069387
     },
     {
       "name": "Stormchild Optics I",
@@ -30594,6 +32008,13 @@
       "id": 81067222
     },
     {
+      "name": "Stryker IFV Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069388
+    },
+    {
       "name": "Stryker IFV Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -30704,6 +32125,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067235
+    },
+    {
+      "name": "Super Thor Gunship Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069389
     },
     {
       "name": "Super Thor Gunship Optics I",
@@ -30944,6 +32372,13 @@
       "id": 81067262
     },
     {
+      "name": "Sweeper Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069390
+    },
+    {
       "name": "Sweeper Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -31063,6 +32498,13 @@
       "id": 81067274
     },
     {
+      "name": "Swordfish Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069391
+    },
+    {
       "name": "Swordfish Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -31166,6 +32608,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067286
+    },
+    {
+      "name": "Syckle Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069392
     },
     {
       "name": "Syckle Optics I",
@@ -31385,6 +32834,13 @@
       "id": 81068012
     },
     {
+      "name": "Tank Killer Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069444
+    },
+    {
       "name": "Tank Killer Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -31495,6 +32951,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067313
+    },
+    {
+      "name": "Tanya Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069393
     },
     {
       "name": "Tanya Optics I",
@@ -31721,6 +33184,13 @@
       "id": 81067338
     },
     {
+      "name": "Tarchia Prototype Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069394
+    },
+    {
       "name": "Tarchia Prototype Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -31875,6 +33345,13 @@
       "id": 81067356
     },
     {
+      "name": "Teratorn Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069395
+    },
+    {
       "name": "Teratorn Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -31992,6 +33469,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067370
+    },
+    {
+      "name": "Terror Drone Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069396
     },
     {
       "name": "Terror Drone Optics I",
@@ -32141,6 +33625,13 @@
       "id": 81067388
     },
     {
+      "name": "Tesla Cruiser Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069397
+    },
+    {
       "name": "Tesla Cruiser Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -32253,6 +33744,13 @@
       "id": 81067401
     },
     {
+      "name": "Tesla Trooper Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069398
+    },
+    {
       "name": "Tesla Trooper Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -32363,6 +33861,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067414
+    },
+    {
+      "name": "Thor Gunship Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069399
     },
     {
       "name": "Thor Gunship Optics I",
@@ -32489,6 +33994,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067429
+    },
+    {
+      "name": "Tigr APC Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069400
     },
     {
       "name": "Tigr APC Optics I",
@@ -32771,6 +34283,13 @@
       "id": 81067461
     },
     {
+      "name": "Trident Battleship Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069401
+    },
+    {
       "name": "Trident Battleship Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -32881,6 +34400,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067474
+    },
+    {
+      "name": "Tsurugi Powersuit Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069402
     },
     {
       "name": "Tsurugi Powersuit Optics I",
@@ -33002,6 +34528,13 @@
       "id": 81067488
     },
     {
+      "name": "Typhoon Attack Sub Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069403
+    },
+    {
       "name": "Typhoon Attack Sub Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -33112,6 +34645,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81068030
+    },
+    {
+      "name": "Tyrant Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069404
     },
     {
       "name": "Tyrant Optics I",
@@ -33331,6 +34871,13 @@
       "id": 81067513
     },
     {
+      "name": "Uragan Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069405
+    },
+    {
       "name": "Uragan Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -33485,6 +35032,13 @@
       "id": 81068044
     },
     {
+      "name": "Virus Boss Brute Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069406
+    },
+    {
       "name": "Virus Boss Brute Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -33588,6 +35142,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067527
+    },
+    {
+      "name": "Virus Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069407
     },
     {
       "name": "Virus Optics I",
@@ -33737,6 +35298,13 @@
       "id": 81067544
     },
     {
+      "name": "Volkov Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069408
+    },
+    {
       "name": "Volkov Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -33847,6 +35415,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067557
+    },
+    {
+      "name": "Voyager Transport Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069409
     },
     {
       "name": "Voyager Transport Optics I",
@@ -33966,6 +35541,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067571
+    },
+    {
+      "name": "Vulture Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069410
     },
     {
       "name": "Vulture Optics I",
@@ -34113,6 +35695,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067588
+    },
+    {
+      "name": "Warhawk Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069411
     },
     {
       "name": "Warhawk Optics I",
@@ -34325,6 +35914,13 @@
       "id": 81067612
     },
     {
+      "name": "Whipray Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069412
+    },
+    {
       "name": "Whipray Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -34442,6 +36038,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067626
+    },
+    {
+      "name": "Wolfhound Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069413
     },
     {
       "name": "Wolfhound Optics I",
@@ -34598,6 +36201,13 @@
       "id": 81067645
     },
     {
+      "name": "Wormqueen Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069414
+    },
+    {
       "name": "Wormqueen Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -34717,6 +36327,13 @@
       "id": 81067659
     },
     {
+      "name": "Yunru Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069415
+    },
+    {
       "name": "Yunru Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -34827,6 +36444,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067721
+    },
+    {
+      "name": "Yuri Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069416
     },
     {
       "name": "Yuri Optics I",
@@ -34946,6 +36570,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067671
+    },
+    {
+      "name": "Zephyr Artillery Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069417
     },
     {
       "name": "Zephyr Artillery Optics I",
@@ -35088,6 +36719,13 @@
       "id": 81067688
     },
     {
+      "name": "Zorbtrotter Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069418
+    },
+    {
       "name": "Zorbtrotter Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -35219,6 +36857,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067703
+    },
+    {
+      "name": "Zubr Transport Necromancy I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069419
     },
     {
       "name": "Zubr Transport Optics I",
@@ -38565,7 +40210,7 @@
       ]
     }
   ],
-  "catalogue_checksum": "87388f5641e8b75b7cde9dde74090a14e30af7e3a476bfeaa58097eb808c0936",
+  "catalogue_checksum": "4ba031a68685c9798bc3048f28d12e4de45125fc328c024ff02be1cab36f555c",
   "locations": [
     {
       "name": "Allied 01: RED DAWN RISING - Objective 1 - Reward 1",

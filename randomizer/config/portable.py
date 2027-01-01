@@ -9,6 +9,7 @@ from .player import (
     deep_copy,
     deep_merge,
     migrate_loaded_config,
+    normalize_mission_exclusions,
 )
 
 
@@ -18,10 +19,12 @@ PORTABLE_SETTINGS_VERSION = 1
 
 def write_portable_settings(path, config):
     """Write all launcher options without active run/progress state."""
+    settings = deep_copy(config)
+    normalize_mission_exclusions(settings.setdefault('generation', {}))
     document = {
         'format': PORTABLE_SETTINGS_FORMAT,
         'version': PORTABLE_SETTINGS_VERSION,
-        'settings': deep_copy(config),
+        'settings': settings,
     }
     atomic_write_json(Path(path), document)
 
@@ -44,5 +47,6 @@ def read_portable_settings(path):
     ):
         raise ValueError('Hide locked Grid Mode mission names must be true or false.')
     settings = deep_copy(settings)
+    normalize_mission_exclusions(settings.setdefault('generation', {}))
     migrate_loaded_config(settings)
     return deep_merge(DEFAULT_CONFIG, settings)

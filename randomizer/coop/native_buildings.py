@@ -5,6 +5,8 @@ from __future__ import annotations
 import hashlib
 import re
 
+from randomizer.rewards.on_kill import ON_KILL_BUFF_TYPES
+
 from randomizer.maps.base import parse_float, resolved_native_designator_clone_rules
 from randomizer.maps.buff_values import (
     apply_unit_buff_value, apply_weapon_buff_value, unit_reload_timing_values,
@@ -27,7 +29,7 @@ _BUFF_ORDER = (
     'self_healing_rate', 'cloak',
     'sensors', 'production', 'cost', 'speed',
 )
-_WEAPON_BUFFS = {'damage', 'range', 'reload', 'mind_control'}
+_WEAPON_BUFFS = {'damage', 'range', 'reload', 'mind_control'} | ON_KILL_BUFF_TYPES
 _WEAPON_FIELDS = {
     'primary', 'secondary', 'eliteprimary', 'elitesecondary',
     'prismforwarding.supportweapon', 'prismforwarding.elitesupportweapon',
@@ -73,7 +75,7 @@ def _items(value):
 
 
 def apply_building_reward_buffs(changes, source, values, target, counts,
-                               installed, map_sections, scope, register):
+                               installed, map_sections, scope, register, *, on_kill):
     """Apply the same earned stacks to an exact building and its weapons."""
     effective_target = _target_with_effective_unit_stats(target, values)
     for buff in _BUFF_ORDER:
@@ -120,10 +122,15 @@ def apply_building_reward_buffs(changes, source, values, target, counts,
                      )}
             changed = False
             for buff, count in sorted(weapon_counts.items()):
-                if ((buff == 'mind_control' and key not in mind_control)
+                if (buff in ON_KILL_BUFF_TYPES
+                        or (buff == 'mind_control' and key not in mind_control)
                         or (buff == 'damage' and key in mind_control)):
                     continue
                 changed |= apply_weapon_buff_value(definition, stats, buff, count)
+            changed |= bool(on_kill.apply(
+                source, definition, weapon_counts, f'{scope}|{source}|{key}',
+                attacker_factions=target.get('factions', ()),
+            ))
             if changed:
                 suffix = hashlib.sha1(
                     f'{scope}|{source}|{key}'.encode('utf-8')

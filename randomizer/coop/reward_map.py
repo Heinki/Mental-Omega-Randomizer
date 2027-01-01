@@ -27,7 +27,7 @@ from randomizer.maps.weapon_buffs import (
     SPECIAL_WEAPON_EFFECT_BUFF_TYPES,
 )
 from randomizer.maps.on_kill import OnKillRules
-from randomizer.rewards.on_kill import ON_KILL_BUFF_TYPES
+from randomizer.rewards.on_kill import ON_KILL_BUFF_TYPES, on_kill_spawn_unit
 from randomizer.maps.ini import (
     all_section_value_maps_preserve, merge_ini_section_values,
     section_value_map_preserve,
@@ -177,9 +177,15 @@ def apply_coop_rewards(lines: list[str], manifest: dict, family: str, *,
     veteran = {'Infantry': [], 'Units': [], 'Aircraft': []}
     handled = {}
     source_rules = {}
+    spawn_source = on_kill_spawn_unit(family, (), '')
+    spawn_only_ids = (
+        (spawn_source,) if spawn_source and any(
+            ON_KILL_BUFF_TYPES.intersection(unit_counts) for unit_counts in counts.values()
+        ) else ()
+    )
     unit_plans = unit_transform_plan(
         access_ids, templates, clone_ids, installed, map_sections, clone_scope,
-        building_access_ids=building_ids,
+        building_access_ids=building_ids, spawn_only_ids=spawn_only_ids,
     )
     unlimited_building_forms = set()
     if unlimited_buildings:
@@ -354,8 +360,9 @@ def apply_coop_rewards(lines: list[str], manifest: dict, family: str, *,
                             weapon_values, base_stats, buff_type, amount,
                         )
                     on_kill_buff = on_kill.apply(
-                        source_id, weapon_key, weapon_values, weapon_counts,
+                        source_id, weapon_values, weapon_counts,
                         f'{clone_scope}|{source_id}|{weapon_key}',
+                        attacker_factions=target.get('factions', ()),
                     )
                     if on_kill_buff:
                         changed = True
@@ -489,7 +496,7 @@ def apply_coop_rewards(lines: list[str], manifest: dict, family: str, *,
         building_counts = counts.get(source_id, {})
         apply_building_reward_buffs(
             changes, source_id, values, BUFF_TARGETS[source_id], building_counts,
-            installed, map_sections, clone_scope, register,
+            installed, map_sections, clone_scope, register, on_kill=on_kill,
         )
         if unlimited_buildings:
             _remove_building_cap(values)
@@ -537,6 +544,7 @@ def apply_coop_rewards(lines: list[str], manifest: dict, family: str, *,
             country_values[key] = ','.join(filter(None, [existing, *ids]))
     if country_values:
         changes[country] = country_values
+    on_kill.finish({plan.source_id: plan.clone_id for plan in unit_plans})
     merge_ini_section_values(lines, changes)
 
 

@@ -6,7 +6,6 @@ from randomizer.config.schema import StaticConfigError
 
 def _load_variants():
     variants = {}
-    attackers = set()
     for variant in load_static_config('rewards/on_kill.json')['variants']:
         if not isinstance(variant, dict):
             raise StaticConfigError('On-kill variants must be objects')
@@ -21,30 +20,7 @@ def _load_variants():
                 or type(variant.get('default_weight')) is not int
                 or not 0 <= variant['default_weight'] <= 100):
             raise StaticConfigError(f'Invalid on-kill variant: {buff_id}')
-        weapons = variant.get('attackers')
-        if not isinstance(weapons, dict) or not weapons:
-            raise StaticConfigError(f'No reviewed attackers for {buff_id}')
-        normalized = {}
-        for source, pairs in weapons.items():
-            if (not isinstance(source, str) or not source or not isinstance(pairs, dict)
-                    or not pairs or any(not isinstance(weapon, str) or not weapon
-                        or not isinstance(warhead, str) or not warhead
-                        for weapon, warhead in pairs.items())):
-                raise StaticConfigError(f'Invalid weapon review for {buff_id}')
-            source = source.upper()
-            if source in attackers:
-                raise StaticConfigError(f'Multiple on-kill variants for {source}')
-            attackers.add(source)
-            normalized[source] = {weapon.upper(): wh.upper() for weapon, wh in pairs.items()}
-        overrides = variant.get('spawn_overrides', {})
-        if not isinstance(overrides, dict) or any(
-            not isinstance(key, str) or not isinstance(value, str)
-            for key, value in overrides.items()
-        ):
-            raise StaticConfigError(f'Invalid spawn overrides for {buff_id}')
-        variants[buff_id] = {
-            **variant, 'attackers': normalized, 'spawn_overrides': overrides,
-        }
+        variants[buff_id] = variant
     return variants
 
 
@@ -58,24 +34,22 @@ def on_kill_buff_definitions():
         'setting_label': variant['setting_label'],
         'description': variant['description'], 'requires_weapons': True,
         'requires_clone': True, 'default_weight': variant['default_weight'],
+        'requires_weapon_stat': 'damage',
     } for variant in ON_KILL_VARIANTS.values() if variant['enabled'])
 
 
-def on_kill_variant(buff_type, unit_id):
-    variant = ON_KILL_VARIANTS.get(buff_type)
-    if variant and variant['enabled'] and unit_id.upper() in variant['attackers']:
-        return variant
-    return None
+ON_KILL_SPAWN_UNITS = {
+    family: unit_id.upper()
+    for family, (unit_id, _) in
+    load_static_config('tier_one.json')['role_units']['ground_infantry'].items()
+}
 
 
-def on_kill_spawn_unit(owner_family, attacker_id):
-    """Use the launch owner's Tier 1 ground infantry, then attacker faction."""
-    roster = load_static_config('tier_one.json')['role_units']['ground_infantry']
-    family = str(owner_family or '').strip().lower()
-    family_choice = roster.get(family)
-    if isinstance(family_choice, list) and family_choice:
-        return str(family_choice[0]).upper()
-    # Reviewed attacker types remain the reliable faction signal when the map
-    # has no uniquely resolved player house or its family is not recognized.
-    source = str(attacker_id or '').strip().upper()
-    return source if source in {str(value[0]).upper() for value in roster.values()} else ''
+def on_kill_spawn_unit(owner_family, attacker_factions, attacker_id):
+    roster = ON_KILL_SPAWN_UNITS
+    if owner_family in roster:
+        return roster[owner_family]
+    for faction in attacker_factions:
+        if faction.lower() in roster:
+            return roster[faction.lower()]
+    return attacker_id if attacker_id in roster.values() else None

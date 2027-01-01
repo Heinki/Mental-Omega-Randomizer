@@ -39,7 +39,7 @@ class UnitClonePlan:
 
 
 def unit_transform_plan(access_ids, templates, clone_ids, installed, map_sections,
-                        scope='', *, building_access_ids=()) -> list[UnitClonePlan]:
+                        scope='', *, building_access_ids=(), spawn_only_ids=()) -> list[UnitClonePlan]:
     """Resolve deploy/land/water forms into the same human clone namespace.
 
     Reviewed roster templates can name MORP identities before those identities
@@ -68,7 +68,7 @@ def unit_transform_plan(access_ids, templates, clone_ids, installed, map_section
         }.get(target.get('category')))
 
     plans = {}
-    pending = [(source, source) for source in roots]
+    pending = [(source, source) for source in dict.fromkeys((*roots, *spawn_only_ids))]
     for source, root in pending:
         if source in plans:
             continue

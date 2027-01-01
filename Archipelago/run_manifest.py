@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from randomizer.config.player import normalize_mission_exclusions
 from randomizer.progression.grid import required_goals
 from randomizer.progression.mission_access import configure_grid_access
 
@@ -332,6 +333,11 @@ def gameplay_config_snapshot(config):
             key: deepcopy(value)
             for key, value in config["generation"].items()
             if key in PLAYER_GENERATION_KEYS
+        }
+        generation = result['generation']
+        normalize_mission_exclusions(generation)
+        result['generation'] = {
+            key: value for key, value in generation.items() if key in PLAYER_GENERATION_KEYS
         }
     return result
 

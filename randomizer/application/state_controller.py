@@ -1,7 +1,10 @@
 """Persistent state, player configuration, starters, and assistance."""
 
+from pathlib import Path
+
 from randomizer.progression.grid import required_goals
 
+from randomizer.config.player import MISSION_EXCLUSION_KEYS, normalize_mission_exclusions
 from randomizer.config.tuning import mission_assistance_stack_count
 from randomizer.coop import feature
 from randomizer.core.paths import BACKUP_DIR, state_path_for_mode
@@ -785,6 +788,7 @@ class StateController(GenerationSettings):
             initialfile='Mental Omega Randomizer Settings.json',
             filetypes=(
                 ('Randomizer settings', '*.json'),
+                ('Archipelago player settings', ('*.yaml', '*.yml')),
                 ('All files', '*.*'),
             ),
         )
@@ -792,7 +796,16 @@ class StateController(GenerationSettings):
             return
         try:
             self.save_current_launcher_config()
-            write_portable_settings(path, self.config)
+            if Path(path).suffix.lower() in {'.yaml', '.yml'}:
+                from Archipelago.yaml_config import serialize_player_yaml
+                from randomizer.core.storage import atomic_write_text
+
+                if self.selected_mission_category() == 'challenge':
+                    raise ValueError('Save challenge settings as JSON.')
+                slot = self.archipelago_slot_var.get().strip() or 'Commander'
+                atomic_write_text(Path(path), serialize_player_yaml(self.config, slot))
+            else:
+                write_portable_settings(path, self.config)
         except Exception as exc:
             log_event(
                 'portable_settings_save_failed',
@@ -809,8 +822,7 @@ class StateController(GenerationSettings):
         self.append_log(f'Saved portable settings: {path}')
         messagebox.showinfo(
             'Settings Saved',
-            'Portable settings saved. Copy this JSON file to another PC to '
-            'load the identical setup.',
+            'Settings saved. Share this file to reuse the selected mission pool.',
             parent=self,
         )
 
@@ -826,14 +838,20 @@ class StateController(GenerationSettings):
             title='Load Randomizer Settings',
             filetypes=(
                 ('Randomizer settings', '*.json'),
+                ('Archipelago player settings', ('*.yaml', '*.yml')),
                 ('All files', '*.*'),
             ),
         )
         if not path:
             return
         try:
-            config = read_portable_settings(path)
-            self.apply_portable_settings(config)
+            if Path(path).suffix.lower() in {'.yaml', '.yml'}:
+                from Archipelago.yaml_config import parse_player_yaml
+
+                player = parse_player_yaml(Path(path).read_text(encoding='utf-8-sig'))
+                self._apply_archipelago_launcher_settings(player['launcher_settings'])
+            else:
+                self.apply_portable_settings(read_portable_settings(path))
         except Exception as exc:
             log_event(
                 'portable_settings_load_failed',
@@ -863,6 +881,10 @@ class StateController(GenerationSettings):
         config.pop('coop_feature_enabled', None)
         if not feature.COOP_FEATURE_ENABLED:
             config['coop_mode'] = False
+        generation = config.setdefault('generation', {})
+        normalize_mission_exclusions(generation)
+        for key in MISSION_EXCLUSION_KEYS:
+            setattr(self, key, set(generation[key]))
         self.config = config
         category = config.get('mission_category') or (
             'coop' if config.get('coop_mode') else 'campaign'
@@ -873,7 +895,6 @@ class StateController(GenerationSettings):
         self.restore_challenge_local_options_from_config()
         self.coop_mode_var.set(bool(config.get('coop_mode', False)))
         self.sync_mission_transport_mode()
-        generation = self.config.get('generation', {})
         if generation.get('reward_mode') == 'Chaos (Experimental)':
             generation['reward_mode'] = 'Chaos'
         reward_settings = self.config_reward_settings()
@@ -976,21 +997,6 @@ class StateController(GenerationSettings):
             reward_settings['access_limits']['powers']
         )
 
-        self.excluded_mission_codes = {
-            str(code).upper()
-            for code in generation.get('excluded_mission_codes', [])
-            if str(code).strip()
-        }
-        self.excluded_coop_mission_codes = {
-            str(code).upper()
-            for code in generation.get('excluded_coop_mission_codes', [])
-            if str(code).strip()
-        }
-        self.excluded_challenge_mission_codes = {
-            str(code).upper()
-            for code in generation.get('excluded_challenge_mission_codes', [])
-            if str(code).strip()
-        }
         self.excluded_unit_access_ids = {
             str(unit_id).upper()
             for unit_id in reward_settings['excluded_unit_access_ids']

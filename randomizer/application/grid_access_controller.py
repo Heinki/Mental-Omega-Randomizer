@@ -49,14 +49,16 @@ class GridAccessController:
         lookup = self.mission_lookup()
         unfinished = [code for code in goals if code not in completed]
         hide_locked = self.grid_mission_names_hidden()
-        remaining = [] if hide_locked else [
+        remaining = [
             lookup.get(code, {}).get('title', code) for code in unfinished
+            if not (hide_locked and grid['nodes'].get(code, {}).get('state', LOCKED) == LOCKED)
         ]
         remaining_label = ', '.join(remaining[:4] if compact else remaining)
         if compact and len(remaining) > 4:
             remaining_label += f' (+{len(remaining)-4} more; full list in Details)'
-        if hide_locked and unfinished:
-            remaining_label = f'{len(unfinished)} hidden'
+        hidden_count = len(unfinished) - len(remaining)
+        if hidden_count:
+            remaining_label = ', '.join(filter(None, (remaining_label, f'{hidden_count} undiscovered')))
         lines = [f'Required Victory Missions: {sum(code in completed for code in goals)} / {len(goals)} completed',
                  'Remaining: ' + (remaining_label or 'None')]
         access = self.grid_access_contract()
@@ -77,13 +79,11 @@ class GridAccessController:
         grid = self.state.get('grid', {})
         if code not in grid.get('nodes', {}):
             return ''
-        node = grid['nodes'][code]
-        state = node.get('state', LOCKED)
-        lines = []
-        if not self.grid_mission_names_hidden() or state == COMPLETED:
+        state = grid['nodes'][code].get('state', LOCKED)
+        lines = [f'Status: {state.title()}']
+        if state != LOCKED or not self.grid_mission_names_hidden():
             required = code in required_goals(grid)
-            lines.append(f'Required Victory Mission: {"Yes" if required else "No"}')
-        lines.append(f'Status: {state.title()}')
+            lines.insert(0, f'Required Victory Mission: {"Yes" if required else "No"}')
         access = self.grid_access_contract()
         if access and access['mode'] != 'Standard':
             projection = self.grid_key_projection()
@@ -106,7 +106,7 @@ class GridAccessController:
                               'Key received: ' + ('Yes' if name in projection['received_names'] else 'No')))
             else:
                 lines.append('Starting mission: no key required')
-        elif node.get('state') == LOCKED:
+        elif state == LOCKED:
             lines.append('Complete an orthogonally neighboring mission to unlock access.')
         return '\n'.join(lines)
 

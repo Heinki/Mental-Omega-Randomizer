@@ -53,6 +53,7 @@ from .clone_references import (
 )
 from .base import (
     _collision_safe_type_id,
+    _is_direct_weapon_reference_key,
     _remove_case_insensitive,
     _value_case_insensitive,
     format_multiplier,
@@ -65,7 +66,7 @@ from .weapon_buffs import (
     SPECIAL_WEAPON_EFFECT_BUFF_TYPES,
     SPECIAL_WEAPON_EFFECT_WEAPON_IDS,
 )
-from randomizer.rewards.on_kill import ON_KILL_BUFF_TYPES
+from randomizer.rewards.on_kill import ON_KILL_BUFF_TYPES, ON_KILL_SPAWN_UNITS
 from .on_kill import OnKillRules
 
 LINKED_CLONE_REFERENCE_KEYS = {
@@ -142,19 +143,6 @@ class PlayerCloneBuildResult:
     unsupported: list[str]
     missing: list[str]
     native_helper_source_ids: set[str]
-
-
-def _is_direct_weapon_reference_key(key: object) -> bool:
-    """Return whether a TechnoType key directly names one of its weapons."""
-    lowered = str(key).lower()
-    return (
-        lowered in {
-            'primary', 'secondary', 'eliteprimary', 'elitesecondary',
-            'prismforwarding.supportweapon',
-            'prismforwarding.elitesupportweapon',
-        }
-        or re.fullmatch(r'(?:elite)?weapon\d+', lowered) is not None
-    )
 
 
 def player_clone_selection_group(source_id, native_values):
@@ -492,6 +480,13 @@ def build_player_clone_sections(
                         list(support.get('prerequisites', ())) + [alternative]
                     )
 
+    # Spawned infantry must use the same fully buffed identity even when
+    # their ordinary bonuses could otherwise be applied directly to natives.
+    spawn_clone_sources = set()
+    if any(ON_KILL_BUFF_TYPES.intersection(counts) for counts in counts_by_unit.values()):
+        spawn_clone_sources = set(ON_KILL_SPAWN_UNITS.values()).intersection(counts_by_unit)
+        forced_clone_ids = forced_clone_ids | spawn_clone_sources
+
     clone_candidates = [
         (
             unit_id,
@@ -755,7 +750,7 @@ def build_player_clone_sections(
             or hero_build_only_clone
             or (
                 unit_id in ambiguous_mission_event_ids
-                and unit_id in buildable_ids
+                and (unit_id in buildable_ids or unit_id in spawn_clone_sources)
                 and unit_id not in reviewed_scripted_objective_clone_ids
             )
         )
@@ -1024,7 +1019,8 @@ def build_player_clone_sections(
         )
         weapon_targets = dict(target.get('weapons', {}))
         if (
-            unit_id != target_unit_id
+            ON_KILL_BUFF_TYPES.intersection(weapon_buff_types)
+            or unit_id != target_unit_id
             or target.get('category') == 'defenses'
             or mission_player_override
             or owned_template is not None
@@ -1320,8 +1316,8 @@ def build_player_clone_sections(
                 _value_case_insensitive(weapon_values, 'Warhead', '') or ''
             ).strip()
             on_kill_buff = on_kill.apply(
-                unit_id, weapon, weapon_values, weapon_buff_types,
-                f'{clone_id}{weapon}',
+                unit_id, weapon_values, weapon_buff_types,
+                f'{clone_id}{weapon}', attacker_factions=target.get('factions', ()),
             )
             if on_kill_buff:
                 handled_weapon_types.add(on_kill_buff)
@@ -2055,6 +2051,7 @@ def build_player_clone_sections(
             'Prerequisite.Negative',
             'Prerequisite.StolenTechs',
         )
+    on_kill.finish(clone_id_by_source)
     return PlayerCloneBuildResult(
         section_rules=section_rules,
         replacements=replacements,

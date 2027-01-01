@@ -61,6 +61,24 @@ def deep_merge(defaults, loaded):
     return merged
 
 
+MISSION_EXCLUSION_KEYS = (
+    'excluded_mission_codes',
+    'excluded_coop_mission_codes',
+    'excluded_challenge_mission_codes',
+)
+
+
+def normalize_mission_exclusions(generation):
+    """Use the same canonical mission codes for shared settings and server seeds."""
+    if not isinstance(generation, dict):
+        raise ValueError('Generation settings must be an object.')
+    for key in MISSION_EXCLUSION_KEYS:
+        values = generation.get(key, [])
+        if not isinstance(values, list) or any(not isinstance(code, str) for code in values):
+            raise ValueError(f'{key} must be a list of mission codes.')
+        generation[key] = sorted({code.strip().upper() for code in values if code.strip()})
+
+
 def migrate_loaded_config(loaded):
     """Enable newly introduced buff types once without restoring old toggles."""
     if not isinstance(loaded, dict):

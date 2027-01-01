@@ -1,7 +1,7 @@
 """Reward catalogue and display helpers for the Mental Omega randomizer."""
 
 from randomizer.rewards.on_kill import (
-    ON_KILL_BUFF_TYPES, on_kill_buff_definitions, on_kill_variant,
+    ON_KILL_BUFF_TYPES, on_kill_buff_definitions,
 )
 
 from randomizer.rewards.weapon_stats import (
@@ -1014,10 +1014,6 @@ def build_buff_rewards():
             continue
         for buff_type in BUFF_TYPES:
             buff_type_id = buff_type['id']
-            if buff_type_id in ON_KILL_BUFF_TYPES and not on_kill_variant(
-                buff_type_id, unit_id
-            ):
-                continue
             if (
                 buff_type_id == 'psychic_resistance'
                 and not target.get('psychic_resistance_eligible')
@@ -1052,7 +1048,8 @@ def build_buff_rewards():
             ):
                 continue
             allowed_types = target.get('allowed_buff_types')
-            if allowed_types and buff_type_id not in allowed_types:
+            if (allowed_types and buff_type_id not in allowed_types
+                    and buff_type_id not in ON_KILL_BUFF_TYPES):
                 continue
             if (
                 unit_id in EXISTING_CAPABILITY_IDS.get(buff_type_id, ())
@@ -1073,7 +1070,7 @@ def build_buff_rewards():
                 continue
             if (
                 unit_id in NONCOMBAT_WEAPON_TARGET_IDS
-                and buff_type_id in {'damage', 'reload', 'range'}
+                and buff_type_id in ({'damage', 'reload', 'range'} | ON_KILL_BUFF_TYPES)
                 and not target.get('linked_combat_weapons')
             ):
                 continue
@@ -1093,7 +1090,7 @@ def build_buff_rewards():
             if required_weapon_stat:
                 required_weapon_min = buff_type.get('requires_weapon_min', 0)
                 ignored_weapon_ids = set()
-                if buff_type_id == 'damage':
+                if buff_type_id == 'damage' or buff_type_id in ON_KILL_BUFF_TYPES:
                     ignored_weapon_ids.update(target.get('mind_control_weapons', {}))
                 ignored_weapon_ids = {
                     str(weapon_id).upper() for weapon_id in ignored_weapon_ids
@@ -1109,8 +1106,7 @@ def build_buff_rewards():
                     if weapon_id.upper() not in ignored_weapon_ids
                 )
                 has_special_damage = (
-                    required_weapon_stat == 'damage'
-                    and bool(target.get('special_damage_fields'))
+                    buff_type_id == 'damage' and bool(target.get('special_damage_fields'))
                 )
                 if not has_weapon_stat and not has_special_damage:
                     continue
