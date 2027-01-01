@@ -201,6 +201,22 @@ class StateController(GenerationSettings):
             # existing Act-based reward plan.
             self.state['use_act_based_reward_multipliers'] = True
             changed = True
+        if (
+            self.state.get('progression_mode') == 'Grid Mode'
+            and isinstance(self.state.get('grid'), dict)
+            and not self.archipelago_run_active()
+        ):
+            removed_rewards = self.restore_limited_grid_goal_rewards()
+            if removed_rewards:
+                # Schema migration may use the persisted earned list when the
+                # seed had no starting rewards.
+                self.state['earned_rewards'] = self.earned_rewards_from_checks()
+                changed = True
+                log_event(
+                    'legacy_grid_arsenal_rewards_removed',
+                    seed=self.state.get('seed', ''),
+                    removed_rewards=removed_rewards,
+                )
         old_earned = self.earned_rewards_from_checks(include_starting=False) if self.state.get('starting_rewards') and self.state.get('mission_checks') else self.state.get('earned_rewards', [])
         old_queue = self.state.get('reward_queue', [])
         discard_old_reward_history = False

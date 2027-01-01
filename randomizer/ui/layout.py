@@ -539,8 +539,9 @@ def _build_right_panel(self, main_frame):
     WidgetTooltip(
         self.unlock_all_grid_rewards_check,
         'After every required Grid victory mission is completed, release every remaining '
-        'seed reward, unlock the complete configured arsenal, and open all '
-        'optional Grid missions. When disabled, ordinary neighbor progression '
+        'seed reward and open all optional Grid missions. In standalone seeds, '
+        'the complete configured arsenal also unlocks when access limits are off. '
+        'When disabled, ordinary neighbor progression '
         'and hidden locked missions remain active.',
     )
 

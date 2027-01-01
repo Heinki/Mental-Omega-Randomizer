@@ -31,6 +31,7 @@ from ._dependencies import (
     mission_reward_class,
     mission_reward_multiplier,
     tech_ids_for_rewards,
+    normalize_access_limits,
     reward_selection_weight,
     is_max_rewards_achieved_reward,
     arsenal_launch_rewards,
@@ -333,6 +334,55 @@ class RewardController(RewardGeneration):
         self._canonical_earned_rewards_cache = rewards
         return rewards
 
+    def grid_uses_access_limits(self):
+        """Read the access-limit policy frozen into the Grid save."""
+        settings = self.state.get('reward_settings')
+        return (
+            self.state.get('reward_mode') != ARSENAL_MODE
+            and isinstance(settings, dict)
+            and normalize_access_limits(settings.get('access_limits'))['enabled']
+        )
+
+    def restore_limited_grid_goal_rewards(self):
+        """Remove legacy catalogue grants when the original plan identifies them."""
+        if not (
+            self.grid_uses_access_limits()
+            and self.state.get('unlock_all_rewards_after_final_grid_mission')
+        ):
+            return 0
+        goal = self.state['grid'].get('goal')
+        checks_by_code = self.state.get('mission_checks', {})
+        goal_checks = checks_by_code.get(goal, [])
+        target = next(
+            (check for check in goal_checks if check.get('id') == 'victory'),
+            goal_checks[0] if goal_checks else None,
+        )
+        if target is None:
+            return 0
+
+        # The old victory handler appended to this check but left the seed's
+        # flattened reward queue intact. Match the rest of the plan before
+        # trusting it to identify the appended rewards.
+        planned = canonical_rewards(self.state.get('reward_queue'))
+        rewards = check_rewards(target)
+        current = []
+        offset = None
+        for code in self.state.get('mission_order', []):
+            for check in checks_by_code.get(code, []):
+                if check is target:
+                    offset = len(current)
+                current.extend(check_rewards(check))
+        excess = len(current) - len(planned)
+        if offset is None or not 0 < excess <= len(rewards):
+            return 0
+        end = offset + len(rewards)
+        if current[:end - excess] + current[end:] != planned:
+            return 0
+        restored = rewards[:-excess]
+        target['reward'] = restored[0] if restored else None
+        target['rewards'] = restored
+        return excess
+
     def configured_grid_full_unlock_rewards(self):
         """Return every enabled permanent arsenal unlock for this seed."""
         goal_code = str((self.state.get('grid') or {}).get('goal') or '')
@@ -361,7 +411,7 @@ class RewardController(RewardGeneration):
         return result
 
     def release_remaining_grid_rewards(self):
-        """Release pending rewards and grant the configured full arsenal."""
+        """Release pending rewards and grant the full arsenal for uncapped seeds."""
         released_rewards = []
         released_checks = []
         for code in self.state.get('mission_order', []):
@@ -372,6 +422,9 @@ class RewardController(RewardGeneration):
                 rewards = check_rewards(check)
                 released_rewards.extend(rewards)
                 released_checks.append((code, check.get('id', '')))
+
+        if self.grid_uses_access_limits():
+            return released_rewards, released_checks
 
         # A seed assigns only a finite sample of the enabled catalogue. The
         # explicit full-unlock option promises the complete configured arsenal,

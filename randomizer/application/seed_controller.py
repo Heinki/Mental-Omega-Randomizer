@@ -567,14 +567,17 @@ class SeedController(SeedGeneration):
                     f'{release_note}{unlock_note}'
                 )
             else:
-                reward_note = (
-                    ' All pending seed rewards and the complete configured '
-                    f'arsenal are unlocked ({len(released_rewards)} newly released rewards).'
-                    if self.state.get(
-                        'unlock_all_rewards_after_final_grid_mission', False
+                reward_note = ' Rewards on unfinished missions remain pending.'
+                if self.state.get('unlock_all_rewards_after_final_grid_mission', False):
+                    released_items = (
+                        'All pending seed rewards within the access limits'
+                        if self.grid_uses_access_limits()
+                        else 'All pending seed rewards and the complete configured arsenal'
                     )
-                    else ' Rewards on unfinished missions remain pending.'
-                )
+                    reward_note = (
+                        f' {released_items} are unlocked '
+                        f'({len(released_rewards)} newly released rewards).'
+                    )
                 self.append_log(
                     f'All required Grid victories achieved: {code}. Randomizer victory achieved. '
                     f'All remaining grid missions are unlocked.{reward_note}{unlock_note}'
