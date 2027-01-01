@@ -28,6 +28,37 @@ ON_KILL_VARIANTS = _load_variants()
 ON_KILL_BUFF_TYPES = frozenset(ON_KILL_VARIANTS)
 
 
+def eligible_on_kill_warhead(weapon_values, resolve_section):
+    """Return a damaging weapon's warhead when it can accept a kill effect."""
+    weapon = {
+        key.casefold(): str(value).partition(';')[0].strip()
+        for key, value in weapon_values.items()
+    }
+    try:
+        damage = float(weapon.get('damage', 0))
+    except (TypeError, ValueError):
+        return None
+    warhead_id = weapon.get('warhead', '')
+    if (
+        not weapon.get('projectile') or not warhead_id or not damage > 0
+        or weapon.get('spawner', '').casefold() in {'true', 'yes', '1'}
+    ):
+        return None
+    warhead = resolve_section(warhead_id)
+    fields = {
+        key.casefold(): str(value).partition(';')[0].strip().casefold()
+        for key, value in warhead.items()
+    }
+    if (
+        not fields.get('verses')
+        or fields.get('affectsenemies', 'yes') in {'no', 'false', '0'}
+        or fields.get('infdeathanim', '') not in {'', 'none', '<none>'}
+        or fields.get('infdeath', '0') in {'8', '9', '10'}
+    ):
+        return None
+    return warhead
+
+
 def on_kill_buff_definitions():
     return tuple({
         'id': variant['id'], 'name': variant['name'],

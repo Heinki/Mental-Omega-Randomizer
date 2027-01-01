@@ -17,6 +17,19 @@ from .model import (
 def load_shop_mode_config() -> ShopModeConfig:
     sections = load_static_config('shop_mode.json')
     settings = sections['settings']
+    unit_target_prices = dict(sections['unit_target_prices'])
+    gap_prices = unit_target_prices.get('GAGAP')
+    if gap_prices is not None and gap_prices['run_buff'] is None:
+        # Older editable shops priced the Gap Generator as access-only.
+        unit_target_prices['GAGAP'] = {**gap_prices, 'run_buff': 2, 'permanent_buff': 5}
+    # Preserved shop configs can predate protection offers for these targets.
+    unit_target_prices.setdefault('FABTRC', {
+        'run_access': None, 'permanent_access': None, 'run_buff': 2, 'permanent_buff': 5,
+    })
+    for target_id in ('AMCV', 'FMCV', 'PCV', 'SMCV'):
+        prices = unit_target_prices.get(target_id)
+        if prices is not None and prices['run_buff'] is None:
+            unit_target_prices[target_id] = {**prices, 'run_buff': 5, 'permanent_buff': 10}
     mission_rewards = {
         MissionEconomyClass(class_id): MissionRewardDefinition(
             class_id=MissionEconomyClass(class_id),
@@ -118,7 +131,7 @@ def load_shop_mode_config() -> ShopModeConfig:
                 permanent_access=definition['permanent_access'],
                 permanent_buff=definition['permanent_buff'],
             )
-            for target_id, definition in sections['unit_target_prices'].items()
+            for target_id, definition in unit_target_prices.items()
         },
         permanent_upgrades=upgrades,
         modifiers=modifiers,

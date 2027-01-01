@@ -66,6 +66,7 @@ from .weapon_buffs import (
     SPECIAL_WEAPON_EFFECT_BUFF_TYPES,
     SPECIAL_WEAPON_EFFECT_WEAPON_IDS,
 )
+from randomizer.rewards.definitions import PROTECTION_BUFF_TYPES
 from randomizer.rewards.on_kill import ON_KILL_BUFF_TYPES, ON_KILL_SPAWN_UNITS
 from .on_kill import OnKillRules
 
@@ -1248,8 +1249,13 @@ def build_player_clone_sections(
             'cost', 'speed', 'psychic_resistance', 'emp_shielding',
             'unstoppable_infantry', 'toxic_adaptation',
         ):
+            buff_target = (
+                identity_target
+                if buff_type in PROTECTION_BUFF_TYPES
+                else effective_target
+            )
             if buff_type in direct_types and apply_unit_buff_value(
-                clone_values, effective_target, buff_type, counts[buff_type]
+                clone_values, buff_target, buff_type, counts[buff_type]
             ):
                 handled_unit_types.add(buff_type)
         for weapon, base_stats in weapon_targets.items():
@@ -1358,7 +1364,7 @@ def build_player_clone_sections(
                 weapon_values['Warhead'] = warhead_clone
             if applied_effects:
                 apply_reviewed_weapon_rate_floor(
-                    weapon_values, applied_effects,
+                    weapon_values, applied_effects, counts.get('reload', 0),
                 )
                 weapon_source_warheads[weapon.upper()] = source_warhead
                 weapon_effects_by_id[weapon.upper()] = applied_effects
@@ -1605,6 +1611,17 @@ def build_player_clone_sections(
                 _remove_case_insensitive(clone_values, 'BuildLimit')
                 if unit_id in unlimited_limit_ids:
                     handled_unit_types.update({'build_limit', 'building_limit'})
+            elif (
+                clone_build_limit and counts.get('building_limit')
+                and identity_target.get('linked_buff_source')
+            ):
+                # The mobile form of a capped building shares its earned
+                # capacity even when it is available only through conversion.
+                _remove_case_insensitive(clone_values, 'BuildLimit')
+                clone_values['BuildLimit'] = str(
+                    int(clone_build_limit) + int(counts['building_limit'])
+                )
+                handled_unit_types.add('building_limit')
             if unit_id in initial_payload_source_ids or scripted_owner_ids:
                 # InitialPayload and reviewed scripted-team creation must not
                 # inherit native faction/prerequisite gates. Keep reference

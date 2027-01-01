@@ -703,11 +703,6 @@ def _validate_unit_policy(sections, path):
     for key in policy_lists:
         if not all(_is_nonempty_string(value) for value in sections[key]):
             _invalid(f'Invalid unit policy list {key!r}', path)
-    psychic_resistance_units = sections.get('psychic_resistance_unit_ids', [])
-    if not isinstance(psychic_resistance_units, list) or not all(
-        _is_nonempty_string(unit_id) for unit_id in psychic_resistance_units
-    ):
-        _invalid('Invalid unit policy list psychic_resistance_unit_ids', path)
     if not all(
         isinstance(values, list)
         and all(_is_nonempty_string(value) for value in values)

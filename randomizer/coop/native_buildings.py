@@ -5,6 +5,7 @@ from __future__ import annotations
 import hashlib
 import re
 
+from randomizer.rewards.definitions import PROTECTION_BUFF_TYPES
 from randomizer.rewards.on_kill import ON_KILL_BUFF_TYPES
 
 from randomizer.maps.base import parse_float, resolved_native_designator_clone_rules
@@ -28,6 +29,7 @@ _BUFF_ORDER = (
     'passenger_capacity', 'open_topped', 'self_healing', 'self_healing_cap',
     'self_healing_rate', 'cloak',
     'sensors', 'production', 'cost', 'speed',
+    'psychic_resistance', 'emp_shielding', 'toxic_adaptation',
 )
 _WEAPON_BUFFS = {'damage', 'range', 'reload', 'mind_control'} | ON_KILL_BUFF_TYPES
 _WEAPON_FIELDS = {
@@ -79,9 +81,12 @@ def apply_building_reward_buffs(changes, source, values, target, counts,
     """Apply the same earned stacks to an exact building and its weapons."""
     effective_target = _target_with_effective_unit_stats(target, values)
     for buff in _BUFF_ORDER:
-        if buff in counts and not apply_unit_buff_value(
-            values, effective_target, buff, counts[buff],
+        if buff not in counts or (
+            buff in PROTECTION_BUFF_TYPES
+            and buff not in target.get('eligible_protection_buffs', ())
         ):
+            continue
+        if not apply_unit_buff_value(values, effective_target, buff, counts[buff]):
             raise ValueError(f'Cannot apply building buff: {source} {buff}')
     for buff in set(counts) - set(_BUFF_ORDER):
         if buff in {'build_limit', 'building_limit'}:

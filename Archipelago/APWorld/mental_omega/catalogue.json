@@ -417,6 +417,13 @@
       "id": 81063953
     },
     {
+      "name": "Abrams Tank Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069445
+    },
+    {
       "name": "Abrams Tank Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -534,6 +541,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81068093
+    },
+    {
+      "name": "Aegis Cruiser Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069446
     },
     {
       "name": "Aegis Cruiser Rapid Regeneration I",
@@ -767,18 +781,18 @@
       "id": 81063989
     },
     {
-      "name": "Aeroblaze Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069208
-    },
-    {
       "name": "Aeroblaze Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81063990
+    },
+    {
+      "name": "Aeroblaze Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069447
     },
     {
       "name": "Aeroblaze Rapid Regeneration I",
@@ -921,6 +935,13 @@
       "id": 81064006
     },
     {
+      "name": "Airborne Humvee Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069448
+    },
+    {
       "name": "Airborne Humvee Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -1061,6 +1082,13 @@
       "id": 81064023
     },
     {
+      "name": "Akula Missile Sub Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069449
+    },
+    {
       "name": "Akula Missile Sub Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -1164,6 +1192,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064034
+    },
+    {
+      "name": "Alanqa Skystation Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069450
     },
     {
       "name": "Alanqa Skystation Rapid Regeneration I",
@@ -1411,6 +1446,13 @@
       "id": 81064060
     },
     {
+      "name": "Allied Attack Dog Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069451
+    },
+    {
       "name": "Allied Attack Dog Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -1481,6 +1523,20 @@
       "id": 81064067
     },
     {
+      "name": "Allied Engineer EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069452
+    },
+    {
+      "name": "Allied Engineer Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069453
+    },
+    {
       "name": "Allied Engineer Stealth Systems I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -1488,11 +1544,46 @@
       "id": 81064068
     },
     {
+      "name": "Allied Engineer Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069454
+    },
+    {
+      "name": "Allied Engineer Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069455
+    },
+    {
       "name": "Allied Gap Generator Access",
       "classification": "progression",
       "category": "unit_unlocks",
       "repeatable": false,
       "id": 81064069
+    },
+    {
+      "name": "Allied Gap Generator EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069456
+    },
+    {
+      "name": "Allied Gap Generator Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069457
+    },
+    {
+      "name": "Allied Gap Generator Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069458
     },
     {
       "name": "Allied Grand Cannon Access",
@@ -1514,6 +1605,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064072
+    },
+    {
+      "name": "Allied Grand Cannon EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069459
     },
     {
       "name": "Allied Grand Cannon Firepower I",
@@ -1542,6 +1640,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064075
+    },
+    {
+      "name": "Allied Grand Cannon Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069460
     },
     {
       "name": "Allied Grand Cannon Rapid Regeneration I",
@@ -1586,6 +1691,13 @@
       "id": 81064080
     },
     {
+      "name": "Allied Grand Cannon Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069461
+    },
+    {
       "name": "Allied Grand Cannon Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -1621,6 +1733,13 @@
       "id": 81064085
     },
     {
+      "name": "Allied Gun Turret EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069462
+    },
+    {
       "name": "Allied Gun Turret Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -1647,6 +1766,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064088
+    },
+    {
+      "name": "Allied Gun Turret Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069463
     },
     {
       "name": "Allied Gun Turret Rapid Regeneration I",
@@ -1691,6 +1817,13 @@
       "id": 81064093
     },
     {
+      "name": "Allied Gun Turret Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069464
+    },
+    {
       "name": "Allied Gun Turret Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -1712,6 +1845,20 @@
       "id": 81068067
     },
     {
+      "name": "Allied MCV EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069465
+    },
+    {
+      "name": "Allied MCV Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069466
+    },
+    {
       "name": "Allied Patriot Missiles Access",
       "classification": "progression",
       "category": "unit_unlocks",
@@ -1731,6 +1878,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064098
+    },
+    {
+      "name": "Allied Patriot Missiles EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069467
     },
     {
       "name": "Allied Patriot Missiles Firepower I",
@@ -1759,6 +1913,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064101
+    },
+    {
+      "name": "Allied Patriot Missiles Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069468
     },
     {
       "name": "Allied Patriot Missiles Rapid Regeneration I",
@@ -1803,6 +1964,13 @@
       "id": 81064106
     },
     {
+      "name": "Allied Patriot Missiles Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069469
+    },
+    {
       "name": "Allied Patriot Missiles Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -1838,6 +2006,13 @@
       "id": 81064111
     },
     {
+      "name": "Allied Pillbox EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069470
+    },
+    {
       "name": "Allied Pillbox Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -1864,6 +2039,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064114
+    },
+    {
+      "name": "Allied Pillbox Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069471
     },
     {
       "name": "Allied Pillbox Rapid Regeneration I",
@@ -1908,6 +2090,13 @@
       "id": 81064119
     },
     {
+      "name": "Allied Pillbox Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069472
+    },
+    {
       "name": "Allied Pillbox Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -1943,6 +2132,13 @@
       "id": 81064124
     },
     {
+      "name": "Allied Prism Tower EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069473
+    },
+    {
       "name": "Allied Prism Tower Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -1957,18 +2153,18 @@
       "id": 81064126
     },
     {
-      "name": "Allied Prism Tower Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069424
-    },
-    {
       "name": "Allied Prism Tower Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064127
+    },
+    {
+      "name": "Allied Prism Tower Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069474
     },
     {
       "name": "Allied Prism Tower Rapid Regeneration I",
@@ -2013,6 +2209,13 @@
       "id": 81064132
     },
     {
+      "name": "Allied Prism Tower Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069475
+    },
+    {
       "name": "Allied Prism Tower Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -2046,6 +2249,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064137
+    },
+    {
+      "name": "Allied Warpnode EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069476
     },
     {
       "name": "Allied Warpnode Logistics I",
@@ -2102,6 +2312,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81068117
+    },
+    {
+      "name": "Allied Warpnode Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069477
     },
     {
       "name": "Angelshark Access",
@@ -2165,6 +2382,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064150
+    },
+    {
+      "name": "Angelshark Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069478
     },
     {
       "name": "Angelshark Rapid Regeneration I",
@@ -2277,6 +2501,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067812
+    },
+    {
+      "name": "Apocalypse Prototype Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069479
     },
     {
       "name": "Apocalypse Prototype Rapid Regeneration I",
@@ -2398,6 +2629,13 @@
       "id": 81064162
     },
     {
+      "name": "Apocalypse Tank Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069480
+    },
+    {
       "name": "Apocalypse Tank Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -2503,18 +2741,18 @@
       "id": 81064174
     },
     {
-      "name": "Archelon Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069217
-    },
-    {
       "name": "Archelon Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064175
+    },
+    {
+      "name": "Archelon Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069481
     },
     {
       "name": "Archelon Rapid Regeneration I",
@@ -2762,6 +3000,13 @@
       "id": 81064200
     },
     {
+      "name": "Archon AMC Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069482
+    },
+    {
       "name": "Archon AMC Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -2900,6 +3145,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064216
+    },
+    {
+      "name": "Armadillo Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069483
     },
     {
       "name": "Armadillo Rapid Regeneration I",
@@ -3049,13 +3301,6 @@
       "id": 81067828
     },
     {
-      "name": "Arnie Frankfurter Sensor Suite I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81067829
-    },
-    {
       "name": "Arnie Frankfurter Stealth Systems I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -3145,6 +3390,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064229
+    },
+    {
+      "name": "Arsonist Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069484
     },
     {
       "name": "Arsonist Rapid Regeneration I",
@@ -3266,18 +3518,18 @@
       "id": 81064242
     },
     {
-      "name": "Athena Cannon Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069222
-    },
-    {
       "name": "Athena Cannon Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064243
+    },
+    {
+      "name": "Athena Cannon Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069485
     },
     {
       "name": "Athena Cannon Rapid Regeneration I",
@@ -3434,6 +3686,13 @@
       "id": 81064261
     },
     {
+      "name": "Barracuda Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069486
+    },
+    {
       "name": "Barracuda Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -3530,6 +3789,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064271
+    },
+    {
+      "name": "Basilisk Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069487
     },
     {
       "name": "Basilisk Rapid Regeneration I",
@@ -3656,6 +3922,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064285
+    },
+    {
+      "name": "Battle Tortoise Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069488
     },
     {
       "name": "Battle Tortoise Rapid Regeneration I",
@@ -3910,6 +4183,13 @@
       "id": 81064312
     },
     {
+      "name": "Bison Prototype Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069489
+    },
+    {
       "name": "Bison Prototype Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -4029,18 +4309,18 @@
       "id": 81064326
     },
     {
-      "name": "Black Eagle Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069228
-    },
-    {
       "name": "Black Eagle Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064327
+    },
+    {
+      "name": "Black Eagle Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069490
     },
     {
       "name": "Black Eagle Rapid Regeneration I",
@@ -4211,18 +4491,18 @@
       "id": 81064348
     },
     {
-      "name": "Blizzard Tank Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069229
-    },
-    {
       "name": "Blizzard Tank Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064349
+    },
+    {
+      "name": "Blizzard Tank Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069491
     },
     {
       "name": "Blizzard Tank Rapid Regeneration I",
@@ -4335,6 +4615,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81069230
+    },
+    {
+      "name": "Bloatick Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069492
     },
     {
       "name": "Bloatick Rapid Regeneration I",
@@ -4624,6 +4911,13 @@
       "id": 81069231
     },
     {
+      "name": "Bomb Buggy Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069493
+    },
+    {
       "name": "Bomb Buggy Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -4755,6 +5049,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064419
+    },
+    {
+      "name": "Borillo Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069494
     },
     {
       "name": "Borillo Rapid Regeneration I",
@@ -4988,18 +5289,18 @@
       "id": 81064444
     },
     {
-      "name": "Brute Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069234
-    },
-    {
       "name": "Brute Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064445
+    },
+    {
+      "name": "Brute Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069495
     },
     {
       "name": "Brute Rapid Regeneration I",
@@ -5275,6 +5576,13 @@
       "id": 81064474
     },
     {
+      "name": "Buratino Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069496
+    },
+    {
       "name": "Buratino Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -5401,6 +5709,13 @@
       "id": 81064488
     },
     {
+      "name": "Buzzard Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069497
+    },
+    {
       "name": "Buzzard Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -5478,6 +5793,13 @@
       "id": 81064497
     },
     {
+      "name": "Camo Pillbox EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069498
+    },
+    {
       "name": "Camo Pillbox Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -5504,6 +5826,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064500
+    },
+    {
+      "name": "Camo Pillbox Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069499
     },
     {
       "name": "Camo Pillbox Rapid Regeneration I",
@@ -5539,6 +5868,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064504
+    },
+    {
+      "name": "Camo Pillbox Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069500
     },
     {
       "name": "Camo Pillbox Veteran Training I",
@@ -5623,6 +5959,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064514
+    },
+    {
+      "name": "Catastrophe Tank Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069501
     },
     {
       "name": "Catastrophe Tank Rapid Regeneration I",
@@ -6045,6 +6388,13 @@
       "id": 81064561
     },
     {
+      "name": "Charon Tank Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069502
+    },
+    {
       "name": "Charon Tank Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -6276,6 +6626,13 @@
       "id": 81064586
     },
     {
+      "name": "Chrono Legionnaire Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069503
+    },
+    {
       "name": "Chrono Legionnaire Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -6346,11 +6703,32 @@
       "id": 81064593
     },
     {
+      "name": "Chrono Miner EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069504
+    },
+    {
       "name": "Chrono Miner Expanded Ore Storage I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067786
+    },
+    {
+      "name": "Chrono Miner Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069505
+    },
+    {
+      "name": "Chrono Miner Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069506
     },
     {
       "name": "Chrono Prison Access",
@@ -6407,6 +6785,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064600
+    },
+    {
+      "name": "Chrono Prison Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069507
     },
     {
       "name": "Chrono Prison Rapid Regeneration I",
@@ -6598,6 +6983,13 @@
       "id": 81064621
     },
     {
+      "name": "Clairvoyant Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069508
+    },
+    {
       "name": "Clairvoyant Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -6661,6 +7053,13 @@
       "id": 81064627
     },
     {
+      "name": "Cloning Vats EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069509
+    },
+    {
       "name": "Cloning Vats Improved Revenue I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -6668,11 +7067,25 @@
       "id": 81067787
     },
     {
+      "name": "Cloning Vats Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069510
+    },
+    {
       "name": "Cloning Vats Structure Capacity I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064628
+    },
+    {
+      "name": "Cloning Vats Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069511
     },
     {
       "name": "Col. Krukov Access",
@@ -7004,6 +7417,13 @@
       "id": 81064663
     },
     {
+      "name": "Colossus Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069512
+    },
+    {
       "name": "Colossus Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -7123,6 +7543,13 @@
       "id": 81064676
     },
     {
+      "name": "Condor Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069513
+    },
+    {
       "name": "Condor Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -7235,6 +7662,13 @@
       "id": 81067792
     },
     {
+      "name": "Crazy Ivan Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069514
+    },
+    {
       "name": "Crazy Ivan Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -7338,6 +7772,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81068095
+    },
+    {
+      "name": "Cryocopter Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069515
     },
     {
       "name": "Cryocopter Rapid Regeneration I",
@@ -7445,13 +7886,6 @@
       "id": 81064700
     },
     {
-      "name": "Cryomines Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069426
-    },
-    {
       "name": "Cryomines Recon Package I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -7471,6 +7905,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064703
+    },
+    {
+      "name": "Cryomines Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069516
     },
     {
       "name": "Cryoshot Power",
@@ -7634,13 +8075,6 @@
       "id": 81067846
     },
     {
-      "name": "Cyborg Commando Sensor Suite I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81067847
-    },
-    {
       "name": "Cyborg Commando Stealth Systems I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -7730,6 +8164,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064720
+    },
+    {
+      "name": "Cyborg Vanguard Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069517
     },
     {
       "name": "Cyborg Vanguard Rapid Regeneration I",
@@ -7849,6 +8290,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064733
+    },
+    {
+      "name": "Cyclops Walker Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069518
     },
     {
       "name": "Cyclops Walker Rapid Regeneration I",
@@ -8026,6 +8474,13 @@
       "id": 81069252
     },
     {
+      "name": "Demolition Truck Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069519
+    },
+    {
       "name": "Demolition Truck Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -8152,6 +8607,13 @@
       "id": 81064768
     },
     {
+      "name": "Desolator Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069520
+    },
+    {
       "name": "Desolator Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -8250,6 +8712,13 @@
       "id": 81067853
     },
     {
+      "name": "Disruptor EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069521
+    },
+    {
       "name": "Disruptor Power",
       "classification": "progression",
       "category": "power_unlocks",
@@ -8269,6 +8738,13 @@
       "category": "power_buffs",
       "repeatable": true,
       "id": 81064780
+    },
+    {
+      "name": "Disruptor Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069522
     },
     {
       "name": "Disruptor Rapid Regeneration I",
@@ -8311,6 +8787,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067858
+    },
+    {
+      "name": "Disruptor Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069523
     },
     {
       "name": "Disruptor Veteran Training I",
@@ -8367,13 +8850,6 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064785
-    },
-    {
-      "name": "Diverbee Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069254
     },
     {
       "name": "Diverbee Optics I",
@@ -8439,6 +8915,13 @@
       "id": 81064792
     },
     {
+      "name": "Diverbee Prototype Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069524
+    },
+    {
       "name": "Diverbee Prototype Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -8486,6 +8969,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81068605
+    },
+    {
+      "name": "Diverbee Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069525
     },
     {
       "name": "Diverbee Rapid Regeneration I",
@@ -8572,18 +9062,18 @@
       "id": 81064807
     },
     {
-      "name": "Dolphin Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069256
-    },
-    {
       "name": "Dolphin Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064808
+    },
+    {
+      "name": "Dolphin Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069526
     },
     {
       "name": "Dolphin Rapid Regeneration I",
@@ -8803,6 +9293,13 @@
       "id": 81064831
     },
     {
+      "name": "Dragonfly Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069527
+    },
+    {
       "name": "Dragonfly Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -8950,6 +9447,13 @@
       "id": 81067738
     },
     {
+      "name": "Drakuv Prison Vehicle Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069528
+    },
+    {
       "name": "Drakuv Prison Vehicle Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -9062,6 +9566,13 @@
       "id": 81064846
     },
     {
+      "name": "Driller APC Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069529
+    },
+    {
       "name": "Driller APC Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -9153,18 +9664,18 @@
       "id": 81064856
     },
     {
-      "name": "Dunerider Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069259
-    },
-    {
       "name": "Dunerider Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064857
+    },
+    {
+      "name": "Dunerider Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069530
     },
     {
       "name": "Dunerider Rapid Regeneration I",
@@ -9286,6 +9797,13 @@
       "id": 81064870
     },
     {
+      "name": "Dustdevil Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069531
+    },
+    {
       "name": "Dustdevil Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -9391,6 +9909,13 @@
       "id": 81064881
     },
     {
+      "name": "Dybbuk-Attacker Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069532
+    },
+    {
       "name": "Dybbuk-Attacker Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -9489,11 +10014,11 @@
       "id": 81064892
     },
     {
-      "name": "Dybbuk-Evolver Necromancy I",
+      "name": "Dybbuk-Evolver Psychic Resistance I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
-      "id": 81069261
+      "id": 81069533
     },
     {
       "name": "Dybbuk-Evolver Rapid Regeneration I",
@@ -9592,6 +10117,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064903
+    },
+    {
+      "name": "Dybbuk-Seizer Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069534
     },
     {
       "name": "Dybbuk-Seizer Rapid Regeneration I",
@@ -9755,6 +10287,13 @@
       "id": 81064923
     },
     {
+      "name": "EMP Mines Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069535
+    },
+    {
       "name": "Elite Reserves Power",
       "classification": "progression",
       "category": "power_unlocks",
@@ -9846,18 +10385,18 @@
       "id": 81064935
     },
     {
-      "name": "Enterprise Aircraft Carrier Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069263
-    },
-    {
       "name": "Enterprise Aircraft Carrier Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064936
+    },
+    {
+      "name": "Enterprise Aircraft Carrier Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069536
     },
     {
       "name": "Enterprise Aircraft Carrier Rapid Regeneration I",
@@ -9986,6 +10525,13 @@
       "id": 81064949
     },
     {
+      "name": "Epsilon Adept Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069537
+    },
+    {
       "name": "Epsilon Adept Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -10070,6 +10616,13 @@
       "id": 81064958
     },
     {
+      "name": "Epsilon Antares Battery EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069538
+    },
+    {
       "name": "Epsilon Antares Battery Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -10084,18 +10637,18 @@
       "id": 81064960
     },
     {
-      "name": "Epsilon Antares Battery Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069428
-    },
-    {
       "name": "Epsilon Antares Battery Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064961
+    },
+    {
+      "name": "Epsilon Antares Battery Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069539
     },
     {
       "name": "Epsilon Antares Battery Rapid Regeneration I",
@@ -10140,6 +10693,13 @@
       "id": 81064966
     },
     {
+      "name": "Epsilon Antares Battery Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069540
+    },
+    {
       "name": "Epsilon Antares Battery Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -10175,11 +10735,25 @@
       "id": 81064971
     },
     {
+      "name": "Epsilon Chimera Core EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069541
+    },
+    {
       "name": "Epsilon Chimera Core Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064972
+    },
+    {
+      "name": "Epsilon Chimera Core Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069542
     },
     {
       "name": "Epsilon Chimera Core Rapid Regeneration I",
@@ -10222,6 +10796,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064977
+    },
+    {
+      "name": "Epsilon Chimera Core Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069543
     },
     {
       "name": "Epsilon Cosmonaut Access",
@@ -10278,6 +10859,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81064983
+    },
+    {
+      "name": "Epsilon Cosmonaut Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069544
     },
     {
       "name": "Epsilon Cosmonaut Rapid Regeneration I",
@@ -10420,6 +11008,13 @@
       "id": 81064997
     },
     {
+      "name": "Epsilon Elite Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069545
+    },
+    {
       "name": "Epsilon Elite Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -10483,11 +11078,39 @@
       "id": 81065003
     },
     {
+      "name": "Epsilon Engineer EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069546
+    },
+    {
+      "name": "Epsilon Engineer Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069547
+    },
+    {
       "name": "Epsilon Engineer Stealth Systems I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065004
+    },
+    {
+      "name": "Epsilon Engineer Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069548
+    },
+    {
+      "name": "Epsilon Engineer Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069549
     },
     {
       "name": "Epsilon Gatling Cannon Access",
@@ -10509,6 +11132,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065007
+    },
+    {
+      "name": "Epsilon Gatling Cannon EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069550
     },
     {
       "name": "Epsilon Gatling Cannon Firepower I",
@@ -10537,6 +11167,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065010
+    },
+    {
+      "name": "Epsilon Gatling Cannon Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069551
     },
     {
       "name": "Epsilon Gatling Cannon Rapid Regeneration I",
@@ -10579,6 +11216,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065015
+    },
+    {
+      "name": "Epsilon Gatling Cannon Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069552
     },
     {
       "name": "Epsilon Gatling Cannon Veteran Training I",
@@ -10630,13 +11274,6 @@
       "id": 81065022
     },
     {
-      "name": "Epsilon Genomines Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069430
-    },
-    {
       "name": "Epsilon Genomines Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -10672,6 +11309,13 @@
       "id": 81065026
     },
     {
+      "name": "Epsilon Genomines Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069553
+    },
+    {
       "name": "Epsilon Inferno Tower Access",
       "classification": "progression",
       "category": "unit_unlocks",
@@ -10693,6 +11337,13 @@
       "id": 81065029
     },
     {
+      "name": "Epsilon Inferno Tower EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069554
+    },
+    {
       "name": "Epsilon Inferno Tower Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -10707,18 +11358,18 @@
       "id": 81065031
     },
     {
-      "name": "Epsilon Inferno Tower Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069431
-    },
-    {
       "name": "Epsilon Inferno Tower Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065032
+    },
+    {
+      "name": "Epsilon Inferno Tower Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069555
     },
     {
       "name": "Epsilon Inferno Tower Rapid Regeneration I",
@@ -10763,6 +11414,13 @@
       "id": 81065037
     },
     {
+      "name": "Epsilon Inferno Tower Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069556
+    },
+    {
       "name": "Epsilon Inferno Tower Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -10782,6 +11440,20 @@
       "category": "unit_unlocks",
       "repeatable": false,
       "id": 81068068
+    },
+    {
+      "name": "Epsilon MCV EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069557
+    },
+    {
+      "name": "Epsilon MCV Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069558
     },
     {
       "name": "Epsilon Mind Reader Access",
@@ -10805,11 +11477,25 @@
       "id": 81065042
     },
     {
+      "name": "Epsilon Mind Reader EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069559
+    },
+    {
       "name": "Epsilon Mind Reader Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065043
+    },
+    {
+      "name": "Epsilon Mind Reader Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069560
     },
     {
       "name": "Epsilon Mind Reader Rapid Regeneration I",
@@ -10852,6 +11538,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065048
+    },
+    {
+      "name": "Epsilon Mind Reader Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069561
     },
     {
       "name": "Epsilon Spook Access",
@@ -10908,6 +11601,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065054
+    },
+    {
+      "name": "Epsilon Spook Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069562
     },
     {
       "name": "Epsilon Spook Rapid Regeneration I",
@@ -11008,6 +11708,13 @@
       "id": 81065065
     },
     {
+      "name": "Epsilon Tank Bunker Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069563
+    },
+    {
       "name": "Epsilon Tank Bunker Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -11050,6 +11757,13 @@
       "id": 81065070
     },
     {
+      "name": "Epsilon Tank Bunker Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069564
+    },
+    {
       "name": "Epsilon War Rig Access",
       "classification": "progression",
       "category": "unit_unlocks",
@@ -11071,11 +11785,25 @@
       "id": 81065073
     },
     {
+      "name": "Epsilon War Rig EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069565
+    },
+    {
       "name": "Epsilon War Rig Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065074
+    },
+    {
+      "name": "Epsilon War Rig Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069566
     },
     {
       "name": "Epsilon War Rig Rapid Regeneration I",
@@ -11125,6 +11853,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81068118
+    },
+    {
+      "name": "Epsilon War Rig Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069567
     },
     {
       "name": "Eradicator Access",
@@ -11195,6 +11930,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065087
+    },
+    {
+      "name": "Eradicator Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069568
     },
     {
       "name": "Eradicator Rapid Regeneration I",
@@ -11316,13 +12058,6 @@
       "id": 81065101
     },
     {
-      "name": "Eureka Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069269
-    },
-    {
       "name": "Eureka Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -11433,6 +12168,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065114
+    },
+    {
+      "name": "Field Medic Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069569
     },
     {
       "name": "Field Medic Rapid Regeneration I",
@@ -11764,6 +12506,13 @@
       "id": 81067861
     },
     {
+      "name": "Flame Tower EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069570
+    },
+    {
       "name": "Flame Tower Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -11806,6 +12555,13 @@
       "id": 81065149
     },
     {
+      "name": "Flame Tower Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069571
+    },
+    {
       "name": "Flame Tower Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -11846,6 +12602,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067868
+    },
+    {
+      "name": "Flame Tower Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069572
     },
     {
       "name": "Flame Tower Veteran Training I",
@@ -11953,13 +12716,6 @@
       "id": 81068062
     },
     {
-      "name": "Flint Westwood Sensor Suite I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81068063
-    },
-    {
       "name": "Flint Westwood Stealth Systems I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12002,6 +12758,27 @@
       "id": 81065150
     },
     {
+      "name": "Foehn Blast Trench Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069573
+    },
+    {
+      "name": "Foehn Engineer EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069574
+    },
+    {
+      "name": "Foehn Engineer Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069575
+    },
+    {
       "name": "Foehn Engineer Stealth Systems I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12009,11 +12786,39 @@
       "id": 81065151
     },
     {
+      "name": "Foehn Engineer Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069576
+    },
+    {
+      "name": "Foehn Engineer Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069577
+    },
+    {
       "name": "Foehn MCV Access",
       "classification": "progression",
       "category": "unit_unlocks",
       "repeatable": false,
       "id": 81068069
+    },
+    {
+      "name": "Foehn MCV EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069578
+    },
+    {
+      "name": "Foehn MCV Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069579
     },
     {
       "name": "Foehn Nanocoat Regulator Access",
@@ -12037,11 +12842,25 @@
       "id": 81065154
     },
     {
+      "name": "Foehn Nanocoat Regulator EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069580
+    },
+    {
       "name": "Foehn Nanocoat Regulator Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065155
+    },
+    {
+      "name": "Foehn Nanocoat Regulator Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069581
     },
     {
       "name": "Foehn Nanocoat Regulator Rapid Regeneration I",
@@ -12086,6 +12905,13 @@
       "id": 81065160
     },
     {
+      "name": "Foehn Nanocoat Regulator Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069582
+    },
+    {
       "name": "Foehn Neutralizer Access",
       "classification": "progression",
       "category": "unit_unlocks",
@@ -12107,6 +12933,13 @@
       "id": 81065163
     },
     {
+      "name": "Foehn Neutralizer EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069583
+    },
+    {
       "name": "Foehn Neutralizer Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12121,18 +12954,18 @@
       "id": 81065165
     },
     {
-      "name": "Foehn Neutralizer Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069433
-    },
-    {
       "name": "Foehn Neutralizer Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065166
+    },
+    {
+      "name": "Foehn Neutralizer Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069584
     },
     {
       "name": "Foehn Neutralizer Rapid Regeneration I",
@@ -12177,6 +13010,13 @@
       "id": 81065171
     },
     {
+      "name": "Foehn Neutralizer Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069585
+    },
+    {
       "name": "Foehn Neutralizer Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12205,6 +13045,13 @@
       "id": 81065175
     },
     {
+      "name": "Foehn Railgun Tower EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069586
+    },
+    {
       "name": "Foehn Railgun Tower Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12219,18 +13066,18 @@
       "id": 81065177
     },
     {
-      "name": "Foehn Railgun Tower Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069434
-    },
-    {
       "name": "Foehn Railgun Tower Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065178
+    },
+    {
+      "name": "Foehn Railgun Tower Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069587
     },
     {
       "name": "Foehn Railgun Tower Rapid Regeneration I",
@@ -12275,6 +13122,13 @@
       "id": 81065183
     },
     {
+      "name": "Foehn Railgun Tower Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069588
+    },
+    {
       "name": "Foehn Railgun Tower Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12310,6 +13164,13 @@
       "id": 81065188
     },
     {
+      "name": "Foehn Shrike Nest EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069589
+    },
+    {
       "name": "Foehn Shrike Nest Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12322,6 +13183,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81068125
+    },
+    {
+      "name": "Foehn Shrike Nest Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069590
     },
     {
       "name": "Foehn Shrike Nest Rapid Regeneration I",
@@ -12366,6 +13234,13 @@
       "id": 81065194
     },
     {
+      "name": "Foehn Shrike Nest Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069591
+    },
+    {
       "name": "Foehn Shrike Nest Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12394,11 +13269,25 @@
       "id": 81065198
     },
     {
+      "name": "Foehn Signal Inhibitor EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069592
+    },
+    {
       "name": "Foehn Signal Inhibitor Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065199
+    },
+    {
+      "name": "Foehn Signal Inhibitor Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069593
     },
     {
       "name": "Foehn Signal Inhibitor Rapid Regeneration I",
@@ -12450,6 +13339,13 @@
       "id": 81068119
     },
     {
+      "name": "Foehn Signal Inhibitor Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069594
+    },
+    {
       "name": "Foehn Sonic Emitter Access",
       "classification": "progression",
       "category": "unit_unlocks",
@@ -12471,6 +13367,13 @@
       "id": 81065207
     },
     {
+      "name": "Foehn Sonic Emitter EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069595
+    },
+    {
       "name": "Foehn Sonic Emitter Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12485,18 +13388,18 @@
       "id": 81065209
     },
     {
-      "name": "Foehn Sonic Emitter Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069435
-    },
-    {
       "name": "Foehn Sonic Emitter Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065210
+    },
+    {
+      "name": "Foehn Sonic Emitter Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069596
     },
     {
       "name": "Foehn Sonic Emitter Rapid Regeneration I",
@@ -12541,6 +13444,13 @@
       "id": 81065215
     },
     {
+      "name": "Foehn Sonic Emitter Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069597
+    },
+    {
       "name": "Foehn Sonic Emitter Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12576,6 +13486,13 @@
       "id": 81065220
     },
     {
+      "name": "Foehn Stun Grid EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069598
+    },
+    {
       "name": "Foehn Stun Grid Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12595,6 +13512,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065223
+    },
+    {
+      "name": "Foehn Stun Grid Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069599
     },
     {
       "name": "Foehn Turmoil Grid Access",
@@ -12618,6 +13542,13 @@
       "id": 81065226
     },
     {
+      "name": "Foehn Turmoil Grid EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069600
+    },
+    {
       "name": "Foehn Turmoil Grid Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12637,6 +13568,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065229
+    },
+    {
+      "name": "Foehn Turmoil Grid Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069601
     },
     {
       "name": "Force Shield Power",
@@ -12730,6 +13668,13 @@
       "id": 81065240
     },
     {
+      "name": "Foxtrot Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069602
+    },
+    {
       "name": "Foxtrot Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -12812,6 +13757,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065249
+    },
+    {
+      "name": "Fury Drone Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069603
     },
     {
       "name": "Fury Drone Rapid Regeneration I",
@@ -12926,6 +13878,13 @@
       "id": 81065261
     },
     {
+      "name": "Future Tank Alpha Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069604
+    },
+    {
       "name": "Future Tank Alpha Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -13024,18 +13983,18 @@
       "id": 81065272
     },
     {
-      "name": "Future Tank X-0 Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069275
-    },
-    {
       "name": "Future Tank X-0 Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065273
+    },
+    {
+      "name": "Future Tank X-0 Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069605
     },
     {
       "name": "Future Tank X-0 Rapid Regeneration I",
@@ -13318,13 +14277,6 @@
       "id": 81065298
     },
     {
-      "name": "Ganzir Defender Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069276
-    },
-    {
       "name": "Ganzir Defender Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -13577,13 +14529,6 @@
       "id": 81067876
     },
     {
-      "name": "Gehenna Platform (Earthrise) Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069278
-    },
-    {
       "name": "Gehenna Platform (Earthrise) Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -13696,18 +14641,18 @@
       "id": 81065325
     },
     {
-      "name": "Gehenna Platform Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069279
-    },
-    {
       "name": "Gehenna Platform Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065326
+    },
+    {
+      "name": "Gehenna Platform Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069606
     },
     {
       "name": "Gehenna Platform Rapid Regeneration I",
@@ -13836,18 +14781,18 @@
       "id": 81067891
     },
     {
-      "name": "Gene Boss Brute Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069280
-    },
-    {
       "name": "Gene Boss Brute Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067892
+    },
+    {
+      "name": "Gene Boss Brute Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069607
     },
     {
       "name": "Gene Boss Brute Rapid Regeneration I",
@@ -13869,13 +14814,6 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067894
-    },
-    {
-      "name": "Gene Boss Brute Sensor Suite I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81067895
     },
     {
       "name": "Gene Boss Brute Stealth Systems I",
@@ -14235,6 +15173,13 @@
       "id": 81065357
     },
     {
+      "name": "Gharial Prototype Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069608
+    },
+    {
       "name": "Gharial Prototype Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -14289,6 +15234,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065363
+    },
+    {
+      "name": "Gharial Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069609
     },
     {
       "name": "Gharial Rapid Regeneration I",
@@ -14347,11 +15299,32 @@
       "id": 81065369
     },
     {
+      "name": "Ghost Miner EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069610
+    },
+    {
       "name": "Ghost Miner Expanded Ore Storage I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067799
+    },
+    {
+      "name": "Ghost Miner Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069611
+    },
+    {
+      "name": "Ghost Miner Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069612
     },
     {
       "name": "Giant Squid Access",
@@ -14408,6 +15381,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065376
+    },
+    {
+      "name": "Giant Squid Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069613
     },
     {
       "name": "Giant Squid Rapid Regeneration I",
@@ -14513,6 +15493,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065387
+    },
+    {
+      "name": "Giantsbane Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069614
     },
     {
       "name": "Giantsbane Rapid Regeneration I",
@@ -14662,6 +15649,13 @@
       "id": 81065404
     },
     {
+      "name": "Gravitron Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069615
+    },
+    {
       "name": "Gravitron Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -14807,6 +15801,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065421
+    },
+    {
+      "name": "Grumble Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069616
     },
     {
       "name": "Grumble Rapid Regeneration I",
@@ -15061,6 +16062,13 @@
       "id": 81065447
     },
     {
+      "name": "Gyrocopter Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069617
+    },
+    {
       "name": "Gyrocopter Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -15173,18 +16181,18 @@
       "id": 81065459
     },
     {
-      "name": "Hailstorm Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069290
-    },
-    {
       "name": "Hailstorm Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065460
+    },
+    {
+      "name": "Hailstorm Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069618
     },
     {
       "name": "Hailstorm Rapid Regeneration I",
@@ -15446,18 +16454,18 @@
       "id": 81065489
     },
     {
-      "name": "Hands of Ereshkigal Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069292
-    },
-    {
       "name": "Hands of Ereshkigal Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065490
+    },
+    {
+      "name": "Hands of Ereshkigal Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069619
     },
     {
       "name": "Hands of Ereshkigal Rapid Regeneration I",
@@ -15607,6 +16615,13 @@
       "id": 81065507
     },
     {
+      "name": "Harrier Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069620
+    },
+    {
       "name": "Harrier Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -15689,6 +16704,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065516
+    },
+    {
+      "name": "Hazequad Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069621
     },
     {
       "name": "Hazequad Rapid Regeneration I",
@@ -15796,6 +16818,13 @@
       "id": 81068082
     },
     {
+      "name": "Heavy Trooper Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069622
+    },
+    {
       "name": "Heavy Trooper Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -15899,6 +16928,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065524
+    },
+    {
+      "name": "Hijacker Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069623
     },
     {
       "name": "Hijacker Rapid Regeneration I",
@@ -16048,6 +17084,13 @@
       "id": 81065540
     },
     {
+      "name": "Horizon Destroyer Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069624
+    },
+    {
       "name": "Horizon Destroyer Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -16153,6 +17196,13 @@
       "id": 81065552
     },
     {
+      "name": "Hovracoon Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069625
+    },
+    {
       "name": "Hovracoon Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -16249,6 +17299,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065563
+    },
+    {
+      "name": "Hummingbird Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069626
     },
     {
       "name": "Hummingbird Rapid Regeneration I",
@@ -16454,6 +17511,13 @@
       "id": 81067916
     },
     {
+      "name": "Hydra Cannon EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069627
+    },
+    {
       "name": "Hydra Cannon Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -16480,6 +17544,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067919
+    },
+    {
+      "name": "Hydra Cannon Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069628
     },
     {
       "name": "Hydra Cannon Rapid Regeneration I",
@@ -16524,6 +17595,13 @@
       "id": 81067924
     },
     {
+      "name": "Hydra Cannon Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069629
+    },
+    {
       "name": "Hydra Cannon Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -16559,6 +17637,13 @@
       "id": 81065584
     },
     {
+      "name": "Hyperion EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069630
+    },
+    {
       "name": "Hyperion Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -16573,18 +17658,18 @@
       "id": 81065586
     },
     {
-      "name": "Hyperion Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069437
-    },
-    {
       "name": "Hyperion Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065587
+    },
+    {
+      "name": "Hyperion Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069631
     },
     {
       "name": "Hyperion Rapid Regeneration I",
@@ -16636,6 +17721,13 @@
       "id": 81068120
     },
     {
+      "name": "Hyperion Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069632
+    },
+    {
       "name": "Hyperion Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -16657,6 +17749,13 @@
       "id": 81065595
     },
     {
+      "name": "Industrial Plant EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069633
+    },
+    {
       "name": "Industrial Plant Improved Revenue I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -16664,11 +17763,25 @@
       "id": 81067800
     },
     {
+      "name": "Industrial Plant Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069634
+    },
+    {
       "name": "Industrial Plant Structure Capacity I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065596
+    },
+    {
+      "name": "Industrial Plant Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069635
     },
     {
       "name": "Infector Tank Access",
@@ -16711,6 +17824,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065601
+    },
+    {
+      "name": "Infector Tank Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069636
     },
     {
       "name": "Infector Tank Rapid Regeneration I",
@@ -16802,6 +17922,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065611
+    },
+    {
+      "name": "Infiltrator Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069637
     },
     {
       "name": "Infiltrator Rapid Regeneration I",
@@ -16907,13 +18034,6 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065622
-    },
-    {
-      "name": "Initiate Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069297
     },
     {
       "name": "Initiate Optics I",
@@ -17077,6 +18197,13 @@
       "id": 81065639
     },
     {
+      "name": "Invader Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069638
+    },
+    {
       "name": "Invader Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -17210,18 +18337,18 @@
       "id": 81065655
     },
     {
-      "name": "Iron Dragon Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069299
-    },
-    {
       "name": "Iron Dragon Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065656
+    },
+    {
+      "name": "Iron Dragon Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069639
     },
     {
       "name": "Iron Dragon Rapid Regeneration I",
@@ -17413,6 +18540,13 @@
       "id": 81065679
     },
     {
+      "name": "Irritator Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069640
+    },
+    {
       "name": "Irritator Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -17516,6 +18650,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81069301
+    },
+    {
+      "name": "Ivan Biker Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069641
     },
     {
       "name": "Ivan Biker Rapid Regeneration I",
@@ -17630,6 +18771,13 @@
       "id": 81069302
     },
     {
+      "name": "Ivan Cadet Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069642
+    },
+    {
       "name": "Ivan Cadet Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -17742,13 +18890,6 @@
       "id": 81065691
     },
     {
-      "name": "Jackal Racer Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069303
-    },
-    {
       "name": "Jackal Racer Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -17805,18 +18946,18 @@
       "id": 81065698
     },
     {
-      "name": "Jackal Racer Prototype Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069304
-    },
-    {
       "name": "Jackal Racer Prototype Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065699
+    },
+    {
+      "name": "Jackal Racer Prototype Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069643
     },
     {
       "name": "Jackal Racer Prototype Rapid Regeneration I",
@@ -17880,6 +19021,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065706
+    },
+    {
+      "name": "Jackal Racer Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069644
     },
     {
       "name": "Jackal Racer Rapid Regeneration I",
@@ -18008,6 +19156,13 @@
       "id": 81065720
     },
     {
+      "name": "Jaguar Battle Tank Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069645
+    },
+    {
       "name": "Jaguar Battle Tank Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -18132,6 +19287,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065734
+    },
+    {
+      "name": "Kappa Hover Tank Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069646
     },
     {
       "name": "Kappa Hover Tank Rapid Regeneration I",
@@ -18321,6 +19483,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81069307
+    },
+    {
+      "name": "Kirov Airship Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069647
     },
     {
       "name": "Kirov Airship Rapid Regeneration I",
@@ -18708,6 +19877,13 @@
       "id": 81065801
     },
     {
+      "name": "Kuznetsov Dreadnought Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069648
+    },
+    {
       "name": "Kuznetsov Dreadnought Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -18806,18 +19982,18 @@
       "id": 81065812
     },
     {
-      "name": "Lancer Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069311
-    },
-    {
       "name": "Lancer Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065813
+    },
+    {
+      "name": "Lancer Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069649
     },
     {
       "name": "Lancer Rapid Regeneration I",
@@ -19072,18 +20248,18 @@
       "id": 81065840
     },
     {
-      "name": "Leviathan Helicarrier Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069313
-    },
-    {
       "name": "Leviathan Helicarrier Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065841
+    },
+    {
+      "name": "Leviathan Helicarrier Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069650
     },
     {
       "name": "Leviathan Helicarrier Rapid Regeneration I",
@@ -19408,6 +20584,13 @@
       "id": 81065879
     },
     {
+      "name": "Lionheart Bomber Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069651
+    },
+    {
       "name": "Lionheart Bomber Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -19541,6 +20724,13 @@
       "id": 81065896
     },
     {
+      "name": "M.A.D. Mine Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069652
+    },
+    {
       "name": "M.A.D.M.A.N. Access",
       "classification": "progression",
       "category": "unit_unlocks",
@@ -19581,13 +20771,6 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065901
-    },
-    {
-      "name": "M.A.D.M.A.N. Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069316
     },
     {
       "name": "M.A.D.M.A.N. Rapid Regeneration I",
@@ -19714,6 +20897,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065915
+    },
+    {
+      "name": "Magnetron Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069653
     },
     {
       "name": "Magnetron Rapid Regeneration I",
@@ -19968,6 +21158,13 @@
       "id": 81065944
     },
     {
+      "name": "Mandjet Transport Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069654
+    },
+    {
       "name": "Mandjet Transport Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -20078,6 +21275,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065956
+    },
+    {
+      "name": "Mantis Scrap Tank Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069655
     },
     {
       "name": "Mantis Scrap Tank Rapid Regeneration I",
@@ -20192,18 +21396,18 @@
       "id": 81065969
     },
     {
-      "name": "Marauder Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069320
-    },
-    {
       "name": "Marauder Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81065970
+    },
+    {
+      "name": "Marauder Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069656
     },
     {
       "name": "Marauder Rapid Regeneration I",
@@ -20325,6 +21529,13 @@
       "id": 81065983
     },
     {
+      "name": "Mastermind Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069657
+    },
+    {
       "name": "Mastermind Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -20430,13 +21641,6 @@
       "id": 81065995
     },
     {
-      "name": "Mastodon Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069322
-    },
-    {
       "name": "Mastodon Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -20507,6 +21711,13 @@
       "id": 81066003
     },
     {
+      "name": "Mastodon Prototype Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069658
+    },
+    {
       "name": "Mastodon Prototype Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -20561,6 +21772,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066009
+    },
+    {
+      "name": "Mastodon Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069659
     },
     {
       "name": "Mastodon Rapid Regeneration I",
@@ -20717,6 +21935,13 @@
       "id": 81066025
     },
     {
+      "name": "Megalodon Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069660
+    },
+    {
       "name": "Megalodon Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -20808,11 +22033,32 @@
       "id": 81066034
     },
     {
+      "name": "Minermite EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069661
+    },
+    {
       "name": "Minermite Expanded Ore Storage I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067801
+    },
+    {
+      "name": "Minermite Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069662
+    },
+    {
+      "name": "Minermite Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069663
     },
     {
       "name": "Mirage Tank Access",
@@ -20864,18 +22110,18 @@
       "id": 81066040
     },
     {
-      "name": "Mirage Tank Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069325
-    },
-    {
       "name": "Mirage Tank Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066041
+    },
+    {
+      "name": "Mirage Tank Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069664
     },
     {
       "name": "Mirage Tank Rapid Regeneration I",
@@ -21002,6 +22248,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067964
+    },
+    {
+      "name": "Mobile Grinder Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069665
     },
     {
       "name": "Mobile Grinder Rapid Regeneration I",
@@ -21263,6 +22516,13 @@
       "id": 81066074
     },
     {
+      "name": "Mortar Quad Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069666
+    },
+    {
       "name": "Mortar Quad Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -21380,6 +22640,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81069328
+    },
+    {
+      "name": "Mosquito Demoboat Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069667
     },
     {
       "name": "Mosquito Demoboat Rapid Regeneration I",
@@ -21578,6 +22845,13 @@
       "id": 81066109
     },
     {
+      "name": "Nautilus Magnetic Sub Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069668
+    },
+    {
       "name": "Nautilus Magnetic Sub Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -21711,6 +22985,13 @@
       "id": 81066124
     },
     {
+      "name": "Navy SEAL Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069669
+    },
+    {
       "name": "Navy SEAL Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -21823,18 +23104,18 @@
       "id": 81066136
     },
     {
-      "name": "Neonwasp Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069331
-    },
-    {
       "name": "Neonwasp Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066137
+    },
+    {
+      "name": "Neonwasp Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069670
     },
     {
       "name": "Neonwasp Rapid Regeneration I",
@@ -22131,6 +23412,13 @@
       "id": 81066169
     },
     {
+      "name": "Nuwa Cannon Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069671
+    },
+    {
       "name": "Nuwa Cannon Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -22250,6 +23538,13 @@
       "id": 81066182
     },
     {
+      "name": "Old Artillery Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069672
+    },
+    {
       "name": "Old Artillery Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -22367,6 +23662,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81069335
+    },
+    {
+      "name": "Old Demo Truck Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069673
     },
     {
       "name": "Old Demo Truck Rapid Regeneration I",
@@ -22495,6 +23797,13 @@
       "id": 81066210
     },
     {
+      "name": "Old Heavy Tank Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069674
+    },
+    {
       "name": "Old Heavy Tank Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -22621,6 +23930,13 @@
       "id": 81066224
     },
     {
+      "name": "Old Longbow Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069675
+    },
+    {
       "name": "Old Longbow Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -22738,6 +24054,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066237
+    },
+    {
+      "name": "Old M.A.D. Tank Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069676
     },
     {
       "name": "Old M.A.D. Tank Rapid Regeneration I",
@@ -22859,6 +24182,13 @@
       "id": 81066251
     },
     {
+      "name": "Old Mammoth Tank Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069677
+    },
+    {
       "name": "Old Mammoth Tank Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -22978,6 +24308,13 @@
       "id": 81066264
     },
     {
+      "name": "Old Ranger Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069678
+    },
+    {
       "name": "Old Ranger Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -23081,6 +24418,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066276
+    },
+    {
+      "name": "Old V2 Launcher Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069679
     },
     {
       "name": "Old V2 Launcher Rapid Regeneration I",
@@ -23209,6 +24553,13 @@
       "id": 81068114
     },
     {
+      "name": "Opus Custom Tank Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069680
+    },
+    {
       "name": "Opus Custom Tank Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -23314,6 +24665,13 @@
       "id": 81066298
     },
     {
+      "name": "Orcinus Waveshaper Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069681
+    },
+    {
       "name": "Orcinus Waveshaper Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -23370,6 +24728,13 @@
       "id": 81066304
     },
     {
+      "name": "Ore Purifier EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069682
+    },
+    {
       "name": "Ore Purifier Improved Revenue I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -23377,11 +24742,25 @@
       "id": 81067802
     },
     {
+      "name": "Ore Purifier Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069683
+    },
+    {
       "name": "Ore Purifier Structure Capacity I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066305
+    },
+    {
+      "name": "Ore Purifier Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069684
     },
     {
       "name": "Overcharge Power",
@@ -23473,6 +24852,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066316
+    },
+    {
+      "name": "Oxidizer Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069685
     },
     {
       "name": "Oxidizer Rapid Regeneration I",
@@ -23641,6 +25027,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066336
+    },
+    {
+      "name": "Paladin Tank Hunter Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069686
     },
     {
       "name": "Paladin Tank Hunter Rapid Regeneration I",
@@ -23888,6 +25281,13 @@
       "id": 81066363
     },
     {
+      "name": "Perun Flagship Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069687
+    },
+    {
       "name": "Perun Flagship Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -24014,6 +25414,13 @@
       "id": 81066377
     },
     {
+      "name": "Phantasm MLRS Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069688
+    },
+    {
       "name": "Phantasm MLRS Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -24133,6 +25540,13 @@
       "id": 81066390
     },
     {
+      "name": "Piranha Minisub Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069689
+    },
+    {
       "name": "Piranha Minisub Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -24231,18 +25645,18 @@
       "id": 81066400
     },
     {
-      "name": "Plague Splatter Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069347
-    },
-    {
       "name": "Plague Splatter Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81068106
+    },
+    {
+      "name": "Plague Splatter Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069690
     },
     {
       "name": "Plague Splatter Rapid Regeneration I",
@@ -24329,6 +25743,13 @@
       "id": 81066409
     },
     {
+      "name": "Plasmerizer EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069691
+    },
+    {
       "name": "Plasmerizer Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -24343,18 +25764,18 @@
       "id": 81066410
     },
     {
-      "name": "Plasmerizer Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069438
-    },
-    {
       "name": "Plasmerizer Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81068100
+    },
+    {
+      "name": "Plasmerizer Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069692
     },
     {
       "name": "Plasmerizer Rapid Regeneration I",
@@ -24404,6 +25825,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81068121
+    },
+    {
+      "name": "Plasmerizer Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069693
     },
     {
       "name": "Plasmerizer Veteran Training I",
@@ -24462,18 +25890,18 @@
       "id": 81066421
     },
     {
-      "name": "Prism Tank Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069348
-    },
-    {
       "name": "Prism Tank Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81068102
+    },
+    {
+      "name": "Prism Tank Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069694
     },
     {
       "name": "Prism Tank Rapid Regeneration I",
@@ -24567,11 +25995,25 @@
       "id": 81066430
     },
     {
+      "name": "PsiCorps Psychic Tower EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069695
+    },
+    {
       "name": "PsiCorps Psychic Tower Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066431
+    },
+    {
+      "name": "PsiCorps Psychic Tower Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069696
     },
     {
       "name": "PsiCorps Psychic Tower Rapid Regeneration I",
@@ -24614,6 +26056,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066436
+    },
+    {
+      "name": "PsiCorps Psychic Tower Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069697
     },
     {
       "name": "PsiCorps Psychic Tower Veteran Training I",
@@ -24686,18 +26135,18 @@
       "id": 81067978
     },
     {
-      "name": "Psychic Boss Brute Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069349
-    },
-    {
       "name": "Psychic Boss Brute Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067979
+    },
+    {
+      "name": "Psychic Boss Brute Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069698
     },
     {
       "name": "Psychic Boss Brute Rapid Regeneration I",
@@ -24826,11 +26275,25 @@
       "id": 81066447
     },
     {
+      "name": "Psychic Sensor EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069699
+    },
+    {
       "name": "Psychic Sensor Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066448
+    },
+    {
+      "name": "Psychic Sensor Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069700
     },
     {
       "name": "Psychic Sensor Rapid Regeneration I",
@@ -24875,6 +26338,13 @@
       "id": 81066453
     },
     {
+      "name": "Psychic Sensor Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069701
+    },
+    {
       "name": "Pteranodon Access",
       "classification": "progression",
       "category": "unit_unlocks",
@@ -24917,18 +26387,18 @@
       "id": 81066458
     },
     {
-      "name": "Pteranodon Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069350
-    },
-    {
       "name": "Pteranodon Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066459
+    },
+    {
+      "name": "Pteranodon Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069702
     },
     {
       "name": "Pteranodon Rapid Regeneration I",
@@ -25048,6 +26518,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066472
+    },
+    {
+      "name": "Pyro Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069703
     },
     {
       "name": "Pyro Rapid Regeneration I",
@@ -25183,6 +26660,13 @@
       "id": 81066486
     },
     {
+      "name": "Qilin Assault Tank Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069704
+    },
+    {
       "name": "Qilin Assault Tank Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -25281,18 +26765,18 @@
       "id": 81066497
     },
     {
-      "name": "Quetzal Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069353
-    },
-    {
       "name": "Quetzal Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066498
+    },
+    {
+      "name": "Quetzal Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069705
     },
     {
       "name": "Quetzal Rapid Regeneration I",
@@ -25449,6 +26933,13 @@
       "id": 81066516
     },
     {
+      "name": "Quickshifter Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069706
+    },
+    {
       "name": "Quickshifter Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -25552,6 +27043,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066528
+    },
+    {
+      "name": "Raccoon Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069707
     },
     {
       "name": "Raccoon Rapid Regeneration I",
@@ -25715,13 +27213,6 @@
       "id": 81066548
     },
     {
-      "name": "Rahn Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069355
-    },
-    {
       "name": "Rahn Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -25853,6 +27344,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066562
+    },
+    {
+      "name": "Ramwagon Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069708
     },
     {
       "name": "Ramwagon Rapid Regeneration I",
@@ -26100,6 +27598,13 @@
       "id": 81066588
     },
     {
+      "name": "Reaper Corvette Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069709
+    },
+    {
       "name": "Reaper Corvette Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -26268,6 +27773,13 @@
       "id": 81066609
     },
     {
+      "name": "Rejuvenator Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069710
+    },
+    {
       "name": "Rejuvenator Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -26380,6 +27892,13 @@
       "id": 81066623
     },
     {
+      "name": "Reprocessor EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069711
+    },
+    {
       "name": "Reprocessor Improved Revenue I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -26387,11 +27906,25 @@
       "id": 81067803
     },
     {
+      "name": "Reprocessor Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069712
+    },
+    {
       "name": "Reprocessor Structure Capacity I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066624
+    },
+    {
+      "name": "Reprocessor Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069713
     },
     {
       "name": "Repulsor Access",
@@ -26448,6 +27981,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066631
+    },
+    {
+      "name": "Repulsor Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069714
     },
     {
       "name": "Repulsor Rapid Regeneration I",
@@ -26560,6 +28100,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066643
+    },
+    {
+      "name": "Resheph Ballistic Sub Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069715
     },
     {
       "name": "Resheph Ballistic Sub Rapid Regeneration I",
@@ -26800,6 +28347,13 @@
       "id": 81066668
     },
     {
+      "name": "Riot Trooper Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069716
+    },
+    {
       "name": "Riot Trooper Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -26870,18 +28424,18 @@
       "id": 81067985
     },
     {
+      "name": "Risen Monolith EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069717
+    },
+    {
       "name": "Risen Monolith Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067986
-    },
-    {
-      "name": "Risen Monolith Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069439
     },
     {
       "name": "Risen Monolith Optics I",
@@ -26910,6 +28464,13 @@
       "category": "power_buffs",
       "repeatable": true,
       "id": 81066677
+    },
+    {
+      "name": "Risen Monolith Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069718
     },
     {
       "name": "Risen Monolith Rapid Regeneration I",
@@ -26952,6 +28513,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067992
+    },
+    {
+      "name": "Risen Monolith Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069719
     },
     {
       "name": "Risen Monolith Veteran Training I",
@@ -27029,6 +28597,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066684
+    },
+    {
+      "name": "Roadrunner Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069720
     },
     {
       "name": "Roadrunner Rapid Regeneration I",
@@ -27141,6 +28716,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066696
+    },
+    {
+      "name": "Robo Tengu Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069721
     },
     {
       "name": "Robo Tengu Rapid Regeneration I",
@@ -27262,6 +28844,13 @@
       "id": 81066709
     },
     {
+      "name": "Robot Tank Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069722
+    },
+    {
       "name": "Robot Tank Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -27372,6 +28961,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066721
+    },
+    {
+      "name": "Rocketeer Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069723
     },
     {
       "name": "Rocketeer Rapid Regeneration I",
@@ -27514,6 +29110,13 @@
       "id": 81066737
     },
     {
+      "name": "SODAR Array Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069724
+    },
+    {
       "name": "SODAR Array Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -27596,6 +29199,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066746
+    },
+    {
+      "name": "Saboteur Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069725
     },
     {
       "name": "Saboteur Rapid Regeneration I",
@@ -27715,6 +29325,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066758
+    },
+    {
+      "name": "Salamander Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069726
     },
     {
       "name": "Salamander Rapid Regeneration I",
@@ -27864,13 +29481,6 @@
       "id": 81068004
     },
     {
-      "name": "Sammy Stallion Sensor Suite I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81068005
-    },
-    {
       "name": "Sammy Stallion Stealth Systems I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -27988,6 +29598,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066774
+    },
+    {
+      "name": "Scavenger Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069727
     },
     {
       "name": "Scavenger Rapid Regeneration I",
@@ -28109,6 +29726,13 @@
       "id": 81066787
     },
     {
+      "name": "Scourge Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069728
+    },
+    {
       "name": "Scourge Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -28226,6 +29850,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066801
+    },
+    {
+      "name": "Scud Launcher Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069729
     },
     {
       "name": "Scud Launcher Rapid Regeneration I",
@@ -28354,6 +29985,13 @@
       "id": 81066815
     },
     {
+      "name": "Seawolf Gunboat Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069730
+    },
+    {
       "name": "Seawolf Gunboat Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -28480,6 +30118,13 @@
       "id": 81066829
     },
     {
+      "name": "Seitaad Ballista Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069731
+    },
+    {
       "name": "Seitaad Ballista Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -28604,6 +30249,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066843
+    },
+    {
+      "name": "Sentinel Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069732
     },
     {
       "name": "Sentinel Rapid Regeneration I",
@@ -28767,6 +30419,13 @@
       "id": 81066862
     },
     {
+      "name": "Shadow Tank Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069733
+    },
+    {
       "name": "Shadow Tank Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -28865,18 +30524,18 @@
       "id": 81066873
     },
     {
-      "name": "Shadray Torch Tank Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069374
-    },
-    {
       "name": "Shadray Torch Tank Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066874
+    },
+    {
+      "name": "Shadray Torch Tank Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069734
     },
     {
       "name": "Shadray Torch Tank Rapid Regeneration I",
@@ -29019,6 +30678,13 @@
       "id": 81066890
     },
     {
+      "name": "Shin Tsurugi Decimator Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069735
+    },
+    {
       "name": "Shin Tsurugi Decimator Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -29129,6 +30795,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066902
+    },
+    {
+      "name": "Shock Trooper Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069736
     },
     {
       "name": "Shock Trooper Rapid Regeneration I",
@@ -29243,18 +30916,18 @@
       "id": 81066914
     },
     {
-      "name": "Siege Cadre Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069377
-    },
-    {
       "name": "Siege Cadre Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066915
+    },
+    {
+      "name": "Siege Cadre Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069737
     },
     {
       "name": "Siege Cadre Rapid Regeneration I",
@@ -29390,13 +31063,6 @@
       "id": 81066930
     },
     {
-      "name": "Siegfried Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069378
-    },
-    {
       "name": "Siegfried Optics I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -29530,6 +31196,13 @@
       "id": 81066945
     },
     {
+      "name": "Siren Frigate Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069738
+    },
+    {
       "name": "Siren Frigate Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -29642,11 +31315,25 @@
       "id": 81066959
     },
     {
+      "name": "Smoke Turret EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069739
+    },
+    {
       "name": "Smoke Turret Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066960
+    },
+    {
+      "name": "Smoke Turret Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069740
     },
     {
       "name": "Smoke Turret Rapid Regeneration I",
@@ -29689,6 +31376,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066965
+    },
+    {
+      "name": "Smoke Turret Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069741
     },
     {
       "name": "Sniper Access",
@@ -29752,6 +31446,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066972
+    },
+    {
+      "name": "Sniper Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069742
     },
     {
       "name": "Sniper Rapid Regeneration I",
@@ -29901,6 +31602,13 @@
       "id": 81066988
     },
     {
+      "name": "Soviet Attack Dog Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069743
+    },
+    {
       "name": "Soviet Attack Dog Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -29992,11 +31700,25 @@
       "id": 81066998
     },
     {
+      "name": "Soviet Battle Bunker EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069744
+    },
+    {
       "name": "Soviet Battle Bunker Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81066999
+    },
+    {
+      "name": "Soviet Battle Bunker Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069745
     },
     {
       "name": "Soviet Battle Bunker Rapid Regeneration I",
@@ -30041,11 +31763,25 @@
       "id": 81067004
     },
     {
+      "name": "Soviet Battle Bunker Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069746
+    },
+    {
       "name": "Soviet Cloning Vats Access",
       "classification": "progression",
       "category": "special_unlocks",
       "repeatable": false,
       "id": 81067005
+    },
+    {
+      "name": "Soviet Cloning Vats EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069747
     },
     {
       "name": "Soviet Cloning Vats Improved Revenue I",
@@ -30055,11 +31791,25 @@
       "id": 81067804
     },
     {
+      "name": "Soviet Cloning Vats Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069748
+    },
+    {
       "name": "Soviet Cloning Vats Structure Capacity I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067006
+    },
+    {
+      "name": "Soviet Cloning Vats Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069749
     },
     {
       "name": "Soviet Conscript Access",
@@ -30293,6 +32043,13 @@
       "id": 81067025
     },
     {
+      "name": "Soviet Cosmonaut Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069750
+    },
+    {
       "name": "Soviet Cosmonaut Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -30363,11 +32120,39 @@
       "id": 81067032
     },
     {
+      "name": "Soviet Engineer EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069751
+    },
+    {
+      "name": "Soviet Engineer Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069752
+    },
+    {
       "name": "Soviet Engineer Stealth Systems I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067033
+    },
+    {
+      "name": "Soviet Engineer Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069753
+    },
+    {
+      "name": "Soviet Engineer Unstoppable Infantry I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069754
     },
     {
       "name": "Soviet Flak Cannon Access",
@@ -30389,6 +32174,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067036
+    },
+    {
+      "name": "Soviet Flak Cannon EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069755
     },
     {
       "name": "Soviet Flak Cannon Firepower I",
@@ -30417,6 +32209,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067039
+    },
+    {
+      "name": "Soviet Flak Cannon Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069756
     },
     {
       "name": "Soviet Flak Cannon Rapid Regeneration I",
@@ -30461,6 +32260,13 @@
       "id": 81067044
     },
     {
+      "name": "Soviet Flak Cannon Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069757
+    },
+    {
       "name": "Soviet Flak Cannon Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -30496,6 +32302,13 @@
       "id": 81067049
     },
     {
+      "name": "Soviet Hammer Defense EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069758
+    },
+    {
       "name": "Soviet Hammer Defense Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -30522,6 +32335,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067052
+    },
+    {
+      "name": "Soviet Hammer Defense Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069759
     },
     {
       "name": "Soviet Hammer Defense Rapid Regeneration I",
@@ -30566,6 +32386,13 @@
       "id": 81067057
     },
     {
+      "name": "Soviet Hammer Defense Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069760
+    },
+    {
       "name": "Soviet Hammer Defense Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -30601,11 +32428,25 @@
       "id": 81067062
     },
     {
+      "name": "Soviet Iron Guard EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069761
+    },
+    {
       "name": "Soviet Iron Guard Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067063
+    },
+    {
+      "name": "Soviet Iron Guard Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069762
     },
     {
       "name": "Soviet Iron Guard Rapid Regeneration I",
@@ -30650,11 +32491,32 @@
       "id": 81068122
     },
     {
+      "name": "Soviet Iron Guard Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069763
+    },
+    {
       "name": "Soviet MCV Access",
       "classification": "progression",
       "category": "unit_unlocks",
       "repeatable": false,
       "id": 81068070
+    },
+    {
+      "name": "Soviet MCV EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069764
+    },
+    {
+      "name": "Soviet MCV Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069765
     },
     {
       "name": "Soviet Repair Crane Access",
@@ -30678,11 +32540,25 @@
       "id": 81067070
     },
     {
+      "name": "Soviet Repair Crane EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069766
+    },
+    {
       "name": "Soviet Repair Crane Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067071
+    },
+    {
+      "name": "Soviet Repair Crane Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069767
     },
     {
       "name": "Soviet Repair Crane Rapid Regeneration I",
@@ -30727,6 +32603,13 @@
       "id": 81067076
     },
     {
+      "name": "Soviet Repair Crane Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069768
+    },
+    {
       "name": "Soviet Sensor Tower Access",
       "classification": "progression",
       "category": "unit_unlocks",
@@ -30748,11 +32631,25 @@
       "id": 81067079
     },
     {
+      "name": "Soviet Sensor Tower EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069769
+    },
+    {
       "name": "Soviet Sensor Tower Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067080
+    },
+    {
+      "name": "Soviet Sensor Tower Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069770
     },
     {
       "name": "Soviet Sensor Tower Rapid Regeneration I",
@@ -30790,6 +32687,13 @@
       "id": 81067084
     },
     {
+      "name": "Soviet Sensor Tower Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069771
+    },
+    {
       "name": "Soviet Sentry Gun Access",
       "classification": "progression",
       "category": "unit_unlocks",
@@ -30809,6 +32713,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067087
+    },
+    {
+      "name": "Soviet Sentry Gun EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069772
     },
     {
       "name": "Soviet Sentry Gun Firepower I",
@@ -30837,6 +32748,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067090
+    },
+    {
+      "name": "Soviet Sentry Gun Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069773
     },
     {
       "name": "Soviet Sentry Gun Rapid Regeneration I",
@@ -30881,6 +32799,13 @@
       "id": 81067095
     },
     {
+      "name": "Soviet Sentry Gun Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069774
+    },
+    {
       "name": "Soviet Sentry Gun Veteran Training I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -30916,6 +32841,13 @@
       "id": 81067100
     },
     {
+      "name": "Soviet Tesla Coil EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069775
+    },
+    {
       "name": "Soviet Tesla Coil Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -30942,6 +32874,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067103
+    },
+    {
+      "name": "Soviet Tesla Coil Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069776
     },
     {
       "name": "Soviet Tesla Coil Rapid Regeneration I",
@@ -30984,6 +32923,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067108
+    },
+    {
+      "name": "Soviet Tesla Coil Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069777
     },
     {
       "name": "Soviet Tesla Coil Veteran Training I",
@@ -31075,6 +33021,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067119
+    },
+    {
+      "name": "Space Commando Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069778
     },
     {
       "name": "Space Commando Rapid Regeneration I",
@@ -31187,6 +33140,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067131
+    },
+    {
+      "name": "Speeder Trike Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069779
     },
     {
       "name": "Speeder Trike Rapid Regeneration I",
@@ -31336,6 +33296,13 @@
       "id": 81067149
     },
     {
+      "name": "Spy Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069780
+    },
+    {
       "name": "Spy Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -31432,6 +33399,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067159
+    },
+    {
+      "name": "Stalin's Fist Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069781
     },
     {
       "name": "Stalin's Fist Rapid Regeneration I",
@@ -31539,6 +33513,13 @@
       "id": 81067170
     },
     {
+      "name": "Stalker Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069782
+    },
+    {
       "name": "Stalker Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -31635,6 +33616,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067181
+    },
+    {
+      "name": "Stallion Transport Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069783
     },
     {
       "name": "Stallion Transport Rapid Regeneration I",
@@ -31756,18 +33744,18 @@
       "id": 81067194
     },
     {
-      "name": "Stinger Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069386
-    },
-    {
       "name": "Stinger Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067195
+    },
+    {
+      "name": "Stinger Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069784
     },
     {
       "name": "Stinger Rapid Regeneration I",
@@ -31887,6 +33875,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067208
+    },
+    {
+      "name": "Stormchild Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069785
     },
     {
       "name": "Stormchild Rapid Regeneration I",
@@ -32020,6 +34015,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067223
+    },
+    {
+      "name": "Stryker IFV Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069786
     },
     {
       "name": "Stryker IFV Rapid Regeneration I",
@@ -32246,6 +34248,13 @@
       "id": 81067248
     },
     {
+      "name": "Suppressor Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069787
+    },
+    {
       "name": "Suppressor Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -32386,6 +34395,13 @@
       "id": 81068073
     },
     {
+      "name": "Sweeper Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069788
+    },
+    {
       "name": "Sweeper Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -32498,18 +34514,18 @@
       "id": 81067274
     },
     {
-      "name": "Swordfish Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069391
-    },
-    {
       "name": "Swordfish Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067275
+    },
+    {
+      "name": "Swordfish Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069789
     },
     {
       "name": "Swordfish Rapid Regeneration I",
@@ -32624,6 +34640,13 @@
       "id": 81067287
     },
     {
+      "name": "Syckle Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069790
+    },
+    {
       "name": "Syckle Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -32720,6 +34743,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067298
+    },
+    {
+      "name": "Syncronin Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069791
     },
     {
       "name": "Syncronin Rapid Regeneration I",
@@ -32820,6 +34850,13 @@
       "id": 81068010
     },
     {
+      "name": "Tank Killer EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069792
+    },
+    {
       "name": "Tank Killer Firepower I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -32846,6 +34883,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81068013
+    },
+    {
+      "name": "Tank Killer Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069793
     },
     {
       "name": "Tank Killer Rapid Regeneration I",
@@ -32888,6 +34932,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81068018
+    },
+    {
+      "name": "Tank Killer Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069794
     },
     {
       "name": "Tank Killer Veteran Training I",
@@ -33072,6 +35123,13 @@
       "id": 81067325
     },
     {
+      "name": "Tarchia Cannon Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069795
+    },
+    {
       "name": "Tarchia Cannon Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -33196,6 +35254,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067339
+    },
+    {
+      "name": "Tarchia Prototype Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069796
     },
     {
       "name": "Tarchia Prototype Rapid Regeneration I",
@@ -33359,6 +35424,13 @@
       "id": 81067357
     },
     {
+      "name": "Teratorn Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069797
+    },
+    {
       "name": "Teratorn Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -33483,6 +35555,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067371
+    },
+    {
+      "name": "Terror Drone Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069798
     },
     {
       "name": "Terror Drone Rapid Regeneration I",
@@ -33639,6 +35718,13 @@
       "id": 81067389
     },
     {
+      "name": "Tesla Cruiser Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069799
+    },
+    {
       "name": "Tesla Cruiser Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -33758,6 +35844,13 @@
       "id": 81067402
     },
     {
+      "name": "Tesla Trooper Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069800
+    },
+    {
       "name": "Tesla Trooper Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -33875,6 +35968,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067415
+    },
+    {
+      "name": "Thor Gunship Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069801
     },
     {
       "name": "Thor Gunship Rapid Regeneration I",
@@ -34010,6 +36110,13 @@
       "id": 81067430
     },
     {
+      "name": "Tigr APC Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069802
+    },
+    {
       "name": "Tigr APC Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -34134,6 +36241,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067445
+    },
+    {
+      "name": "Topol-M Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069803
     },
     {
       "name": "Topol-M Rapid Regeneration I",
@@ -34297,6 +36411,13 @@
       "id": 81067462
     },
     {
+      "name": "Trident Battleship Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069804
+    },
+    {
       "name": "Trident Battleship Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -34414,6 +36535,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067475
+    },
+    {
+      "name": "Tsurugi Powersuit Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069805
     },
     {
       "name": "Tsurugi Powersuit Rapid Regeneration I",
@@ -34542,6 +36670,13 @@
       "id": 81067489
     },
     {
+      "name": "Typhoon Attack Sub Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069806
+    },
+    {
       "name": "Typhoon Attack Sub Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -34647,18 +36782,18 @@
       "id": 81068030
     },
     {
-      "name": "Tyrant Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069404
-    },
-    {
       "name": "Tyrant Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81068031
+    },
+    {
+      "name": "Tyrant Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069807
     },
     {
       "name": "Tyrant Rapid Regeneration I",
@@ -34738,11 +36873,25 @@
       "id": 81067497
     },
     {
+      "name": "Ultra Dome EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069808
+    },
+    {
       "name": "Ultra Dome Logistics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067498
+    },
+    {
+      "name": "Ultra Dome Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069809
     },
     {
       "name": "Ultra Dome Rapid Regeneration I",
@@ -34792,6 +36941,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81068123
+    },
+    {
+      "name": "Ultra Dome Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069810
     },
     {
       "name": "Ultra Miner Power",
@@ -34869,13 +37025,6 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067513
-    },
-    {
-      "name": "Uragan Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069405
     },
     {
       "name": "Uragan Optics I",
@@ -35032,18 +37181,18 @@
       "id": 81068044
     },
     {
-      "name": "Virus Boss Brute Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069406
-    },
-    {
       "name": "Virus Boss Brute Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81068045
+    },
+    {
+      "name": "Virus Boss Brute Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069811
     },
     {
       "name": "Virus Boss Brute Rapid Regeneration I",
@@ -35065,13 +37214,6 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81068047
-    },
-    {
-      "name": "Virus Boss Brute Sensor Suite I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81068048
     },
     {
       "name": "Virus Boss Brute Stealth Systems I",
@@ -35156,6 +37298,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067528
+    },
+    {
+      "name": "Virus Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069812
     },
     {
       "name": "Virus Rapid Regeneration I",
@@ -35431,6 +37580,13 @@
       "id": 81067558
     },
     {
+      "name": "Voyager Transport Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069813
+    },
+    {
       "name": "Voyager Transport Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -35557,6 +37713,13 @@
       "id": 81067572
     },
     {
+      "name": "Vulture Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069814
+    },
+    {
       "name": "Vulture Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -35641,11 +37804,32 @@
       "id": 81067582
     },
     {
+      "name": "War Miner EMP Shielding I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069815
+    },
+    {
       "name": "War Miner Expanded Ore Storage I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067805
+    },
+    {
+      "name": "War Miner Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069816
+    },
+    {
+      "name": "War Miner Toxic Adaptation I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069817
     },
     {
       "name": "Warhawk Access",
@@ -35709,6 +37893,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067589
+    },
+    {
+      "name": "Warhawk Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069818
     },
     {
       "name": "Warhawk Rapid Regeneration I",
@@ -35814,6 +38005,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067601
+    },
+    {
+      "name": "Watercat Transport Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069819
     },
     {
       "name": "Watercat Transport Rapid Regeneration I",
@@ -35926,6 +38124,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067613
+    },
+    {
+      "name": "Whipray Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069820
     },
     {
       "name": "Whipray Rapid Regeneration I",
@@ -36052,6 +38257,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067627
+    },
+    {
+      "name": "Wolfhound Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069821
     },
     {
       "name": "Wolfhound Rapid Regeneration I",
@@ -36201,18 +38413,18 @@
       "id": 81067645
     },
     {
-      "name": "Wormqueen Necromancy I",
-      "classification": "useful",
-      "category": "unit_buffs",
-      "repeatable": true,
-      "id": 81069414
-    },
-    {
       "name": "Wormqueen Optics I",
       "classification": "useful",
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067646
+    },
+    {
+      "name": "Wormqueen Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069822
     },
     {
       "name": "Wormqueen Rapid Regeneration I",
@@ -36586,6 +38798,13 @@
       "id": 81067672
     },
     {
+      "name": "Zephyr Artillery Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069823
+    },
+    {
       "name": "Zephyr Artillery Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -36733,6 +38952,13 @@
       "id": 81067689
     },
     {
+      "name": "Zorbtrotter Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069824
+    },
+    {
       "name": "Zorbtrotter Rapid Regeneration I",
       "classification": "useful",
       "category": "unit_buffs",
@@ -36871,6 +39097,13 @@
       "category": "unit_buffs",
       "repeatable": true,
       "id": 81067704
+    },
+    {
+      "name": "Zubr Transport Psychic Resistance I",
+      "classification": "useful",
+      "category": "unit_buffs",
+      "repeatable": true,
+      "id": 81069825
     },
     {
       "name": "Zubr Transport Rapid Regeneration I",
@@ -40210,7 +42443,7 @@
       ]
     }
   ],
-  "catalogue_checksum": "4ba031a68685c9798bc3048f28d12e4de45125fc328c024ff02be1cab36f555c",
+  "catalogue_checksum": "57eb350be97aa8fbe9d72131e63ea843a9caa7f1df5aa3cc76fd8a553b198de4",
   "locations": [
     {
       "name": "Allied 01: RED DAWN RISING - Objective 1 - Reward 1",

@@ -27,6 +27,7 @@ from randomizer.maps.weapon_buffs import (
     SPECIAL_WEAPON_EFFECT_BUFF_TYPES,
 )
 from randomizer.maps.on_kill import OnKillRules
+from randomizer.rewards.definitions import PROTECTION_BUFF_TYPES
 from randomizer.rewards.on_kill import ON_KILL_BUFF_TYPES, on_kill_spawn_unit
 from randomizer.maps.ini import (
     all_section_value_maps_preserve, merge_ini_section_values,
@@ -279,8 +280,8 @@ def apply_coop_rewards(lines: list[str], manifest: dict, family: str, *,
             if buff_type not in unit_counts:
                 continue
             if (
-                buff_type == 'psychic_resistance'
-                and not effective_target.get('psychic_resistance_eligible')
+                buff_type in PROTECTION_BUFF_TYPES
+                and buff_type not in effective_target.get('eligible_protection_buffs', ())
             ):
                 continue
             amount = unit_counts[buff_type]
@@ -405,7 +406,7 @@ def apply_coop_rewards(lines: list[str], manifest: dict, family: str, *,
                         weapon_values['Warhead'] = new_warhead
                     if effect_types:
                         apply_reviewed_weapon_rate_floor(
-                            weapon_values, effect_types,
+                            weapon_values, effect_types, unit_counts.get('reload', 0),
                         )
                         changed = True
                     if changed:

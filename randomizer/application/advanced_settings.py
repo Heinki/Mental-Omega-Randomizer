@@ -1,6 +1,11 @@
 """Advanced reward-pool controls and setting dependencies."""
 
 from randomizer.challenges.presentation import challenge_color_group
+from randomizer.rewards.catalogue import (
+    EXISTING_NORMALLY_UNCRUSHABLE_IDS,
+    EXISTING_UNCRUSHABLE_IDS,
+    REWARD_BY_BUFF_KEY,
+)
 
 from ._dependencies import (
     ARSENAL_MODE,
@@ -462,81 +467,105 @@ class AdvancedSettingsController:
     def refresh_advanced_buff_controls(self, entries=None):
         if not hasattr(self, 'advanced_unit_buff_vars'):
             return
-        entries = entries if entries is not None else [
-            entry for entry in self.advanced_buff_unit_entries()
-            if self.advanced_buff_unit_is_visible(entry)
+        all_entries = self.advanced_buff_unit_entries()
+        if entries is None:
+            entries = [
+                entry for entry in all_entries
+                if self.advanced_buff_unit_is_visible(entry)
+            ]
+        bulk_entries = [
+            entry for entry in all_entries
+            if self.advanced_buff_unit_is_visible(entry, included_only=False)
         ]
         selected = next(
             (entry for entry in entries if entry['id'] == self.advanced_buff_unit_id),
             None,
         )
         possible = set(selected['buff_types']) if selected else set()
+        locked = self.gameplay_settings_locked()
         excluded = self.excluded_unit_buff_types.get(
             self.advanced_buff_unit_id, set()
         )
         enabled_count = len(possible - excluded)
         self.advanced_buff_unit_label.configure(
             text=(
-                f'{selected["label"]}: {enabled_count}/{len(possible)} default buff types enabled. Values shown per stack.'
+                f'{selected["label"]}: {enabled_count}/{len(possible)} eligible buff types enabled.'
                 if selected else 'No included buffable units in this campaign.'
             )
         )
-        for buff_type in BUFF_TYPES:
-            buff_id = buff_type['id']
-            base_text = self.advanced_unit_buff_base_text.get(
-                buff_id, buff_type['setting_label']
-            )
-            reward = next(
-                (
-                    reward
-                    for reward in REWARD_POOL
-                    if reward.get('kind') == 'buff'
-                    and str(reward.get('unit') or '').upper()
-                    == self.advanced_buff_unit_id
-                    and reward.get('buff_type') == buff_id
-                ),
-                None,
-            )
+        for buff_id, check in self.advanced_unit_buff_checks.items():
+            base_text = self.advanced_unit_buff_base_text[buff_id]
+            reward = REWARD_BY_BUFF_KEY.get((self.advanced_buff_unit_id, buff_id))
             limit = buff_stack_limit(reward) if reward else None
             limit_text = (
                 f'max {limit} stack' + ('s' if limit != 1 else '')
                 if limit is not None
                 else 'no limit'
             )
-            self.advanced_unit_buff_checks[buff_id].configure(
-                text=(
-                    f'{base_text} ({limit_text})'
-                    if buff_id in possible
-                    else base_text
-                )
+            status, explanation = self.unit_resistance_display(
+                self.advanced_buff_unit_id, buff_id, buff_id in possible
+            ) if selected else ('', '')
+            suffix = limit_text if buff_id in possible else status
+            check.configure(text=f'{base_text} ({suffix})' if suffix else base_text)
+            tooltip = self.advanced_unit_buff_tooltips[buff_id]
+            tooltip_text = explanation or (
+                reward.get('description', '') if reward and buff_id in possible else ''
             )
+            if tooltip_text != tooltip.text:
+                tooltip.hide()
+                tooltip.text = tooltip_text
             self.advanced_unit_buff_vars[buff_id].set(
                 buff_id in possible and buff_id not in excluded
             )
-            self.advanced_unit_buff_checks[buff_id].configure(
-                state='normal' if buff_id in possible else 'disabled'
-            )
-            bulk_state = self.advanced_unit_bulk_buff_state(buff_id)
+            check.configure(state='normal' if buff_id in possible and not locked else 'disabled')
+            bulk_state = self.advanced_unit_bulk_buff_state(buff_id, bulk_entries)
             self.advanced_unit_bulk_buff_vars[buff_id].set(bulk_state)
             self.advanced_unit_bulk_buff_combos[buff_id].configure(
                 state=(
                     'disabled'
                     if bulk_state == 'Unavailable'
-                    or self.gameplay_settings_locked()
+                    or locked
                     else 'readonly'
                 )
             )
 
-    def advanced_unit_bulk_buff_state(self, buff_id):
+    @staticmethod
+    def unit_resistance_display(unit_id, buff_id, eligible):
+        if buff_id == 'psychic_resistance':
+            native = BUFF_TARGETS.get(unit_id, {}).get('native_psionic_immunity')
+            if eligible:
+                if native:
+                    return '', 'This unit has native psionic immunity. The reward protects its vulnerable alternate form.'
+                return '', 'This reward protects against ordinary mind control and berserk attacks.'
+            if native:
+                return 'built in', 'This unit has native psionic immunity.'
+            return 'ineligible', 'This unit has no Psychic Resistance reward in the current catalogue.'
+        if buff_id == 'unstoppable_infantry':
+            if eligible and unit_id in EXISTING_NORMALLY_UNCRUSHABLE_IDS:
+                return '', 'This infantry already resists ordinary crushing. The reward also protects it from OmniCrushers.'
+            if eligible:
+                return '', 'This reward protects infantry from ordinary crushers and OmniCrushers.'
+            if unit_id in EXISTING_UNCRUSHABLE_IDS:
+                return 'built in', 'This unit already resists ordinary crushers and OmniCrushers.'
+            if BUFF_TARGETS.get(unit_id, {}).get('category') != 'infantry':
+                return 'infantry only', 'Crush resistance is an infantry reward.'
+            return 'ineligible', 'The selected infantry has no crush resistance reward.'
+        if buff_id in {'emp_shielding', 'toxic_adaptation'}:
+            target = BUFF_TARGETS.get(unit_id, {})
+            if buff_id in target.get('native_protection_buffs', ()):
+                kind = 'EMP' if buff_id == 'emp_shielding' else 'radiation'
+                if eligible:
+                    return '', f'This reward protects the vulnerable alternate form from {kind}.'
+                return 'built in', f'This unit is already immune to {kind}.'
+        return '', ''
+
+    def advanced_unit_bulk_buff_state(self, buff_id, entries):
         states = [
             buff_id not in self.excluded_unit_buff_types.get(
                 entry['id'], set()
             )
-            for entry in self.advanced_buff_unit_entries()
+            for entry in entries
             if buff_id in entry['buff_types']
-            and self.advanced_buff_unit_is_visible(
-                entry, included_only=False
-            )
         ]
         if not states:
             return 'Unavailable'

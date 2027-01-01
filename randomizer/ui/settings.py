@@ -1,5 +1,7 @@
 """Advanced and gameplay settings widgets."""
 
+from randomizer.rewards.catalogue import OFFERED_UNIT_BUFF_TYPE_IDS
+
 from .starting_unlocks import build_starting_unlocks_tab
 from .enemy_scaling import build_enemy_scaling_settings
 from .general_settings import build_general_settings
@@ -32,6 +34,12 @@ from ._builder_dependencies import (
     stacking_multiplier,
     tk,
     ttk,
+)
+
+
+OFFERED_UNIT_BUFF_TYPES = tuple(
+    definition for definition in BUFF_TYPES
+    if definition['id'] in OFFERED_UNIT_BUFF_TYPE_IDS
 )
 
 
@@ -291,16 +299,22 @@ def _build_advanced_tab(self, workspace_tabs):
     buff_options.columnconfigure(1, weight=1)
     self.advanced_unit_buff_vars = {}
     self.advanced_unit_buff_checks = {}
+    self.advanced_unit_buff_tooltips = {}
     self.advanced_unit_buff_base_text = {}
     self.advanced_unit_bulk_buff_vars = {}
     self.advanced_unit_bulk_buff_combos = {}
-    for index, buff_type in enumerate(BUFF_TYPES):
+    for column in range(2):
+        labels = ttk.Frame(buff_options)
+        labels.grid(row=0, column=column, sticky='ew', padx=(0, 8))
+        ttk.Label(labels, text='This unit', style='Muted.TLabel').pack(side='left')
+        ttk.Label(labels, text='All eligible units', style='Muted.TLabel').pack(side='right')
+    for index, buff_type in enumerate(OFFERED_UNIT_BUFF_TYPES):
         buff_id = buff_type['id']
         variable = tk.BooleanVar(value=True)
         option_text = buff_setting_amount_text(buff_type)
         option = ttk.Frame(buff_options)
         option.grid(
-            row=index // 2,
+            row=index // 2 + 1,
             column=index % 2,
             sticky='ew',
             padx=(0, 8),
@@ -336,6 +350,7 @@ def _build_advanced_tab(self, workspace_tabs):
         )
         self.advanced_unit_buff_vars[buff_id] = variable
         self.advanced_unit_buff_checks[buff_id] = check
+        self.advanced_unit_buff_tooltips[buff_id] = WidgetTooltip(check, '')
         self.advanced_unit_buff_base_text[buff_id] = option_text
         self.advanced_unit_bulk_buff_vars[buff_id] = bulk_variable
         self.advanced_unit_bulk_buff_combos[buff_id] = bulk_combo
@@ -1068,7 +1083,7 @@ def _build_gameplay_settings(self, settings_frame):
         buff_frame.columnconfigure(column, weight=1)
     self.buff_type_checks = []
     self.buff_type_checks_by_id = {}
-    for index, buff_type in enumerate(BUFF_TYPES):
+    for index, buff_type in enumerate(OFFERED_UNIT_BUFF_TYPES):
         row, column = divmod(index, 2)
         check = ttk.Checkbutton(
             buff_frame,
@@ -1183,7 +1198,11 @@ def _build_gameplay_settings(self, settings_frame):
     unit_weight_frame.columnconfigure(0, minsize=190)
     unit_weight_frame.columnconfigure(1, weight=1)
     self.unit_buff_weight_sliders = {}
-    for row, (weight_id, label) in enumerate(UNIT_BUFF_WEIGHT_TYPES):
+    offered_weights = [
+        (weight_id, label) for weight_id, label in UNIT_BUFF_WEIGHT_TYPES
+        if weight_id in OFFERED_UNIT_BUFF_TYPE_IDS or weight_id == 'other'
+    ]
+    for row, (weight_id, label) in enumerate(offered_weights):
         self.unit_buff_weight_sliders[weight_id] = _weight_slider(
             self,
             unit_weight_frame,

@@ -69,10 +69,13 @@ MISSION_EXCLUSION_KEYS = (
 
 
 def normalize_mission_exclusions(generation):
-    """Use the same canonical mission codes for shared settings and server seeds."""
+    """Normalize mission codes in shared settings and server seeds."""
     if not isinstance(generation, dict):
         raise ValueError('Generation settings must be an object.')
-    for key in MISSION_EXCLUSION_KEYS:
+    keys = MISSION_EXCLUSION_KEYS
+    if 'included_mission_codes' in generation:
+        keys = (*keys, 'included_mission_codes')
+    for key in keys:
         values = generation.get(key, [])
         if not isinstance(values, list) or any(not isinstance(code, str) for code in values):
             raise ValueError(f'{key} must be a list of mission codes.')

@@ -120,8 +120,10 @@ def equivalent_payload_unit_buff_rewards(
             buff_type = reward.get('buff_type')
             target = BUFF_TARGETS.get(payload_unit, {})
             allowed = target.get('allowed_buff_types')
-            if (allowed and buff_type not in allowed
-                    or payload_unit in MANDATORY_EXCLUDED_BUFF_TYPE_IDS.get(buff_type, ())):
+            if (
+                allowed and buff_type not in allowed
+                and buff_type not in target.get('eligible_protection_buffs', ())
+            ) or payload_unit in MANDATORY_EXCLUDED_BUFF_TYPE_IDS.get(buff_type, ()):
                 continue
             equivalent = dict(reward)
             # Owning this power is the access proof for its unbuildable payload.

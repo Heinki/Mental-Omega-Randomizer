@@ -39,7 +39,8 @@ from .base import (
     merge_unique_csv_bounded,
     parse_float,
 )
-from randomizer.config.tuning import BUFF_EFFECTS
+from randomizer.config.tuning import BUFF_EFFECTS, stacked_weapon_rof
+from randomizer.rewards.definitions import PROTECTION_BUFF_TYPES
 
 SPECIAL_WEAPON_EFFECT_BUFF_TYPES = frozenset({
     'suppressive_fire', 'armor_shredder', 'emp_ammunition',
@@ -61,14 +62,27 @@ def reviewed_weapon_effects(weapon_id, counts):
     ))
 
 
-def apply_reviewed_weapon_rate_floor(weapon_values, effect_types):
-    """Keep EMP and cryogenic shots below their short per-hit effect window."""
+def reviewed_weapon_cycle(effect_types):
+    """Return the normal firing interval and longest on-hit effect window."""
+    config = BUFF_EFFECTS['weapon_effects']
     if not set(effect_types).intersection({
         'emp_ammunition', 'cryogenic_ammunition',
         'cryogenic_ammunition_upgrade',
     }):
+        return 0, 0
+    window = max(
+        int(config[effect].get('cap', config[effect]['duration']))
+        for effect in effect_types
+    )
+    return max(int(config['minimum_rof']), window + 1), window
+
+
+def apply_reviewed_weapon_rate_floor(weapon_values, effect_types, reload_count=0):
+    """Apply Reload to the recovery time between instances of an effect."""
+    normal_rof, window = reviewed_weapon_cycle(effect_types)
+    if not normal_rof:
         return False
-    minimum_rof = float(BUFF_EFFECTS['weapon_effects']['minimum_rof'])
+    minimum_rof = window + stacked_weapon_rof(normal_rof - window, reload_count)
     current_rof = parse_float(
         _value_case_insensitive(weapon_values, 'ROF', 0), 0
     )
@@ -203,7 +217,8 @@ def reviewed_weapon_effect_is_effective(
             actual_rof = float(str(weapon.get('rof', '')).strip())
         except (TypeError, ValueError):
             return False
-        if actual_rof < float(config['minimum_rof']):
+        _, window = reviewed_weapon_cycle(effect_types)
+        if actual_rof <= window:
             return False
     return True
 
@@ -397,10 +412,11 @@ def unit_weapon_buff_rules(
                         )
             for buff_type in (
                 'health', 'armor', 'sight', 'ammo', 'storage', 'income',
-                'passenger_capacity',
+                'passenger_capacity', 'initial_passenger',
                 'open_topped', 'self_healing', 'self_healing_cap',
                 'self_healing_rate', 'cloak', 'sensors', 'cost',
-                'speed', 'emp_shielding', 'unstoppable_infantry',
+                'speed', 'psychic_resistance', 'emp_shielding',
+                'unstoppable_infantry',
                 'toxic_adaptation',
             ):
                 if buff_type in direct_types and apply_unit_buff_value(
@@ -573,6 +589,7 @@ def native_variant_unit_buff_rules(
         if not base_values:
             continue
         effective_target = _target_with_effective_unit_stats(target, base_values)
+        identity_target = BUFF_TARGETS.get(native_unit_id, target)
         updated_values = dict(base_values)
         reload_timings = unit_reload_timing_values(
             base_values, target, counts.get('reload', 0),
@@ -581,17 +598,23 @@ def native_variant_unit_buff_rules(
         applied = bool(reload_timings)
         for buff_type in (
             'health', 'armor', 'sight', 'ammo', 'storage', 'income',
-            'passenger_capacity',
+            'passenger_capacity', 'initial_passenger',
             'open_topped', 'self_healing', 'self_healing_cap',
             'self_healing_rate', 'cloak', 'sensors', 'production',
-            'cost', 'speed', 'emp_shielding', 'unstoppable_infantry',
+            'cost', 'speed', 'psychic_resistance', 'emp_shielding',
+            'unstoppable_infantry',
             'toxic_adaptation',
         ):
             if buff_type in counts:
+                buff_target = (
+                    identity_target
+                    if buff_type in PROTECTION_BUFF_TYPES
+                    else effective_target
+                )
                 applied = (
                     apply_unit_buff_value(
                         updated_values,
-                        effective_target,
+                        buff_target,
                         buff_type,
                         counts[buff_type],
                     )

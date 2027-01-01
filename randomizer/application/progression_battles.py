@@ -188,6 +188,54 @@ class ProgressionBattlesController:
             self._refresh_shop_setup()
         self.refresh_classic_shop_summary()
 
+    def settings_for_export(self):
+        """Capture the checked Grid pool alongside the editable settings."""
+        self.save_current_launcher_config()
+        settings = deepcopy(self.config)
+        if settings.get('progression_mode') != 'Grid Mode':
+            settings.get('generation', {}).pop('included_mission_codes', None)
+            return settings
+        if self._shared_grid_pool_waits_for_skirmishes():
+            from randomizer.skirmish_progression import mission_catalogue
+
+            self._skirmish_catalogue = mission_catalogue(GAME_ROOT)
+            self._skirmish_catalogue_complete = True
+        settings['generation']['included_mission_codes'] = sorted({
+            mission['code'].upper() for mission in self.filtered_missions_for_seed()
+        })
+        return settings
+
+    def _shared_grid_pool_waits_for_skirmishes(self):
+        return (
+            self.include_skirmishes_var.get()
+            and not getattr(self, '_skirmish_catalogue_complete', False)
+            and not bool(getattr(self, 'coop_mode_var', None) and self.coop_mode_var.get())
+            and not self.archipelago_run_active()
+        )
+
+    def _restore_shared_grid_missions(self):
+        """Fold the exported selection into the editable mission exclusions."""
+        generation = self.config.get('generation', {})
+        included = generation.get('included_mission_codes')
+        if (
+            included is None or self.progression_mode_var.get() != 'Grid Mode'
+            or not self.missions or self._shared_grid_pool_waits_for_skirmishes()
+        ):
+            return
+        from randomizer.skirmish_progression import normalize_exclusions
+
+        catalogue = getattr(self, '_skirmish_catalogue', ())
+        included = normalize_exclusions(catalogue, included)
+        available = normalize_exclusions(catalogue, {
+            mission['code'].upper() for mission in self.filtered_missions_for_seed()
+        })
+        self.active_mission_exclusions().update(available - included)
+        generation.pop('included_mission_codes')
+        self.save_current_launcher_config()
+        self.update_mission_goal_limit()
+        self.redraw_mission_tree()
+        self.refresh_active_advanced_view()
+
     def apply_portable_settings(self, config):
         result = super().apply_portable_settings(config)
         from randomizer.skirmish_progression import normalize_exclusions
@@ -202,6 +250,7 @@ class ProgressionBattlesController:
         self.fortress_color_var.set(color if color in self.fortress_color_values else 'Default')
         self.refresh_classic_shop_summary()
         self._request_skirmish_catalogue()
+        self._restore_shared_grid_missions()
         return result
 
     def classic_shop_order(self, pool, modifiers):
@@ -329,6 +378,7 @@ class ProgressionBattlesController:
             self._skirmish_catalogue_error = str(exc)
             self.include_skirmishes_var.set(False)
             self.config['include_skirmishes'] = False
+            self._restore_shared_grid_missions()
             save_config(self.config)
             self.update_mission_goal_limit()
             self.redraw_mission_tree()
@@ -398,6 +448,7 @@ class ProgressionBattlesController:
         excluded.clear()
         excluded.update(normalized)
         result = super().apply_missions(missions)
+        self._restore_shared_grid_missions()
         self.refresh_classic_shop_summary()
         self.refresh_skirmish_pool_controls()
         if getattr(self, '_skirmish_catalogue_error', ''):

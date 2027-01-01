@@ -2,6 +2,7 @@
 
 from math import isfinite
 
+from randomizer.rewards.definitions import PROTECTION_BUFF_TYPES
 from randomizer.rewards.on_kill import ON_KILL_BUFF_TYPES, ON_KILL_VARIANTS
 
 from ._shared import (
@@ -187,6 +188,11 @@ def configure_engineer_cloak(values, unit_id, map_sections):
 
 
 def apply_unit_buff_value(values, target, buff_type, count):
+    if (
+        buff_type in PROTECTION_BUFF_TYPES
+        and buff_type not in target.get('eligible_protection_buffs', ())
+    ):
+        return False
     if buff_type == 'health':
         multiplier = stacking_multiplier('health', count)
         base_strength = resolved_safe_strength(target)
@@ -265,8 +271,6 @@ def apply_unit_buff_value(values, target, buff_type, count):
             target.get('sight', 5) + float(BUFF_EFFECTS['sensor_sight_bonus'])
         )))
     elif buff_type == 'psychic_resistance':
-        if not target.get('psychic_resistance_eligible'):
-            return False
         _remove_case_insensitive(values, 'ImmuneToPsionics')
         values['ImmuneToPsionics'] = 'yes'
     elif buff_type in {'emp_shielding', 'toxic_adaptation'}:
@@ -274,8 +278,6 @@ def apply_unit_buff_value(values, target, buff_type, count):
         _remove_case_insensitive(values, field)
         values[field] = 'yes'
     elif buff_type == 'unstoppable_infantry':
-        if target.get('category') != 'infantry':
-            return False
         _remove_case_insensitive(values, 'Crushable')
         values['Crushable'] = 'no'
         _remove_case_insensitive(values, 'OmniCrushResistant')
@@ -408,12 +410,19 @@ def _active_direct_buff_counts(
         for variant_id in sorted(linked_buff_variant_ids(source_id) - {source_id}):
             variant_target = BUFF_TARGETS.get(variant_id, {})
             allowed = variant_target.get('allowed_buff_types')
-            if (allowed and reward.get('buff_type') not in allowed
-                    and reward.get('buff_type') not in ON_KILL_BUFF_TYPES):
+            buff_type = reward.get('buff_type')
+            # Linked-only forms have no reward cards of their own. Their
+            # reviewed weapon lists still consume the root's weapon rewards.
+            if (
+                allowed and buff_type not in allowed and buff_type not in PROTECTION_BUFF_TYPES
+                and buff_type not in ON_KILL_BUFF_TYPES
+                and not (allowed == ['linked_only'] and buff_type in WEAPON_STAT_BUFF_TYPES)
+            ):
                 continue
             if (
                 variant_target.get('linked_buff_weapon_only')
-                and reward.get('buff_type') not in WEAPON_STAT_BUFF_TYPES
+                and buff_type not in WEAPON_STAT_BUFF_TYPES
+                and buff_type not in PROTECTION_BUFF_TYPES
             ):
                 continue
             variant_reward = dict(reward)
@@ -429,9 +438,25 @@ def _active_direct_buff_counts(
             continue
         if buff_type in ON_KILL_BUFF_TYPES and not ON_KILL_VARIANTS[buff_type]['enabled']:
             continue
+        if buff_type in ON_KILL_BUFF_TYPES and not (
+            target.get('on_kill_eligible') or (
+                not target.get('linked_buff_source') and any(
+                    BUFF_TARGETS[form].get('on_kill_eligible')
+                    for form in linked_buff_variant_ids(unit_id)
+                )
+            )
+        ):
+            continue
         if (
-            buff_type == 'psychic_resistance'
-            and not target.get('psychic_resistance_eligible')
+            buff_type in PROTECTION_BUFF_TYPES
+            and buff_type not in target.get('eligible_protection_buffs', ())
+            and (
+                target.get('linked_buff_source')
+                or not any(
+                    buff_type in BUFF_TARGETS[form].get('eligible_protection_buffs', ())
+                    for form in linked_buff_variant_ids(unit_id)
+                )
+            )
         ):
             continue
         if buff_type == 'production' and target.get('global_production'):

@@ -275,7 +275,7 @@ offensive powers Houses receive them through runtime Action 34.
 | `self_healing` | Self-healing | +1% maximum health per normal repair tick per stack, capped at 50% | Direct unit type. Every useful stack raises `SelfHealing.Amount`; the first also enables self-healing. |
 | `cloak` | Cloaking | Enables cloaking | One effective stack. On missions with scripted driver removal, Engineers start visible. Deploy to cloak and undeploy to board empty vehicles. |
 | `sensors` | Sensors | Enables sensors with a unit-derived radius | Direct unit type; one effective stack. |
-| `psychic_resistance` | Psychic Resistance | Protects against ordinary mind control and berserk attacks | One stack on reviewed player infantry and ground vehicles. Scripted effects configured to bypass psionic immunity still apply. |
+| `psychic_resistance` | Psychic Resistance | Protects against ordinary mind control and berserk attacks | One stack for each roster unit, building or alternate form that can gain psionic immunity. Scripted effects configured to bypass psionic immunity still apply. |
 | `emp_shielding` | EMP Shielding | Grants EMP immunity | Direct player clone; units already immune through their explicit setting or Ares default are omitted. |
 | `unstoppable_infantry` | Unstoppable Infantry | Prevents ordinary and OmniCrusher vehicles from crushing infantry | Sets `Crushable=no` and `OmniCrushResistant=yes`; targets that already have both protections are omitted. |
 | `toxic_adaptation` | Toxic Adaptation | Grants radiation immunity | Direct player clone; units already immune through their explicit setting are omitted. |

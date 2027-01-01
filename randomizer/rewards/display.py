@@ -340,7 +340,7 @@ def _uncached_buff_stack_limit(reward):
     if buff_type == 'self_healing':
         target = BUFF_TARGETS.get(reward.get('unit'), {})
         return max(1, int(target.get('self_healing_unlock_stacks', 2)))
-    if buff_type == 'self_healing_cap':
+    if buff_type == 'self_healing_cap' or buff_type in ON_KILL_BUFF_TYPES:
         return 1
     if buff_type == 'self_healing_rate':
         target = BUFF_TARGETS.get(reward.get('unit'), {})

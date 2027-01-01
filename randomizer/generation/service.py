@@ -86,6 +86,10 @@ class RunGenerator(SeedGeneration, RewardGeneration, GenerationSettings, Startin
             include_no_build_production=mission_settings['include_no_build_production_missions'],
             include_operation_missions=mission_settings['include_operation_missions'],
         )
+        included = generation.get('included_mission_codes')
+        if mode == 'Grid Mode' and included is not None:
+            allowed = set(included)
+            missions = [mission for mission in missions if mission['code'].upper() in allowed]
         if not missions:
             raise ValueError('Selected settings leave no missions to generate.')
         for key, maximum in (

@@ -6,11 +6,13 @@ from randomizer.maps.buff_values import (
 )
 from randomizer.maps.weapon_buffs import (
     SPECIAL_WEAPON_EFFECT_BUFF_TYPES,
+    reviewed_weapon_cycle,
     reviewed_weapon_effect_is_effective,
 )
 from randomizer.maps.ini import all_section_value_maps
 from randomizer.maps.on_kill import on_kill_weapon_is_effective
 from randomizer.rewards.on_kill import ON_KILL_BUFF_TYPES
+from randomizer.rewards.definitions import PROTECTION_BUFF_TYPES
 from randomizer.rewards.catalogue import (
     BUFF_TARGETS,
     canonical_rewards,
@@ -231,6 +233,12 @@ def _weapon_field_is_effective(
         )
         if base is None or actual is None:
             continue
+        if buff_type == 'reload':
+            effects = details.get('weapon_effects_by_id', {}).get(
+                str(source_weapon).upper(), ()
+            )
+            normal_rof, _ = reviewed_weapon_cycle(effects)
+            base = max(base, normal_rof)
         if buff_type == 'reload' and actual < base:
             return True
         if buff_type == 'damage' and base < 0 and actual < base:
@@ -319,10 +327,14 @@ def validate_generated_unit_buff_changes(
         peers = linked_buff_variant_ids(unit_id) or {unit_id}
         for buff_type, count in sorted(counts.items()):
             if buff_type in ON_KILL_BUFF_TYPES:
-                details = clone_handled.get(unit_id, {})
-                valid = (
+                # A root with no supported weapon can still use the reward
+                # after deploying or switching to its linked firing form.
+                candidates = peers if not target.get('linked_buff_source') else (unit_id,)
+                valid = any(
                     buff_type in details.get('clone_weapon_buff_types', ())
                     and on_kill_weapon_is_effective(sections, details)
+                    for peer_id in candidates
+                    if (details := clone_handled.get(peer_id))
                 )
             elif (
                 buff_type in _WEAPON_BUFF_FIELDS
@@ -396,6 +408,21 @@ def validate_generated_unit_buff_changes(
                     ):
                         valid = True
                         break
+            elif buff_type in PROTECTION_BUFF_TYPES:
+                candidates = (
+                    (unit_id,) if buff_type in target.get('eligible_protection_buffs', ()) else peers
+                )
+                valid = any(
+                    buff_type in details.get('clone_unit_buff_types', ())
+                    and _unit_fields_are_effective(
+                        buff_type,
+                        sections.get(str(details.get('clone_id') or ''), {}),
+                        BUFF_TARGETS[peer_id],
+                        details.get('clone_base_values', {}),
+                    )
+                    for peer_id in candidates
+                    if (details := clone_handled.get(peer_id))
+                )
             else:
                 details = clone_handled.get(unit_id, {})
                 clone_id = str(details.get('clone_id') or '')

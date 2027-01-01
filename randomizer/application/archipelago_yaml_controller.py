@@ -152,8 +152,6 @@ class ArchipelagoYamlController:
             return
         slot_name = self.archipelago_slot_var.get().strip() or 'Commander'
         self.config.setdefault('archipelago', {})['slot_name'] = slot_name
-        self.save_current_launcher_config()
-        launcher_config = deepcopy(self.config)
         path = filedialog.asksaveasfilename(
             parent=self,
             title='Save Archipelago Player YAML',
@@ -171,7 +169,7 @@ class ArchipelagoYamlController:
             from Archipelago.yaml_config import serialize_player_yaml
             from randomizer.core.storage import atomic_write_text
 
-            yaml_text = serialize_player_yaml(launcher_config, slot_name)
+            yaml_text = serialize_player_yaml(self.settings_for_export(), slot_name)
             atomic_write_text(Path(path), yaml_text)
             self._archipelago_yaml_text = yaml_text
             self.archipelago_yaml_status_var.set(
