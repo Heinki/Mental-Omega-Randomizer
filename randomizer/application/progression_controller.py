@@ -317,15 +317,17 @@ class ProgressionController(GridAccessController):
                 foreground=foreground,
             )
 
-    def select_grid_mission(self, index):
+    def select_grid_mission(self, code):
+        previous_code = self.selected_mission_code()
+        index = next(
+            (index for index, mission in enumerate(self.missions) if mission['code'] == code),
+            None,
+        )
+        if index is None:
+            return
         if self.grid_mission_names_hidden() and self.state:
-            try:
-                code = self.missions[index]['code']
-            except (IndexError, TypeError):
-                return
             if self.sync_grid_progression().get(code) == GRID_LOCKED:
                 return
-        previous_code = self.selected_mission_code()
         self.selected_index.set(index)
         current_code = self.selected_mission_code()
         if self.archipelago_run_active():

@@ -13,6 +13,13 @@ def _mission_code(relative, country):
     return 'SK_' + hashlib.sha256(f'{relative}|{country}'.encode()).hexdigest()[:16].upper()
 
 
+def _saved_mission_codes(relative, country):
+    """Return the IDs historically generated on Linux and Windows."""
+    posix_path = relative.replace('\\', '/')
+    windows_path = posix_path.replace('/', '\\')
+    return _mission_code(posix_path, country), _mission_code(windows_path, country)
+
+
 def mission_for_country(mission, country):
     """Materialize only a selected or saved country, keeping its original ID."""
     from randomizer.skirmish_factions import mission_countries, faction_for_country
@@ -32,7 +39,9 @@ def mission_catalogue(root, *, codes=None):
     if wanted == set():
         return result
     accept_path = None if wanted is None else lambda relative: any(
-        _mission_code(relative, country) in wanted for country in countries.values())
+        wanted.intersection(_saved_mission_codes(relative, country))
+        for country in countries.values()
+    )
     for relative, definition in discover_maps(root, accept_path=accept_path, allow_legacy=wanted is not None).items():
         country = next((country for country in countries.values()
                         if country in definition['countries']), None)
@@ -55,10 +64,10 @@ def referenced_missions(catalogue, codes):
     codes = set(codes)
     result = []
     for mission in catalogue:
-        saved = [mission_for_country(mission, country)
-                 for country in mission_countries(mission).values()
-                 if _mission_code(mission['scenario'], country) in codes]
-        result.extend(saved)
+        for country in mission_countries(mission).values():
+            saved_codes = codes.intersection(_saved_mission_codes(mission['scenario'], country))
+            for code in sorted(saved_codes):
+                result.append(dict(mission_for_country(mission, country), code=code))
     return result
 
 
@@ -74,9 +83,16 @@ def restore_saved_maps(root, catalogue, codes):
 
 def normalize_exclusions(catalogue, excluded):
     """An exclusion represents a map, including old country-specific IDs."""
+    excluded = set(excluded)
+    if not excluded:
+        return excluded
     from randomizer.skirmish_factions import mission_countries
-    aliases = {_mission_code(mission['scenario'], country): mission['code']
-               for mission in catalogue for country in mission_countries(mission).values()}
+    aliases = {
+        code: mission['code']
+        for mission in catalogue
+        for country in mission_countries(mission).values()
+        for code in _saved_mission_codes(mission['scenario'], country)
+    }
     return {aliases.get(code, code) for code in excluded}
 
 
@@ -86,7 +102,8 @@ def select_pool(missions, catalogue, *, enabled, factions=(), excluded=()):
     base = [mission for mission in missions if not mission.get('skirmish')]
     if not enabled:
         return base
-    factions, excluded, seen = set(factions), set(excluded), set()
+    factions, seen = set(factions), set()
+    excluded = normalize_exclusions(catalogue, excluded)
     for mission in catalogue:
         if not mission.get('skirmish_eligible', True):
             continue
@@ -95,7 +112,7 @@ def select_pool(missions, catalogue, *, enabled, factions=(), excluded=()):
             continue
         seen.add(relative)
         countries = list(mission_countries(mission).values())
-        if mission['code'] in excluded or any(_mission_code(relative, country) in excluded for country in countries):
+        if mission['code'] in excluded:
             continue
         countries = [country for country in countries
                      if not factions or faction_for_country(country) in factions]

@@ -526,7 +526,7 @@ class CoopController(CoopShopController, ChallengeLobbyController, CoopConnectio
                     self._coop_applying_selection = True
                     try:
                         if self.active_progression_mode() == 'Grid Mode':
-                            self.select_grid_mission(index)
+                            self.select_grid_mission(code)
                         else:
                             self.selected_index.set(index)
                             self.refresh_progress_view(refresh_unlocks=False)

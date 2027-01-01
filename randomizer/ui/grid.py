@@ -42,10 +42,7 @@ def redraw_grid(self):
             self.after_idle(self.resize_grid_canvas_window)
         return
 
-    index_by_code = {
-        mission['code']: index for index, mission in enumerate(self.missions)
-    }
-    mission_by_code = {mission['code']: mission for mission in self.missions}
+    mission_by_code = self.mission_lookup()
     width = int(grid.get('width', 1))
     height = int(grid.get('height', 1))
     signature = (
@@ -158,11 +155,10 @@ def redraw_grid(self):
             pady=6,
         )
         body.grid(row=1, column=0, sticky='nsew', padx=4, pady=(0, 4))
-        mission_index = index_by_code.get(code, 0)
         for widget in (tile, selection_frame, banner, body):
             widget.bind(
                 '<Button-1>',
-                lambda event, index=mission_index: self.select_grid_mission(index),
+                lambda _event, mission_code=code: self.select_grid_mission(mission_code),
             )
             widget.mission_tooltip = WidgetTooltip(widget, '')
         tile.grid(
