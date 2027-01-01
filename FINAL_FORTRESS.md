@@ -1290,9 +1290,8 @@ normalize unchanged and were not edited. Python compilation and whitespace
 checks passed. Actual crate pickup and complete native squad arrival still
 require a fresh-match gameplay check.
 
-Review camp Area Guard combat/pickups, air targeting and reinforcement behavior
-during ordinary gameplay. Keep pending manual checks in [TODOS.md](TODOS.md);
-do not open game or launcher windows for routine validation.
+Review camp Area Guard combat and pickups, air targeting, and reinforcement
+behavior during ordinary gameplay.
 
 The plan-26 Lab support changes passed **120 terrain-audited variants** across
 all twelve countries: 60 solo Normal variants (repair only, reserve only, both,
@@ -1306,8 +1305,7 @@ thresholds, faction/buff routing and reserved arrival terrain. Isolated USSR
 solo and Last Bastion three-human launch preparation also passed with periodic
 reinforcements and unit perks enabled. Version-23/25 player saves normalize
 unchanged; no personal progression was edited. Compilation and whitespace
-checks passed. These checks do not execute native combat; the Lab gameplay
-checks remain in TODOS.md.
+checks passed. Confirm Lab repair and reserve behavior in native gameplay.
 
 The original plan-27 reserve shield passed **96 terrain-audited variants** across all
 twelve countries: 48 solo Normal repair/reserve/helper/maximum variants,
